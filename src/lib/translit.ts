@@ -118,4 +118,51 @@ export function transliterate(input: string, live = false): string {
 }
 
 export const TRANSLIT_HINT =
-  "ya yo yu ye zh kh ts ch sh shch eh · ' soft sign · y after a vowel = й · j = й";
+  "Phonetic keys, same as the on-screen layout: Q я, W ш, V ж, ] в, [ ю, \\ э, ` щ, - ь, = ъ, Alt+E ё.";
+
+/**
+ * Mac-style YaWERT letter keys, with the requested sound positions
+ * (ш on W, ж on V). в sits on ], the extra key Mac's phonetic layout
+ * uses for the other of that pair. ю щ э ь ъ ё use the usual extra keys:
+ * [ ю, ` щ, \ э, - ь, = ъ, Alt+E ё.
+ */
+export const PHONETIC_BY_CODE: Record<string, string> = {
+  Backquote: "щ",
+  Minus: "ь",
+  Equal: "ъ",
+  KeyQ: "я",
+  KeyW: "ш",
+  KeyE: "е",
+  KeyR: "р",
+  KeyT: "т",
+  KeyY: "ы",
+  KeyU: "у",
+  KeyI: "и",
+  KeyO: "о",
+  KeyP: "п",
+  BracketLeft: "ю",
+  BracketRight: "в",
+  KeyA: "а",
+  KeyS: "с",
+  KeyD: "д",
+  KeyF: "ф",
+  KeyG: "г",
+  KeyH: "ч",
+  KeyJ: "й",
+  KeyK: "к",
+  KeyL: "л",
+  KeyZ: "з",
+  KeyX: "х",
+  KeyC: "ц",
+  KeyV: "ж",
+  KeyB: "б",
+  KeyN: "н",
+  KeyM: "м",
+  Backslash: "э",
+};
+
+export function phoneticFromCode(code: string, shift = false): string | null {
+  const base = PHONETIC_BY_CODE[code];
+  if (!base) return null;
+  return shift ? base.toLocaleUpperCase("ru") : base;
+}

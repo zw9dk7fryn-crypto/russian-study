@@ -33,7 +33,7 @@ The site is a client-side app. `npm run build` writes `dist/`. Upload that folde
 The chapter chips in the header apply everywhere. Any combination of chapters 1–7; all of them start on. Progress (known words, sentence grades, quiz scores) is stored in `localStorage` under `nachalo-progress-v1`. There is no account and no server.
 
 - **Vocabulary** — searchable list, flashcards (Russian → English and English → Russian, flip, knew it / missed it, reshuffle, missed only), multiple choice and typed tests.
-- **Typed Russian** — ё and е match, stress marks are ignored, and an optional on-screen Cyrillic keyboard or Latin helper (`ya`, `zh`, `shch`, `'` for ь, `y` after a vowel for й) is on every Russian answer box.
+- **Typed Russian** — ё and е match, stress marks are ignored, and every Russian answer box has an on-screen phonetic (YaWERT) keyboard. Phonetic typing maps the same layout from a physical QWERTY keyboard (Alt+E for ё). Latin digraphs (`ya`, `zh`, `shch`) still match typed answers.
 - **Grammar** — each textbook section, with its explanation, tables, and examples.
 - **Cases** — “which case when,” the endings tables, and a drill built only from forms written in those tables or in the ending exercises.
 - **Verbs** — conjugation tables and a drill of the forms in the file.

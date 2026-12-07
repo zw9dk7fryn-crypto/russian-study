@@ -1,7 +1,7 @@
 import { fold, matchesAnswer, matchesGloss } from "../src/lib/answers";
 import { cases, grammar, sentences, verbs, vocab } from "../src/lib/data";
 import { caseDrillItems, verbDrillItems } from "../src/lib/drills";
-import { transliterate } from "../src/lib/translit";
+import { phoneticFromCode, transliterate } from "../src/lib/translit";
 
 const failures: string[] = [];
 function expect(cond: unknown, message: string) {
@@ -38,6 +38,12 @@ expect(transliterate("shchuka") === "щука", `shchuka ${transliterate("shchuk
 expect(transliterate("s", true) === "s", "live hold s");
 expect(transliterate("so", true) === "со", `live so ${transliterate("so", true)}`);
 expect(transliterate("sha", true) === "ша", `live sha ${transliterate("sha", true)}`);
+expect(phoneticFromCode("KeyQ") === "я" && phoneticFromCode("KeyW") === "ш", "yawert top");
+expect(phoneticFromCode("KeyV") === "ж" && phoneticFromCode("KeyV", true) === "Ж", "zh on v");
+expect(phoneticFromCode("KeyH") === "ч" && phoneticFromCode("KeyC") === "ц", "ch and ts");
+expect(phoneticFromCode("BracketLeft") === "ю" && phoneticFromCode("BracketRight") === "в", "brackets");
+expect(phoneticFromCode("Backquote") === "щ" && phoneticFromCode("Backslash") === "э", "extra");
+expect(phoneticFromCode("Minus") === "ь" && phoneticFromCode("Equal") === "ъ", "signs");
 
 expect(matchesAnswer("Как дела?", "Как дела? OR Как у тебя дела?"), "OR alternative");
 expect(

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode, type Ref } from "react";
 import { noteTone } from "../lib/answers";
 import { speakRussian, useSpeechStatus } from "../lib/speech";
-import { TRANSLIT_HINT, transliterate } from "../lib/translit";
+import { PHONETIC_BY_CODE, TRANSLIT_HINT, phoneticFromCode, transliterate } from "../lib/translit";
 
 export function SpeakButton({ text, label }: { text?: string; label?: string }) {
   const { supported, hasRussianVoice } = useSpeechStatus();
@@ -47,11 +47,56 @@ export function NeedChapters({ show }: { show: boolean }) {
   );
 }
 
-const KEY_ROWS = [
-  ["й", "ц", "у", "к", "е", "н", "г", "ш", "щ", "з", "х", "ъ"],
-  ["ф", "ы", "в", "а", "п", "р", "о", "л", "д", "ж", "э"],
-  ["я", "ч", "с", "м", "и", "т", "ь", "б", "ю", "ё"],
+type KeyCap = { cyr: string; hint: string; code?: string };
+
+const KEY_TOP: KeyCap[] = [
+  { cyr: "щ", hint: "`", code: "Backquote" },
+  { cyr: "ь", hint: "-", code: "Minus" },
+  { cyr: "ъ", hint: "=", code: "Equal" },
 ];
+
+const KEY_ROWS: KeyCap[][] = [
+  [
+    { cyr: "я", hint: "q", code: "KeyQ" },
+    { cyr: "ш", hint: "w", code: "KeyW" },
+    { cyr: "е", hint: "e", code: "KeyE" },
+    { cyr: "р", hint: "r", code: "KeyR" },
+    { cyr: "т", hint: "t", code: "KeyT" },
+    { cyr: "ы", hint: "y", code: "KeyY" },
+    { cyr: "у", hint: "u", code: "KeyU" },
+    { cyr: "и", hint: "i", code: "KeyI" },
+    { cyr: "о", hint: "o", code: "KeyO" },
+    { cyr: "п", hint: "p", code: "KeyP" },
+    { cyr: "ю", hint: "[", code: "BracketLeft" },
+    { cyr: "в", hint: "]", code: "BracketRight" },
+  ],
+  [
+    { cyr: "а", hint: "a", code: "KeyA" },
+    { cyr: "с", hint: "s", code: "KeyS" },
+    { cyr: "д", hint: "d", code: "KeyD" },
+    { cyr: "ф", hint: "f", code: "KeyF" },
+    { cyr: "г", hint: "g", code: "KeyG" },
+    { cyr: "ч", hint: "h", code: "KeyH" },
+    { cyr: "й", hint: "j", code: "KeyJ" },
+    { cyr: "к", hint: "k", code: "KeyK" },
+    { cyr: "л", hint: "l", code: "KeyL" },
+    { cyr: "э", hint: "\\", code: "Backslash" },
+  ],
+  [
+    { cyr: "з", hint: "z", code: "KeyZ" },
+    { cyr: "х", hint: "x", code: "KeyX" },
+    { cyr: "ц", hint: "c", code: "KeyC" },
+    { cyr: "ж", hint: "v", code: "KeyV" },
+    { cyr: "б", hint: "b", code: "KeyB" },
+    { cyr: "н", hint: "n", code: "KeyN" },
+    { cyr: "м", hint: "m", code: "KeyM" },
+    { cyr: "ё", hint: "alt e" },
+  ],
+];
+
+function keyCap(code: string | undefined): string | undefined {
+  return code ? PHONETIC_BY_CODE[code] : undefined;
+}
 
 export function RussianField({
   value,
@@ -99,11 +144,26 @@ export function RussianField({
     place(value.slice(0, start - 1) + value.slice(end), start - 1);
   }
 
+  function phoneticKey(event: KeyboardEvent): string | null {
+    if (event.ctrlKey || event.metaKey || event.nativeEvent.isComposing) return null;
+    if (event.altKey) {
+      if (event.code === "KeyE") return event.shiftKey ? "Ё" : "ё";
+      return null;
+    }
+    return phoneticFromCode(event.code, event.shiftKey);
+  }
+
   function onKeyDown(event: KeyboardEvent) {
     if (event.key === "Enter" && !event.shiftKey && onSubmit) {
       event.preventDefault();
       onSubmit();
+      return;
     }
+    if (!live) return;
+    const next = phoneticKey(event);
+    if (!next) return;
+    event.preventDefault();
+    insert(next);
   }
 
   const common = {
@@ -132,17 +192,31 @@ export function RussianField({
           Cyrillic keys
         </button>
         <button type="button" className={live ? "on" : ""} aria-pressed={live} onClick={() => setLive((v) => !v)}>
-          Latin helper
+          Phonetic typing
         </button>
       </div>
       {live && <p className="hint">{TRANSLIT_HINT}</p>}
       {keyboard && (
-        <div className="keypad" aria-label="Cyrillic keyboard">
+        <div className="keypad" aria-label="Phonetic Cyrillic keyboard">
+          <div className="key-row key-row-top">
+            <button type="button" onClick={() => insert(KEY_TOP[0].cyr)}>
+              <span className="key-cyr">{KEY_TOP[0].cyr}</span>
+              <span className="key-lat">{KEY_TOP[0].hint}</span>
+            </button>
+            <span className="key-gap" />
+            {KEY_TOP.slice(1).map((key) => (
+              <button type="button" key={key.cyr} onClick={() => insert(key.cyr)}>
+                <span className="key-cyr">{key.cyr}</span>
+                <span className="key-lat">{key.hint}</span>
+              </button>
+            ))}
+          </div>
           {KEY_ROWS.map((row) => (
-            <div className="key-row" key={row[0]}>
+            <div className="key-row" key={row[0].cyr}>
               {row.map((key) => (
-                <button type="button" key={key} onClick={() => insert(key)}>
-                  {key}
+                <button type="button" key={key.cyr} onClick={() => insert(keyCap(key.code) ?? key.cyr)}>
+                  <span className="key-cyr">{key.cyr}</span>
+                  <span className="key-lat">{key.hint}</span>
                 </button>
               ))}
             </div>
