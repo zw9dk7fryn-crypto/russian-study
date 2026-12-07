@@ -1,0 +1,697 @@
+{
+ "cases": [
+  {
+   "case": "Nominative",
+   "russian_name": "именительный",
+   "asks": "кто? что?",
+   "uses": [
+    {
+     "use": "Subject of the sentence (dictionary form)",
+     "chapter": 1,
+     "section": "1.21",
+     "examples": [
+      {
+       "ru": "Иван — студент.",
+       "en": "Ivan is a student."
+      }
+     ]
+    },
+    {
+     "use": "Predicate nominative (after Это / equational sentences, A = B)",
+     "chapter": 1,
+     "section": "1.21; 5.12",
+     "examples": [
+      {
+       "ru": "Джим — американец.",
+       "en": "Jim is an American."
+      }
+     ]
+    },
+    {
+     "use": "Thing possessed in the у ... есть construction (it is the grammatical subject)",
+     "chapter": 4,
+     "section": "4.1",
+     "examples": [
+      {
+       "ru": "У тебя есть телевизор?",
+       "en": "Do you have a TV?"
+      }
+     ]
+    },
+    {
+     "use": "Item needed (subject of нужен/нужна/нужно/нужны)",
+     "chapter": 6,
+     "section": "6.12",
+     "examples": [
+      {
+       "ru": "Мне нужна хорошая квартира.",
+       "en": "I need a good apartment."
+      }
+     ]
+    },
+    {
+     "use": "Thing liked (subject of нравится/нравятся)",
+     "chapter": 6,
+     "section": "6.4",
+     "examples": [
+      {
+       "ru": "Нам нравится комната.",
+       "en": "We like the room."
+      }
+     ]
+    }
+   ],
+   "prepositions_and_triggers": [
+    "(none — the case of subjects; also after Это)"
+   ],
+   "endings": {
+    "nouns_singular": {
+     "masculine": "consonant or -й / -ь (dictionary form)",
+     "feminine": "-а, -я, -ия, -ь",
+     "neuter": "-о, -е, -ие"
+    },
+    "nouns_plural": {
+     "general": "masculine: +ы/и; feminine: -а→-ы, -я→-и; neuter: -о→-а, -е→-я (spelling rules 2.6; irregulars 2.8–2.9)"
+    },
+    "adjectives": {
+     "m.": "-ый / -ий / -ой",
+     "f.": "-ая / -яя",
+     "n.": "-ое / -ее",
+     "pl.": "-ые / -ие"
+    },
+    "possessives": {
+     "мой": [
+      "мой",
+      "моя",
+      "моё",
+      "мои"
+     ],
+     "твой": [
+      "твой",
+      "твоя",
+      "твоё",
+      "твои"
+     ],
+     "наш": [
+      "наш",
+      "наша",
+      "наше",
+      "наши"
+     ],
+     "ваш": [
+      "ваш",
+      "ваша",
+      "ваше",
+      "ваши"
+     ],
+     "чей": [
+      "чей",
+      "чья",
+      "чьё",
+      "чьи"
+     ],
+     "order": "m., f., n., pl.",
+     "invariable": "его, её, их"
+    },
+    "pronouns": {
+     "personal": [
+      "я",
+      "ты",
+      "он/оно",
+      "она",
+      "мы",
+      "вы",
+      "они"
+     ],
+     "interrogative": [
+      "кто",
+      "что"
+     ]
+    },
+    "demonstratives": {
+     "этот": [
+      "этот",
+      "эта",
+      "это",
+      "эти"
+     ],
+     "тот": [
+      "тот",
+      "та",
+      "то",
+      "те"
+     ]
+    }
+   },
+   "notes": "Chapters 1–2 introduce the Nominative and its plurals; chapter 2 section 2.15 has the summary."
+  },
+  {
+   "case": "Accusative",
+   "russian_name": "винительный",
+   "asks": "кого? что? (куда?)",
+   "uses": [
+    {
+     "use": "Direct object",
+     "chapter": 3,
+     "section": "3.7",
+     "examples": [
+      {
+       "ru": "Я читаю статью.",
+       "en": "I'm reading an article."
+      }
+     ]
+    },
+    {
+     "use": "Destination after в / на (куда?)",
+     "chapter": 3,
+     "section": "3.10",
+     "examples": [
+      {
+       "ru": "Я иду в аптеку.",
+       "en": "I'm going to the drugstore."
+      },
+      {
+       "ru": "Они едут в Москву.",
+       "en": "They are going to Moscow."
+      }
+     ]
+    },
+    {
+     "use": "Playing a sport or game: играть в + Acc.",
+     "chapter": 3,
+     "section": "3.13; 4.21",
+     "examples": [
+      {
+       "ru": "играть в шахматы",
+       "en": "to play chess"
+      }
+     ]
+    },
+    {
+     "use": "Round-trip destinations (ходить / ездить куда)",
+     "chapter": 5,
+     "section": "5.8; 5.17",
+     "examples": [
+      {
+       "ru": "Вчера мы ходили на выставку.",
+       "en": "Yesterday we went to an exhibit."
+      }
+     ]
+    },
+    {
+     "use": "Thanks: Спасибо за + Acc.",
+     "chapter": 7,
+     "section": "7.9",
+     "examples": [
+      {
+       "ru": "Спасибо за приглашение.",
+       "en": "Thanks for the invitation."
+      }
+     ]
+    },
+    {
+     "use": "Day of the week: в + Acc. (в субботу)",
+     "chapter": 7,
+     "section": "7.2",
+     "examples": [
+      {
+       "ru": "В субботу в семь часов вечера.",
+       "en": "On Saturday at 7:00 p.m."
+      }
+     ]
+    },
+    {
+     "use": "Object of ждать when specific (Gen. if general)",
+     "chapter": 7,
+     "section": "7.18",
+     "examples": [
+      {
+       "ru": "Мы ждём автобус.",
+       "en": "We're waiting for the bus (a particular one)."
+      }
+     ]
+    },
+    {
+     "use": "Time: в + hour; \"it's time to go\": Dat. + пора + в/на + Acc.",
+     "chapter": 7,
+     "section": "7.12; 7.14",
+     "examples": [
+      {
+       "ru": "Мне пора в институт.",
+       "en": "It's time for me to go to the institute."
+      }
+     ]
+    }
+   ],
+   "prepositions_and_triggers": [
+    "в + Acc. (to, into a place); на + Acc. (to an event, open space); за in спасибо за; о/об is NOT used (that is Prepositional)"
+   ],
+   "endings": {
+    "nouns_singular": {
+     "feminine -а": "-у",
+     "feminine -я": "-ю (статья → статью)",
+     "masculine/neuter inanimate": "same as Nominative",
+     "masculine animate": "same as Genitive (-а/-я): директора, преподавателя",
+     "feminine -ь, -ия, neuter -ие": "no change"
+    },
+    "nouns_plural": {
+     "inanimate": "same as Nominative",
+     "animate": "(not covered through Chapter 7; Lesson 8, Part 4)"
+    },
+    "adjectives": {
+     "m. inanimate": "-ый (= Nom.)",
+     "m. animate": "-ого / -его (= Gen.)",
+     "f.": "-ую / -юю",
+     "n.": "-ое / -ее",
+     "pl. inanimate": "-ые / -ие (= Nom.)",
+     "pl. animate": "-ых / -их (per course handout; covered in Lesson 8 of the book)"
+    },
+    "possessives": {
+     "мой": [
+      "мой / моего (animate)",
+      "мою",
+      "моё",
+      "мои"
+     ],
+     "order": "m., f., n., pl."
+    },
+    "pronouns": {
+     "кто": "кого",
+     "что": "что",
+     "я": "меня",
+     "ты": "тебя",
+     "он, оно": "его",
+     "она": "её",
+     "мы": "нас",
+     "вы": "вас",
+     "они": "их",
+     "after a preposition": "него, неё, них (initial н-)"
+    }
+   },
+   "notes": "Accusative pronouns equal Genitive pronouns (5.5). Handout: Acc. adjective plural animate -ых/-их."
+  },
+  {
+   "case": "Genitive",
+   "russian_name": "родительный",
+   "asks": "кого? чего? (у кого? нет чего?)",
+   "uses": [
+    {
+     "use": "Possession: у + Gen. (+ есть)",
+     "chapter": 4,
+     "section": "4.1; 4.4",
+     "examples": [
+      {
+       "ru": "У тебя есть телевизор?",
+       "en": "Do you have a TV?"
+      }
+     ]
+    },
+    {
+     "use": "Missing / not having: нет + Gen.",
+     "chapter": 4,
+     "section": "4.3",
+     "examples": [
+      {
+       "ru": "У неё нет ванны.",
+       "en": "She doesn't have a bathtub."
+      }
+     ]
+    },
+    {
+     "use": "Past and future of \"missing\": не было / не будет + Gen.",
+     "chapter": 6,
+     "section": "6.11",
+     "examples": [
+      {
+       "ru": "Правда, не было стола.",
+       "en": "True, there was no table."
+      }
+     ]
+    },
+    {
+     "use": "Linking two nouns (possession, of / 's)",
+     "chapter": 4,
+     "section": "4.10",
+     "examples": [
+      {
+       "ru": "кроссовки Вовы",
+       "en": "Vova's sneakers"
+      },
+      {
+       "ru": "остановка автобуса",
+       "en": "the bus stop"
+      }
+     ]
+    },
+    {
+     "use": "Genitive singular after 2, 3, 4",
+     "chapter": 6,
+     "section": "6.8",
+     "examples": [
+      {
+       "ru": "два брата, три студента, четыре квартиры",
+       "en": "two brothers, three students, four apartments"
+      }
+     ]
+    },
+    {
+     "use": "Month in dates: ordinal + Gen. of month",
+     "chapter": 6,
+     "section": "6.9",
+     "examples": [
+      {
+       "ru": "семнадцатое февраля",
+       "en": "February 17th"
+      }
+     ]
+    },
+    {
+     "use": "A.M./P.M. words: утра, дня, вечера, ночи",
+     "chapter": 7,
+     "section": "7.14",
+     "examples": [
+      {
+       "ru": "7 часов вечера",
+       "en": "7 p.m."
+      }
+     ]
+    },
+    {
+     "use": "у + Gen. = at someone's place / at our institution",
+     "chapter": 6,
+     "section": "6.10",
+     "examples": [
+      {
+       "ru": "Она у соседки.",
+       "en": "She's at a neighbor's."
+      }
+     ]
+    },
+    {
+     "use": "ждать + Gen. for general/indefinite objects",
+     "chapter": 7,
+     "section": "7.18",
+     "examples": [
+      {
+       "ru": "Мы ждём автобуса.",
+       "en": "We're waiting for a bus."
+      }
+     ]
+    }
+   ],
+   "prepositions_and_triggers": [
+    "у (4.1, 6.10)",
+    "нет / не было / не будет (4.3, 6.11)",
+    "after numerals 2–4 (6.8)",
+    "(Prepositions like для, от, до, близко от, далеко от appear in the chapter vocabulary; their rules are not taught in a numbered section through Chapter 7. See vocab.json.)"
+   ],
+   "endings": {
+    "nouns_singular": {
+     "masculine consonant": "+а (дом → дома)",
+     "masculine -й": "-й → -я",
+     "masculine -ь": "-ь → -я",
+     "feminine -а": "-а → -ы (луна → луны)",
+     "feminine -а after к г х ж ч ш щ": "-а → -и (рука → руки)",
+     "feminine -я (incl. -ия)": "-я → -и (станция → станции)",
+     "feminine -ь": "-ь → -и (дверь → двери)",
+     "neuter -о": "-о → -а",
+     "neuter -е": "-е → -я (варенье → варенья)",
+     "neuter -це/-же/-ше/-ще": "-е → -а (жилище → жилища)"
+    },
+    "nouns_plural": "Not systematically covered through Chapter 7 (only a few forms like лет).",
+    "adjectives": {
+     "m./n.": "-ого / -его",
+     "f.": "-ой / -ей",
+     "pl.": "-ых / -их"
+    },
+    "possessives": {
+     "мой": [
+      "моего",
+      "моей",
+      "моего",
+      "моих"
+     ],
+     "order": "m., f., n., pl."
+    },
+    "pronouns": {
+     "кто": "кого",
+     "что": "чего",
+     "я": "меня",
+     "ты": "тебя",
+     "он, оно": "его (у него)",
+     "она": "её (у неё)",
+     "мы": "нас",
+     "вы": "вас",
+     "они": "их (у них)"
+    }
+   },
+   "notes": "Noun Genitive endings are from the course handout (Noun Case Endings) and 5.11/6.8; \"masculine -ь → -я\" and the -ие/-ия rows follow the handout. Genitive plural of nouns is not taught in Chapters 1–7."
+  },
+  {
+   "case": "Prepositional",
+   "russian_name": "предложный",
+   "asks": "о ком? о чём? (где?)",
+   "uses": [
+    {
+     "use": "Location: в / на + Prep. (где?)",
+     "chapter": 3,
+     "section": "3.4; 4.12",
+     "examples": [
+      {
+       "ru": "Я живу в Москве.",
+       "en": "I live in Moscow."
+      },
+      {
+       "ru": "Сергей Петрович на работе.",
+       "en": "Sergei Petrovich is at work."
+      }
+     ]
+    },
+    {
+     "use": "Playing an instrument: играть на + Prep.",
+     "chapter": 4,
+     "section": "4.11",
+     "examples": [
+      {
+       "ru": "Саша хорошо играет на рояле.",
+       "en": "Sasha plays the piano well."
+      }
+     ]
+    },
+    {
+     "use": "About: о / об + Prep.",
+     "chapter": 4,
+     "section": "4.13",
+     "examples": [
+      {
+       "ru": "Джим, расскажите об Америке.",
+       "en": "Jim, tell us about America."
+      }
+     ]
+    },
+    {
+     "use": "Studying at a faculty / year: учиться на + Prep.",
+     "chapter": 4,
+     "section": "4.19; 7.15",
+     "examples": [
+      {
+       "ru": "Я учусь на факультете журналистики.",
+       "en": "I'm majoring in journalism."
+      }
+     ]
+    },
+    {
+     "use": "Born in: родиться на/в + Prep.",
+     "chapter": 5,
+     "section": "5.7",
+     "examples": [
+      {
+       "ru": "Он родился на Кавказе.",
+       "en": "He was born in the Caucasus."
+      }
+     ]
+    }
+   ],
+   "prepositions_and_triggers": [
+    "в (in, inside)",
+    "на (on; at an event; instruments; some places: на почте, на работе)",
+    "о / об (about; об before а э и о у)"
+   ],
+   "endings": {
+    "nouns_singular": {
+     "general": "drop final vowel / -й / -ь and add -е (Москва → в Москве)",
+     "-ие, -ия, feminine -ь": "-и (в Росси-и, на двер-и, в упражнени-и)",
+     "masculine in stressed -у (some, after в/на)": "мост → на мосту (end-stressed; marked in vocabulary)"
+    },
+    "adjectives": {
+     "m./n.": "-ом / -ем",
+     "f.": "-ой / -ей",
+     "pl.": "-ых / -их (per course handout)"
+    },
+    "possessives": {
+     "мой": [
+      "моём",
+      "моей",
+      "моём",
+      "моих"
+     ],
+     "order": "m., f., n., pl."
+    },
+    "pronouns": {
+     "кто": "(о) ком",
+     "что": "(о) чём",
+     "я": "(обо) мне",
+     "ты": "(о) тебе",
+     "он, оно": "(о) нём",
+     "она": "(о) ней",
+     "мы": "(о) нас",
+     "вы": "(о) вас",
+     "они": "(о) них"
+    }
+   },
+   "notes": "The Prepositional is so called because it always follows a preposition (3.4). The pronoun forms (нём, ней, них...) are those listed in the vocabulary (Ch. 7, \"pronouns in the Prepositional case\")."
+  },
+  {
+   "case": "Dative",
+   "russian_name": "дательный",
+   "asks": "кому? чему?",
+   "uses": [
+    {
+     "use": "Indirect object: doing something to or for someone",
+     "chapter": 6,
+     "section": "6.1",
+     "examples": [
+      {
+       "ru": "Вова, а почему ты говоришь Саше «ты»?",
+       "en": "Vova, why do you say «ты» to Sasha?"
+      }
+     ]
+    },
+    {
+     "use": "Age: Dat. + numeral + год/года/лет",
+     "chapter": 6,
+     "section": "6.2",
+     "examples": [
+      {
+       "ru": "Мне двенадцать лет.",
+       "en": "I'm twelve years old."
+      }
+     ]
+    },
+    {
+     "use": "Liking: Dat. + нравится / нравятся",
+     "chapter": 6,
+     "section": "6.4",
+     "examples": [
+      {
+       "ru": "Вам нравится ваша новая квартира?",
+       "en": "Do you like your new apartment?"
+      }
+     ]
+    },
+    {
+     "use": "Needing: Dat. + нужен/нужна/нужно/нужны",
+     "chapter": 6,
+     "section": "6.12",
+     "examples": [
+      {
+       "ru": "Тебе нужны новые сапоги.",
+       "en": "You need new boots."
+      }
+     ]
+    },
+    {
+     "use": "Must / have to: Dat. + (не) надо + infinitive",
+     "chapter": 6,
+     "section": "6.13",
+     "examples": [
+      {
+       "ru": "Нам даже не надо покупать мебель.",
+       "en": "We don't even have to buy furniture."
+      }
+     ]
+    },
+    {
+     "use": "It's time to go: Dat. + пора",
+     "chapter": 7,
+     "section": "7.12",
+     "examples": [
+      {
+       "ru": "Мне пора в институт.",
+       "en": "It's time for me to go to the institute."
+      }
+     ]
+    },
+    {
+     "use": "Verbs taking Dative (звонить, помогать, мешать, дарить + Dat.)",
+     "chapter": 7,
+     "section": "vocab ch.7",
+     "examples": []
+    },
+    {
+     "use": "Exam in a subject: по + Dat. (экзамен по истории)",
+     "chapter": 7,
+     "section": "7.15",
+     "examples": [
+      {
+       "ru": "экзамен по истории",
+       "en": "a history exam"
+      }
+     ]
+    }
+   ],
+   "prepositions_and_triggers": [
+    "по + Dat. (экзамен по истории, 7.15)",
+    "к + Dat. (готовиться к экзамену, 7.15)",
+    "(Instrumental and plural cases are not covered through Chapter 7.)"
+   ],
+   "endings": {
+    "nouns_singular": {
+     "masculine/neuter": "+ -у (брат → брату)",
+     "masculine/neuter -й, -ь, -е": "-ю (Сергей → Сергею; рояль → роялю; упражнение → упражнению)",
+     "feminine -а": "-а → -е (handout)",
+     "feminine -я": "-я → -е (неделя → неделе)",
+     "feminine -ия": "-я → -и (станция → станции)",
+     "feminine -ь": "-ь → -и (дверь → двери)",
+     "neuter -е": "-е → -ю (варенье → варенью)",
+     "neuter -це/-же/-ше/-ще": "-е → -у (жилище → жилищу)",
+     "мать, дочь": "матери, дочери (6.1 footnote)"
+    },
+    "adjectives": {
+     "m./n.": "-ому / -ему",
+     "f.": "-ой / -ей",
+     "pl.": "-ым / -им (per course handout)"
+    },
+    "possessives": {
+     "мой": [
+      "моему",
+      "моей",
+      "моему",
+      "моим"
+     ],
+     "order": "m., f., n., pl."
+    },
+    "pronouns": {
+     "кто": "кому",
+     "что": "чему",
+     "я": "мне",
+     "ты": "тебе",
+     "он, оно": "ему",
+     "она": "ей",
+     "мы": "нам",
+     "вы": "вам",
+     "они": "им"
+    }
+   },
+   "notes": "Feminine -а/-я Dative (-е) and \"-ия → -ии\" come from the course handout; the handout writes the -ия row as \"-я / +и\" (станция → станции). The textbook says there are six cases; Instrumental is not taught in Chapters 1–7."
+  }
+ ],
+ "summary_table": {
+  "Nominative": "subject; predicate nominative",
+  "Accusative": "direct object; в/на + destination; играть в",
+  "Genitive": "у ... (есть); нет; noun linkage; after 2–4",
+  "Prepositional": "в/на location; играть на; о/об",
+  "Dative": "indirect object; age; нравится; нужен; надо; пора"
+ },
+ "case_total_note": "Russian has six cases; the textbook covers five of them (all except Instrumental) through Chapter 7."
+}

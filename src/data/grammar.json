@@ -1,0 +1,2031 @@
+[
+ {
+  "chapter": 1,
+  "section": "1.1",
+  "title": "Getting acquainted (casual)",
+  "explanation": "Casual introductions: **Привет!** (Hi!), **Меня зовут ...** (My name is ...), **А тебя?** (And you?). The textbook first presents these as short dialogues with illustrations.",
+  "tables": "",
+  "examples": [],
+  "note": "Dialogue-only section; see 1.3 for the structures."
+ },
+ {
+  "chapter": 1,
+  "section": "1.2",
+  "title": "New letters and sounds: Group A",
+  "explanation": "There are 33 letters in the Russian (Cyrillic) alphabet. Most represent sounds similar to English, but exact equivalents are rare, so listen and imitate. Each Russian word has only one stressed syllable; the printed form gives no hint, so the textbook marks all stresses. The dialogues contain 21 of the 33 letters. Group A: М, К, Т, А, О are similar to English letters in print and sound; В, Н, Р, У, Е look like English letters but represent different sounds (В = [v], Н = [n], Р = flapped [r], У = [u] as in Luke, Е = [ye] when stressed at the beginning of a word or after a vowel). Stressed а sounds like the [a] in father; о is like the [o] in shore when stressed. А and о also sound like father-[a] in the syllable immediately before the stress and as the first letter of a word; elsewhere they are reduced to \"uh\" (as in the last syllable of Тамара, or Это).",
+  "tables": "",
+  "examples": [],
+  "note": "Pronunciation drills are in the textbook audio/workbook; only the rule summary is kept."
+ },
+ {
+  "chapter": 1,
+  "section": "1.3",
+  "title": "Casual greetings and introductions",
+  "explanation": "**Привет!** is a casual greeting, used among students and friends but not with teachers. **Как тебя зовут?** (literally \"How do they call you?\") is the informal way to ask someone's name; answer **Меня зовут ...**. In this expression **зовут** never changes form. **Это** is an unchanging word used to point something out: This is / That is / These are / Those are. Ask about another person: **Кто это?**, **Как его зовут?**, **Как её зовут?**; answer **Это ...**, **Его зовут ...**, **Её зовут ...**. **Не знаю** = I don't know.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Кто это?",
+    "en": "Who is that/this?"
+   },
+   {
+    "ru": "Как его зовут?",
+    "en": "What's his name?"
+   },
+   {
+    "ru": "Как её зовут?",
+    "en": "What's her name?"
+   },
+   {
+    "ru": "Его зовут ...",
+    "en": "His name is ..."
+   },
+   {
+    "ru": "Её зовут ...",
+    "en": "Her name is ..."
+   },
+   {
+    "ru": "Не знаю.",
+    "en": "I don't know."
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.4",
+  "title": "Geography",
+  "explanation": "Vocabulary frame for naming places: **город** (city), **страна** (country), **континент** (continent), **река** (river).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Это Европа. Это континент.",
+    "en": "This is Europe. It is a continent."
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.6",
+  "title": "Names and nicknames",
+  "explanation": "Full first names for men typically end in a consonant; full names for women typically end in -а or -я. For both genders, nicknames typically end in -а or -я. **Саша, Валя, Женя** and a few others can be either men's or women's names.",
+  "tables": "",
+  "examples": [],
+  "note": "The book gives lists of men's and women's names and nicknames; not reproduced because the OCR was unreliable."
+ },
+ {
+  "chapter": 1,
+  "section": "1.7",
+  "title": "Patronymics and last names",
+  "explanation": "A full Russian name has three parts: first name (**имя**), patronymic (**отчество**) and family name (**фамилия**). The patronymic is the father's name plus a suffix: usually **-ович/-евич** for males and **-овна/-евна** for females (Иван → Иванович, Ивановна). The patronymic is used with the full first name when speaking to adults, especially formally; students address teachers by first name and patronymic. Most family names have different male and female forms.",
+  "tables": "| Male | Female |\n|---|---|\n| Соколов | Соколова |\n| Малинин | Малинина |\n| Покровский | Покровская |",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.8",
+  "title": "Formal greeting",
+  "explanation": "**Здравствуйте!** is used instead of **Привет!** with teachers and older people. Russians say Здравствуйте only once a day to a given person. Adults address each other by first name and patronymic; there is no everyday equivalent of Mr./Mrs./Ms.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.9",
+  "title": "Requesting, giving and receiving",
+  "explanation": "**Пожалуйста** can mean Please, Here you are, and You're welcome. Use it when making a request and when giving something to someone. **Спасибо** (Thank you) is used when receiving an item or favor.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.10",
+  "title": "Informal greetings: \"Hi, how are things?\"",
+  "explanation": "Use **Как дела?** with friends, family and fellow students (a teacher may ask it of a student, but not the reverse). Typical answers: **Хорошо** (Fine), **Ничего** or **Неплохо** (Okay, not bad); also **Очень хорошо, Плохо, Очень плохо**. The natural follow-up is **А у тебя?** (And with you?), because Как дела? implies у тебя. In **Ничего** the -г- is pronounced [в].",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.11",
+  "title": "Pronunciation: stressed vs. unstressed о and а",
+  "explanation": "Stress is very important in Russian. Vowel letters under stress get a \"full\" pronunciation; in unstressed syllables they are \"reduced\". Stressed а ≈ [a] in father, stressed о ≈ [o] in shore; о/а immediately before the stress (зовут) and at the start of a word sound like father-[a]; elsewhere \"uh\" as in about (Это).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Тамара",
+    "en": "Tamara"
+   },
+   {
+    "ru": "зовут",
+    "en": "(they) call"
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.12",
+  "title": "Formal greetings; formal and informal you (вы, вас / ты, тебя)",
+  "explanation": "Russian distinguishes formal and informal \"you\" (and \"your\"). The formal variant (**вы, вас**) is used between adults, by children addressing adults, by a younger person to an older one, and also as the plural \"you\". The informal variant (**ты, тебя**) is used in families, among close friends and young people, and to a child or pet. When in doubt use the formal register. The formal form of Как дела? is **Как у вас дела?**; in formal situations the higher-status person usually asks the personal questions.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Как у вас дела?",
+    "en": "How are you? (formal)"
+   },
+   {
+    "ru": "Как тебя зовут?",
+    "en": "What's your name? (informal)"
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.13",
+  "title": "Saying good-bye",
+  "explanation": "**До свидания** is the more formal good-bye; **Пока** is informal and usually implies you expect to see the person again soon.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.15",
+  "title": "New letters and sounds: Group C",
+  "explanation": "The four remaining letters: **Щ** (like \"sh-sh\" in fresh sheets), **Ц** (like [ts] in bats), **Ы** (like [ih] in bit but with the tongue pulled back), **Ь/Ъ** (soft sign / hard sign). The hard sign indicates that a [y] sound precedes the following vowel (подъезд).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "борщ",
+    "en": "borsch"
+   },
+   {
+    "ru": "пицца",
+    "en": "pizza"
+   },
+   {
+    "ru": "подъезд",
+    "en": "entrance"
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.16",
+  "title": "Asking and answering questions",
+  "explanation": "Russian does not normally express am/are/is in the present tense. Pronouns: **я** (I), **ты** (you, informal), **он** (he), **она** (she), **мы** (we), **вы** (you, formal or plural), **они** (they). Я is not capitalized unless it begins a sentence; verbs are usually accompanied by pronouns (я is often omitted in **Не знаю**). **Студент** = male undergraduate, **студентка** = female undergraduate; **аспирант/аспирантка** = graduate student; for mixed groups use masculine forms.",
+  "tables": "| | singular | plural |\n|---|---|---|\n| 1st | я | мы |\n| 2nd | ты (informal) | вы (formal or plural) |\n| 3rd | он / она / оно | они |",
+  "examples": [
+   {
+    "ru": "Кто это? Это Алексей Урманов?",
+    "en": "Who is that? Is that Aleksei Urmanov?"
+   },
+   {
+    "ru": "Нет, это не Урманов. Это Илья Кулик.",
+    "en": "No, it isn't Urmanov. It's Ilya Kulagin."
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.17",
+  "title": "Intonation in WH-questions",
+  "explanation": "In WH-questions (questions with кто, что, где, как ...) the focal word is pronounced higher than mid-level and the pitch falls sharply on the stressed syllable; the focal point is usually the stressed syllable of the last word.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.18",
+  "title": "Intonation in yes/no questions and statements: Это Нина? vs. Это Нина.",
+  "explanation": "Only intonation distinguishes the question **Это Нина?** from the statement **Это Нина.** Both start at mid-range; for a yes/no question sharply raise the pitch on the stressed syllable of the word you are asking about; for a statement, drop to the low range on the last stressed syllable.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Это Нина?",
+    "en": "Is that Nina?"
+   },
+   {
+    "ru": "Это Нина.",
+    "en": "That is Nina."
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.19",
+  "title": "Discussing location: где, здесь, дома",
+  "explanation": "**Где?** (where?) can be answered with **здесь** (here), **там** (there) or **дома** (at home). One can be дома without being physically inside the house (дом).",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.21",
+  "title": "Grammatical gender",
+  "explanation": "Russian nouns have grammatical gender, which has nothing to do with biology: masculine (replaced by **он**), feminine (**она**), neuter (**оно**). In the plural gender is not shown: **они** for all. The dictionary form is the Nominative case. Gender clues from the ending of the dictionary form: consonant (including -й) → masculine; -а or -я → generally feminine; -о or -е → neuter; plural endings -ы and -и. Exceptions: biology takes precedence — most men's nicknames (Дима) and some words for male relatives (папа, дедушка) end in -а/-я but are masculine. Most nouns ending in -ь are feminine, **but in this textbook the gender of nouns ending in -ь is always marked** in the vocabulary lists. The Nominative is used (1) for the subject of a sentence and (2) as the predicate nominative.",
+  "tables": "| Gender | Ending in Nominative | Examples |\n|---|---|---|\n| masculine (он) | consonant, -й | журнал, город, континент, музей |\n| feminine (она) | -а, -я | Наташа, Москва, студентка, блузка, фамилия |\n| neuter (оно) | -о, -е | письмо, слово, отчество, упражнение |",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.22",
+  "title": "Plurals of masculine and feminine nouns",
+  "explanation": "The basic plural ending is **-ы**, added after the final consonant of masculine nouns and replacing the final -а of feminine nouns. It is spelled **-и** when the last consonant (after dropping any vowel ending) is г, к, х (velars) or ж, ч, ш, щ (hushers) — the «книги» rule. Neuter plurals are introduced in Chapter 2 (the one neuter plural known so far is дела).",
+  "tables": "| Singular | Plural | Rule |\n|---|---|---|\n| студент | студенты | + -ы |\n| журнал | журналы | + -ы |\n| газета | газеты | -а → -ы |\n| буква | буквы | -а → -ы |\n| звук | звуки | к → -и |\n| карандаш | карандаши | ш → -и |\n| студентка | студентки | к → -и |\n| книга | книги | г → -и |",
+  "examples": [
+   {
+    "ru": "Это книги и журналы.",
+    "en": "These are books and magazines."
+   }
+  ]
+ },
+ {
+  "chapter": 1,
+  "section": "1.23",
+  "title": "Expressing ownership",
+  "explanation": "**мой, твой, наш, ваш** (my, your informal, our, your formal/plural) change form to match the gender and number of the thing owned. **его, её, их** (his, her, their) never change. твой follows the мой pattern; ваш follows the наш pattern. Plural мои/твои are two syllables with stress on the second (мои́). Possessive endings resemble noun endings: masculine = consonant (-й counts), feminine -а/-я, neuter -е/-ё, plural -и.",
+  "tables": "| Meaning | Masculine | Feminine | Neuter | Plural |\n|---|---|---|---|---|\n| my | мой журнал | моя книга | моё письмо | мои журналы |\n| your (informal) | твой журнал | твоя книга | твоё письмо | твои журналы |\n| his | его журнал | его книга | его письмо | его журналы |\n| her | её журнал | её книга | её письмо | её журналы |\n| our | наш журнал | наша книга | наше письмо | наши журналы |\n| your (formal/pl.) | ваш журнал | ваша книга | ваше письмо | ваши журналы |\n| their | их журнал | их книга | их письмо | их журналы |",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.24",
+  "title": "At the airport (В аэропорту)",
+  "explanation": "Practice dialogue using possessives and plurals: визы, паспорт, билеты, чемоданы, сумки.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.26",
+  "title": "Pronunciation and spelling: soft-series vowels",
+  "explanation": "The soft-series vowels я, е, ё, ю, и have two functions: after a consonant they indicate that the consonant is soft; after a vowel or at the beginning of a word, я, е, ё, ю (not и) are pronounced with a distinct [y] onset (моя, твоё, знаю; я, юбка). Hard-series vowels are а, э, о, у, ы.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.27",
+  "title": "Pronunciation: stressed vs. unstressed е and я",
+  "explanation": "Like о and а, the vowels е and я vary: stressed (full) vs. unstressed (reduced). They can indicate softness of the preceding consonant or a distinct [y]-onset at the beginning of a word or after a vowel. Stressed: [yeh] at the start or after a vowel (ехать); [eh] after a soft consonant (привет); [yah] (Ян, яблоко) / [ah] after a soft consonant (меня stressed -я). Unstressed: [yih] (его); [ih] after a soft consonant (меня; десять); я at the end of a word is [yuh] after a vowel (Россия) or [uh] after a soft consonant (имя). The book advises mimicking what you hear instead of memorizing these descriptions.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 1,
+  "section": "1.28",
+  "title": "Word study: days, months, cognates (Слова, слова, слова)",
+  "explanation": "Days of the week (дни недели): понедельник, вторник, среда, четверг, пятница, суббота, воскресенье. Months (месяцы): январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь. Days and months are not capitalized. Russian and English share many cognates (компьютер, баскетбол); apply the pronunciation rules when reading them.",
+  "tables": "",
+  "examples": [],
+  "note": "Section number inferred; the book presents this as an unnumbered \"Word Study\" box in Part 4."
+ },
+ {
+  "chapter": 2,
+  "section": "2.1",
+  "title": "Introduction to verb conjugation: живёт, живут",
+  "explanation": "Changing a verb's form to agree with its subject is called conjugation. New forms: **живёт** (he/she/it lives) and **живут** (they live). The subject may follow the verb. **кто** always takes a singular verb (живёт) even if a plural answer is expected.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Здесь живут Силины.",
+    "en": "The Silins live here."
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "section": "2.2",
+  "title": "Word order in questions and answers",
+  "explanation": "English usually needs subject–verb–rest. In Russian, important/new information is usually placed toward the end of the sentence; so the answer to the question often comes last, even if it is the subject.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.3",
+  "title": "Plurals of neuter nouns",
+  "explanation": "Singular neuter nouns end in -о (hard-series) or -е (soft-series). Plural: drop the vowel and add **-а** (after -о) or **-я** (after -е/-ие). Stress shifts are common with two-syllable nouns in -о (marked [!] in the book).",
+  "tables": "| Singular | Plural |\n|---|---|\n| окно | окна |\n| письмо | письма |\n| слово | слова |\n| платье | платья |\n| упражнение | упражнения |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.4",
+  "title": "Whose? (чей, чья, чьё, чьи)",
+  "explanation": "The question word for \"whose\" agrees with the noun it modifies, like мой: **чей** (m.), **чья** (f.), **чьё** (n.), **чьи** (pl.). A typical answer starts with Это...; the word Это never changes.",
+  "tables": "| m. | f. | n. | pl. |\n|---|---|---|---|\n| чей | чья | чьё | чьи |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.5",
+  "title": "Adjectives: gender and number",
+  "explanation": "Adjectives agree in gender and number with the noun they describe, just like possessives and чей. Dictionary form is masculine. Basic endings: -ый/-ий/-ой (m.), -ая (f.), -ое (n.), -ые/-ие (pl.). Stressed masculine ending is spelled -ой (большой). Drop the masculine ending and add the right one.",
+  "tables": "| m. | f. | n. | pl. |\n|---|---|---|---|\n| новый | новая | новое | новые |\n| маленький | маленькая | маленькое | маленькие |\n| большой | большая | большое | большие |\n| хороший | хорошая | хорошее | хорошие |\n| какой | какая | какое | какие |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.6",
+  "title": "Spelling rules",
+  "explanation": "Three spelling rules: (1) **«книги» rule**: write и (never ы) after г, к, х, ж, ч, ш, щ — in plural noun endings (книги, мальчики, этажи) and in masculine/plural adjective endings (маленький, хорошие). (2) **«хорошее» rule**: unstressed о becomes е after ж, ч, ш, щ, ц (neuter adjective хорошее; but большое because the ending is stressed). (3) **«рояли» rule**: write и (never ы) to replace -ь, -й, -я in forming noun plurals (рояль → рояли, дверь → двери, музей → музеи, кухня → кухни).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "рояль — рояли",
+    "en": "piano — pianos"
+   },
+   {
+    "ru": "кухня — кухни",
+    "en": "kitchen — kitchens"
+   },
+   {
+    "ru": "музей — музеи",
+    "en": "museum — museums"
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "section": "2.7",
+  "title": "Word order with тоже",
+  "explanation": "**Тоже** (also, too) links new information to preceding information of a similar kind and usually follows the new information.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Белка тоже живёт здесь.",
+    "en": "Belka lives here too."
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "section": "2.8",
+  "title": "Some unusual plurals",
+  "explanation": "Family nouns and a few masculines have irregular plurals. A small group of masculine nouns form the plural with a stressed -а (or -я after -ь).",
+  "tables": "| Singular | Plural |\n|---|---|\n| брат | братья |\n| сестра | сёстры |\n| жена | жёны |\n| муж | мужья |\n| сын | сыновья |\n| дочь | дочери |\n| мать | матери |\n| отец | отцы |\n| сосед | соседи |\n| профессор | профессора |\n| дом | дома |\n| адрес | адреса |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.9",
+  "title": "\"Fleeting vowel\" (-ец) nouns and nationalities",
+  "explanation": "Nouns like американец and отец drop the -е- of the last syllable in the plural (американцы, отцы). Many masculine nationality nouns follow this pattern. Female form: -ка; plural of -ец nouns (-цы) denotes males or a mixed group (females only: американки). Adjective: suffix -ск- + adjective ending. Nationalities and languages are not capitalized (place names are). In the glossary fleeting-vowel nouns are written американ(е)ц.",
+  "tables": "| Male | Female | Plural (mixed) | Adjective |\n|---|---|---|---|\n| американец | американка | американцы | американский |\n| канадец | канадка | канадцы | канадский |\n| мексиканец | мексиканка | мексиканцы | мексиканский |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.10",
+  "title": "Exclamations with какой",
+  "explanation": "To make an exclamation, use **какой (какая, какое, какие)** with an adjective and/or noun.",
+  "tables": "| Pattern | Example |\n|---|---|\n| Какая + adjective + noun | Какая красивая собака! |\n| Какая + adjective | Какая красивая! |\n| Какая + noun | Какая собака! |",
+  "examples": [
+   {
+    "ru": "Какая красивая собака!",
+    "en": "What a beautiful dog!"
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "section": "2.11",
+  "title": "Intonation in exclamations",
+  "explanation": "Exclamations of this type have a characteristic intonation that the book teaches by audio; no further grammar rule.",
+  "tables": "",
+  "examples": [],
+  "note": "Audio/intonation section; not summarized further."
+ },
+ {
+  "chapter": 2,
+  "section": "2.12",
+  "title": "Voiced and voiceless consonants",
+  "explanation": "Many Russian consonants form voiced–voiceless pairs (б–п, в–ф, г–к, д–т, ж–ш, з–с).",
+  "tables": "| voiced | б | в | г | д | ж | з |\n|---|---|---|---|---|---|---|\n| voiceless | п | ф | к | т | ш | с |",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.13",
+  "title": "Final devoicing: the \"Stroganoff effect\"",
+  "explanation": "Voiced consonants are not pronounced at the end of a word; the voiceless counterpart is pronounced instead (Строганов sounds like Строганоф).",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.14",
+  "title": "Assimilation: the \"Vodka effect\"",
+  "explanation": "Just as English speakers unconsciously pronounce a final written -s as [z] after a voiced consonant (kids vs. kits), Russian speakers unconsciously assimilate neighboring consonants in voicing: the first consonant takes on the voicing of the one that follows it (водка is pronounced as if written вотка).",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 2,
+  "section": "2.15",
+  "title": "Summary tables (Это надо знать)",
+  "explanation": "Adjective summary: какой/какая/какое/какие; новый/новая/новое/новые; маленький...; большой...; хороший... . Possessives: чей/чья/чьё/чьи; мой/моя/моё/мои; твой/твоя/твоё/твои; наш/наша/наше/наши; ваш/ваша/ваше/ваши. Noun plurals: masculine — usually -ы after a hard consonant; fleeting vowel (канадец → канадцы, отец → отцы); «книги» rule (внук → внуки, этаж → этажи); -ь/-й → -и (рояль → рояли, музей → музеи); stressed -а subset (адрес → адреса, дом → дома). Feminine — -а/-я → -ы/-и (квартира → квартиры, фамилия → фамилии), «книги» rule (книга → книги, студентка → студентки), -ь → -и (дверь → двери). Neuter — -о/-е → -а/-я (слово → слова, упражнение → упражнения), with common unpredictable stress shifts (окно → окна, письмо → письма).",
+  "tables": "",
+  "examples": [],
+  "note": "Section number inferred (\"Это надо знать\" end-of-chapter summary)."
+ },
+ {
+  "chapter": 3,
+  "section": "3.1",
+  "title": "Verbs: present tense",
+  "explanation": "English has several present-tense forms (she reads, she is reading, she has been reading); Russian has only one present-tense form: она читает.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Лена, что ты делаешь? Читаешь?",
+    "en": "Lena, what are you doing? Reading?"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.2",
+  "title": "-ешь verbs: basic (читать) type",
+  "explanation": "The largest group of Russian verbs is conjugated like читать. The stem ends in a vowel (чита-, гуля-) and the endings are unstressed; most begin with -е-. Named after the ending of the ты form (some books call it the \"first conjugation\"). Other verbs of this type: делать, отдыхать, гулять, знать, понимать, работать. Most infinitives end in -ть.",
+  "tables": "| | | stem + ending |\n|---|---|---|\n| я | читаю | чита-ю |\n| ты | читаешь | чита-ешь |\n| он, она | читает | чита-ет |\n| мы | читаем | чита-ем |\n| вы | читаете | чита-ете |\n| они | читают | чита-ют |",
+  "examples": []
+ },
+ {
+  "chapter": 3,
+  "section": "3.3",
+  "title": "-ешь verbs: жить variation",
+  "explanation": "A smaller group of -ешь verbs has a consonant stem (жив-) and stressed endings, most beginning with -ё- (they can be called \"-ём verbs\"). ё occurs only in stressed syllables. Because the stem ends in a consonant, the я form ends in -у (not -ю) and the они form in -ут (not -ют). Идти is also a -ёшь verb like жить.",
+  "tables": "| | жить (to live) |\n|---|---|\n| я | живу |\n| ты | живёшь |\n| он, она | живёт |\n| мы | живём |\n| вы | живёте |\n| они | живут |",
+  "examples": [
+   {
+    "ru": "Здесь живёт музыкант?",
+    "en": "Does a musician live here?"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.4",
+  "title": "Telling where someone lives: the Prepositional case",
+  "explanation": "To tell where someone lives, works or is located, Russian uses the prepositions **в** and **на** followed by the Prepositional case. **В** is used mostly with physical locations (in a city, at a university); **на** mostly with events (at a football game, at work) and for \"on\" (on the table); exceptions exist (на почте). The change of ending to show function is called declension. The Prepositional case always follows a preposition. There are six cases in Russian altogether. Basic singular ending: **-е**; a few noun types take **-и**. Indeclinable, foreign or little-known city names use «в городе + Nominative», state names «в штате ...», Canadian provinces «в провинции ...».",
+  "tables": "| Nominative type | Rule | Example |\n|---|---|---|\n| Neuter -ие | -ие → -ии | упражнение → в упражнении |\n| Feminine -ия | -ия → -ии | Россия → в России |\n| Feminine -ь | -ь → -и | дверь → на двери |\n| All other types | delete final vowel, -й or -ь; add -е | Новгород → в Новгороде; концерт → на концерте; музей → в музее; рояль → на рояле; письмо → в письме; Москва → в Москве; работа → на работе; семья → в семье |",
+  "examples": [
+   {
+    "ru": "— Где ты живёшь? В Санкт-Петербурге? — Нет, я живу в Москве.",
+    "en": "\"Where do you live? In St. Petersburg?\" \"No, I live in Moscow.\""
+   },
+   {
+    "ru": "Сергей Петрович на работе.",
+    "en": "Sergei Petrovich is at work."
+   },
+   {
+    "ru": "в городе Таллахасси",
+    "en": "in the city of Tallahassee"
+   },
+   {
+    "ru": "в штате Флорида",
+    "en": "in the state of Florida"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.5",
+  "title": "-ешь verbs: писать variation",
+  "explanation": "A third type of -ешь verb has a consonant stem (пиш-) and shifting stress: the stress is on the ending of the я form (пишу) and shifts one syllable back onto the stem for the other forms. Because of the stem change (с → ш) the pattern appears in all forms of писать. Ехать is a consonant-stem -ешь verb, very much like писать.",
+  "tables": "| | писать (to write) |\n|---|---|\n| я | пишу |\n| ты | пишешь |\n| он, она | пишет |\n| мы | пишем |\n| вы | пишете |\n| они | пишут |",
+  "examples": [
+   {
+    "ru": "Я пишу статью.",
+    "en": "I'm writing an article."
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.6",
+  "title": "Verb stress patterns (summary)",
+  "explanation": "The verbs читать, жить and писать demonstrate the three main stress patterns of Russian verbs: **stem stress** (stress always on the stem: читаю, читаешь ...), **ending stress** (always on the ending: живу, живёшь ...), **shifting stress** (on the ending of the я form, then back on the stem in the other forms: пишу, пишешь ...).",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 3,
+  "section": "3.7",
+  "title": "Accusative case of nouns",
+  "explanation": "The direct object of a verb is in the Accusative case; the subject is in the Nominative (the dictionary form). In Russian, case endings (not word order) are the main indicator of subject and object. Most Accusative forms (singular and plural) are identical to Nominative forms; the exceptions are feminine nouns in -а/-я (and \"masquerading masculines\" like папа), which change -а → -у and -я → -ю. Masculine singular animates and all plural animates are covered later (5.6 and Lesson 8). English once had cases; they survive in pronouns (I/me, he/him).",
+  "tables": "| Nominative type | Accusative |\n|---|---|\n| Feminine -а/-я (and masculines like папа) | delete -а/-я; add -у/-ю: статья → статью, Вова → Вову |\n| All other types, singular and plural (except masculine singular animates and all plural animates) | no change: журнал, письмо, упражнение, дверь, книги |",
+  "examples": [
+   {
+    "ru": "Я читаю статью.",
+    "en": "I'm reading an article."
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.8",
+  "title": "Adverbs related to adjectives",
+  "explanation": "Many Russian adjectives have a corresponding adverb in **-о**: delete the adjective ending and add -о (оригинальный → оригинально, хороший → хорошо). Stress occasionally moves when the adverb is formed.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Как хорошо играет!",
+    "en": "He plays so well!"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.9",
+  "title": "Expressing opinions: Это легко!",
+  "explanation": "Predicate forms that look identical to adverbs can be used with **Это** or **Как** to express an opinion.",
+  "tables": "| Это ... | Как ... |\n|---|---|\n| Это ужасно! — It's terrible! | Как ужасно! — How awful! |\n| Это легко! — It's easy! | Как трудно! — How hard! |\n| Это хорошо! — It's good! | |",
+  "examples": [
+   {
+    "ru": "Это ужасно!",
+    "en": "It's/That's terrible!"
+   },
+   {
+    "ru": "Это легко!",
+    "en": "It's/That's easy!"
+   },
+   {
+    "ru": "Как трудно!",
+    "en": "How hard!"
+   },
+   {
+    "ru": "Так это ваша новая квартира?",
+    "en": "So this is your new apartment?"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.10",
+  "title": "Going places: verbs of motion and destinations",
+  "explanation": "Russian distinguishes going on foot (**идти**; includes trips in town where no vehicle is implied) from going by vehicle (**ехать**; also trips whose distance implies a vehicle, e.g., St. Petersburg to Moscow or going abroad). Destination is shown with в or на + Accusative (куда?), while location uses в/на + Prepositional (где?): Он живёт в Москве vs. Он едет в Москву. в = mostly physical destinations (to a city, restaurant); на = mostly events (a football game, work) and open spaces (a stadium, a bus stop); exceptions: на почту. Special word for going home: **домой**.",
+  "tables": "| | идти (on foot) | ехать (by vehicle) |\n|---|---|---|\n| я | иду | еду |\n| ты | идёшь | едешь |\n| он, она | идёт | едет |\n| мы | идём | едем |\n| вы | идёте | едете |\n| они | идут | едут |",
+  "examples": [
+   {
+    "ru": "Я иду в аптеку.",
+    "en": "I'm going to the drugstore."
+   },
+   {
+    "ru": "Они едут в Москву.",
+    "en": "They're going (by vehicle) to Moscow."
+   },
+   {
+    "ru": "Он живёт в Москве.",
+    "en": "He lives in Moscow."
+   },
+   {
+    "ru": "Он едет в Москву.",
+    "en": "He is going to Moscow."
+   },
+   {
+    "ru": "Куда ты идёшь? — В театр.",
+    "en": "Where are you going? — To the theater."
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.11",
+  "title": "Word order in WH-questions; expressing English \"do\"",
+  "explanation": "Russian has no equivalent of the auxiliary \"do/does\": a simple present-tense verb form is enough (Ты читаешь? = Do you read? / Are you reading?). The book also covers the placement of the focal word in WH-questions. Directions vocabulary appears in this Part: направо (to the right), налево (to the left), рядом (nearby).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Лена, что ты делаешь?",
+    "en": "Lena, what are you doing?"
+   }
+  ],
+  "note": "Only the checklist and dialogue were readable for this section; no detailed rule text extracted."
+ },
+ {
+  "chapter": 3,
+  "section": "3.12",
+  "title": "Giving and soliciting opinions: по-моему",
+  "explanation": "To emphasize that you are expressing your own opinion, use the parenthetical **по-моему** (in my opinion). To ask someone's opinion, begin with **Как по-вашему (по-твоему)...?** An infinitive phrase (писать книги) can combine with a predicate form (трудно) to ask whether one thinks doing something is difficult.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "— Кто выигрывает? — По-моему, Вова.",
+    "en": "\"Who's winning?\" \"Vova, I think.\""
+   },
+   {
+    "ru": "Как по-твоему, писать книги трудно?",
+    "en": "What do you think, is writing books difficult?"
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.13",
+  "title": "Playing a sport or game: играть в + Accusative",
+  "explanation": "To say you play a sport or game, use играть в + Accusative (играть в шахматы, играть в теннис). Шахматы (chess) is always plural. (Contrast играть на + Prepositional for instruments, 4.11.)",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "играть в шахматы",
+    "en": "to play chess"
+   },
+   {
+    "ru": "Вы играете в теннис?",
+    "en": "Do you play tennis?"
+   }
+  ],
+  "note": "Rule restated from the Chapter 4 case summary; the Chapter 3 text for this section was only partly readable."
+ },
+ {
+  "chapter": 3,
+  "section": "3.14",
+  "title": "Subordinate clauses with где, кто, что, почему, как",
+  "explanation": "A main clause plus a subordinate clause: the question word (где, кто, что, почему, как) introduces the subordinate clause. The question word links the subordinate clause to the main clause.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Я знаю, где она живёт.",
+    "en": "I know where she lives."
+   },
+   {
+    "ru": "Я не знаю, кто здесь живёт.",
+    "en": "I don't know who lives here."
+   },
+   {
+    "ru": "Я не понимаю, что они делают.",
+    "en": "I don't understand what they're doing."
+   },
+   {
+    "ru": "Я знаю, что он живёт здесь.",
+    "en": "I know that he lives here."
+   },
+   {
+    "ru": "Я понимаю, почему он это делает.",
+    "en": "I understand why he does that."
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "section": "3.15",
+  "title": "Intonation in или-questions",
+  "explanation": "Или-questions present a choice between two alternatives. Intonation starts at mid-level, jumps up so the stressed syllable of the first alternative is the high point, then drops back to mid-level; on the stressed syllable of the second alternative it drops to the lowest level.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Вова, ты читаешь или слушаешь?",
+    "en": "Vova, are you reading or listening?"
+   }
+  ],
+  "note": "Section number not printed in the OCR; placed after 3.14 as in the book."
+ },
+ {
+  "chapter": 4,
+  "section": "4.1",
+  "title": "Possession (to have): У тебя есть телевизор?",
+  "explanation": "To ask about or express possession, use <**у** + possessor in Genitive + **есть** + item in Nominative>. This construction replaces a verb \"to have\". The thing possessed stays in the Nominative because it is the grammatical subject; **есть** is an unchanging form meaning \"there is / there are\". тебя is the Genitive form of ты.",
+  "tables": "| Nominative | Genitive |\n|---|---|\n| я | меня |\n| ты | тебя |\n| мы | нас |\n| вы | вас |\n| они | их |\n(он/она → его/её; после предлога: у него, у неё, у них. See 5.5.)",
+  "examples": [
+   {
+    "ru": "У тебя есть телевизор?",
+    "en": "Do you have a TV?"
+   },
+   {
+    "ru": "У меня есть ванна, но нет воды.",
+    "en": "I have a bathtub, but no water."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.2",
+  "title": "Intonation in есть questions and answers",
+  "explanation": "When asking about the existence of something, the word **есть** must be the high point of the question. Answers: Да. / Есть. / Да, есть.",
+  "tables": "",
+  "examples": []
+ },
+ {
+  "chapter": 4,
+  "section": "4.3",
+  "title": "Genitive of nouns: missing, lacking = нет + Genitive",
+  "explanation": "To say something is missing or that you don't have something, use <**нет** + Genitive> of the thing(s) lacking. A sentence can have two Genitives for two different reasons and no Nominative (У них нет ванны). Also used to say someone is not present (Лены нет дома).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "У неё нет ванны, а у меня нет душа.",
+    "en": "She doesn't have a bathtub, and I don't have a shower."
+   },
+   {
+    "ru": "У них нет ванны.",
+    "en": "They don't have a bathtub."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.4",
+  "title": "Possession phrases without есть",
+  "explanation": "Есть is generally omitted when the existence (presence or absence) of the item is not what is being asked or stated, but a description or attribute of it is (it is already known to exist).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Какие у вас проблемы?",
+    "en": "What kinds of problems do you have?"
+   },
+   {
+    "ru": "У нас новый дом!",
+    "en": "We have a new building!"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.5",
+  "title": "Intonation in possession questions and answers without есть",
+  "explanation": "In an «у» phrase question without есть, the high point is the stressed syllable of the point of inquiry; the stressed syllable of the answer drops to the low level.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "У тебя японский телевизор?",
+    "en": "Do you have a Japanese TV?"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.6",
+  "title": "-ишь verbs: basic (говорить) type",
+  "explanation": "The second major group of verbs is the -ишь conjugation (some books: \"second conjugation\"). It differs from -ешь verbs in three ways: (1) the я ending is **-ю**, whether the stem ends in a vowel or consonant (written **-у** only when required by the «вижу» spelling rule); (2) the vowel in the ending of the ты, он/она, мы, вы forms is **-и-** instead of -е-; (3) the они ending is **-ят** (**-ат** when required by the «вижу» spelling rule).",
+  "tables": "| | говорить (to speak) | любить (to like, love) |\n|---|---|---|\n| я | говорю | люблю |\n| ты | говоришь | любишь |\n| он, она | говорит | любит |\n| мы | говорим | любим |\n| вы | говорите | любите |\n| они | говорят | любят |",
+  "examples": [
+   {
+    "ru": "Почему ты говоришь, что её мать несимпатичная?",
+    "en": "Why do you say that her mother isn't nice?"
+   },
+   {
+    "ru": "Не все любят классику.",
+    "en": "Not everybody likes classical music."
+   }
+  ],
+  "note": "Only the любить column is quoted in the book text read; говорить is the same pattern (говорю, говоришь ... говорят) as in the vocabulary key forms."
+ },
+ {
+  "chapter": 4,
+  "section": "4.7",
+  "title": "Stem-changing verbs",
+  "explanation": "Many -ешь and -ишь verbs change the final consonant of the stem. At first, memorize the conjugation patterns as you meet them; they fall into several large groups (see Appendix H, p. 353). In -ешь verbs the change appears in all forms (с → ш: пишу, пишешь, ... пишут). In -ишь verbs the change appears only in the я form. Examples, one per stress pattern: видеть (stem stress), спать (ending stress), любить (shifting stress: люблю, любишь).",
+  "tables": "| | видеть | спать | любить |\n|---|---|---|---|\n| я | вижу | сплю | люблю |\n| ты | видишь | спишь | любишь |\n| он, она | видит | спит | любит |\n| мы | видим | спим | любим |\n| вы | видите | спите | любите |\n| они | видят | спят | любят |",
+  "examples": [],
+  "note": "Forms of видеть and спать come from the vocabulary key forms."
+ },
+ {
+  "chapter": 4,
+  "section": "4.8",
+  "title": "Spelling rule («вижу» rule)",
+  "explanation": "After the consonants г, к, х, ж, ч, ш, щ, write у (not ю) and а (not я). This is why видеть has the я-form вижу (not *вижю) and why учиться has учусь / учатся.",
+  "tables": "",
+  "examples": [],
+  "note": "Statement of the rule follows the book's references to the «вижу» rule in 4.6 and 4.19; the section text itself was not extracted."
+ },
+ {
+  "chapter": 4,
+  "section": "4.9",
+  "title": "Genitive: possession with nouns (у + Genitive noun)",
+  "explanation": "<У + Genitive pronoun> expresses \"to have\"; <у + Genitive noun> (as with нет) can also render \"have\" sentences.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "У директора есть дети?",
+    "en": "Does the director have children?"
+   },
+   {
+    "ru": "У Вовы завтра контрольная.",
+    "en": "Vova has a test tomorrow."
+   },
+   {
+    "ru": "сестра — у сестры ...",
+    "en": "(my) sister has ..."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.10",
+  "title": "Genitive: noun linkage",
+  "explanation": "The Genitive can link two nouns, as \"'s\" and \"of\" do in English, to show possession or other relations. The Genitive noun follows the noun it modifies.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Где остановка автобуса?",
+    "en": "Where's the bus stop?"
+   },
+   {
+    "ru": "пылесос соседа",
+    "en": "the neighbor's vacuum cleaner"
+   },
+   {
+    "ru": "кроссовки Вовы",
+    "en": "Vova's sneakers"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.11",
+  "title": "Playing an instrument: играть на + Prepositional",
+  "explanation": "Playing an instrument is rendered by <**играть на** + Prepositional case> of the instrument (versus играть в + Accusative for sports and games).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Саша хорошо играет на рояле.",
+    "en": "Sasha plays the piano well."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.12",
+  "title": "The prepositions в and на",
+  "explanation": "Both govern the Prepositional case when used to indicate location. **В**: in, inside. **На**: on; at (a function or event); to play an instrument (играть на ...); idiomatically with some places (на почте, на работе). Compare 3.4.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Лена живёт в Москве.",
+    "en": "Lena lives in Moscow."
+   },
+   {
+    "ru": "Мой паспорт в сумке.",
+    "en": "My passport is in the bag."
+   },
+   {
+    "ru": "У них на балконе цветы.",
+    "en": "They have flowers on the balcony."
+   },
+   {
+    "ru": "Книги на столе.",
+    "en": "The books are on the table."
+   },
+   {
+    "ru": "Дима на концерте.",
+    "en": "Dima is at a concert."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.13",
+  "title": "The preposition о (об) + Prepositional: about",
+  "explanation": "The preposition **о** followed by the Prepositional case expresses \"about\". Before a word beginning with а, э, и, о or у, о becomes **об** (a \"buffer consonant\", like a/an in English). О чём...? = about what? О ком...? = about whom?",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Мы говорим о дедушке, о концерте, о Москве, о Японии.",
+    "en": "We talk about grandfather, the concert, Moscow, Japan."
+   },
+   {
+    "ru": "Мы читаем об Америке, об экологии, об институте, об океане, об университете.",
+    "en": "We read about America, ecology, the institute, the ocean, the university."
+   },
+   {
+    "ru": "Джим, расскажите об Америке.",
+    "en": "Jim, tell us about America."
+   }
+  ],
+  "note": "Section number inferred from sequence (the heading was partly unreadable)."
+ },
+ {
+  "chapter": 4,
+  "section": "4.14",
+  "title": "Past tense",
+  "explanation": "Remove -ть from the infinitive and add -л (masculine singular), -ла (feminine singular), -ло (neuter singular) or -ли (plural, and formal singular вы). The verb agrees with the subject in gender and number. Russian has no compound past forms (was reading, have read, had read, had been reading): both «He was watching TV» and «He watched TV» are Он смотрел телевизор.",
+  "tables": "| | Ending | Examples |\n|---|---|---|\n| Masculine singular (я, ты, он) | -л | работал, гулял, видел |\n| Feminine singular (я, ты, она) | -ла | работала, гуляла, видела |\n| Neuter singular (оно) | -ло | работало, гуляло, видело |\n| Plural / formal (мы, вы, они) | -ли | работали, гуляли, видели |",
+  "examples": [
+   {
+    "ru": "Он смотрел телевизор.",
+    "en": "He watched / was watching TV."
+   }
+  ],
+  "note": "Section number inferred from sequence."
+ },
+ {
+  "chapter": 4,
+  "section": "4.15",
+  "title": "Expressing was, were (был, была, было, были)",
+  "explanation": "In the present tense \"to be\" is not normally expressed (я студентка), but past-tense forms of быть are obligatory: был, была (stress on the ending), было, были. Don't confuse with the auxiliary \"was/were\" in \"He was reading\", which Russian does not have.",
+  "tables": "| он | она | оно | они |\n|---|---|---|---|\n| был | была | было | были |",
+  "examples": [
+   {
+    "ru": "Они были в кухне.",
+    "en": "They were in the kitchen."
+   },
+   {
+    "ru": "Она была дома.",
+    "en": "She was at home."
+   },
+   {
+    "ru": "Это было ужасно.",
+    "en": "That was terrible."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.16",
+  "title": "Speaking a language: говорить по-...",
+  "explanation": "To express speaking a certain language use говорить with an adverb composed of **по-** plus a form derived from the nationality adjective (without the final -й). Nationalities and languages are not capitalized except as the first word of a sentence.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "говорить по-русски",
+    "en": "to speak Russian"
+   },
+   {
+    "ru": "говорить по-английски",
+    "en": "to speak English"
+   },
+   {
+    "ru": "говорить по-немецки",
+    "en": "to speak German"
+   },
+   {
+    "ru": "говорить по-французски",
+    "en": "to speak French"
+   },
+   {
+    "ru": "говорить по-японски",
+    "en": "to speak Japanese"
+   },
+   {
+    "ru": "Джим немного говорит по-русски.",
+    "en": "Jim speaks a little Russian."
+   }
+  ],
+  "note": "Section number inferred from sequence."
+ },
+ {
+  "chapter": 4,
+  "section": "4.17",
+  "title": "Double negatives",
+  "explanation": "Two negatives (никогда and не) in one sentence are perfectly proper in Russian. Many question words can be prefixed with ни- and used in negative sentences: что → ничего (Genitive/Accusative form); кто → никто (Nominative), никого (Genitive/Accusative).",
+  "tables": "| Question word | Negative |\n|---|---|\n| кто | никто (Nom.); никого (Gen./Acc.) |\n| что | ничего |\n| когда | никогда |",
+  "examples": [
+   {
+    "ru": "Наш лифт никогда не работает.",
+    "en": "Our elevator never works."
+   },
+   {
+    "ru": "Никого нет.",
+    "en": "There's no one there."
+   },
+   {
+    "ru": "Мы ничего не делаем.",
+    "en": "We're not doing anything."
+   },
+   {
+    "ru": "Никто не знает, где он.",
+    "en": "No one knows where he is."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.18",
+  "title": "Permission and prohibition: можно / нельзя",
+  "explanation": "To express permission and prohibition, use **можно** (may, is allowed) and **нельзя** (may not, is not allowed) with an infinitive.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Здесь можно курить?",
+    "en": "May one smoke here?"
+   },
+   {
+    "ru": "У нас нельзя играть громко.",
+    "en": "You can't (aren't allowed to) play loudly at our place."
+   },
+   {
+    "ru": "Джим, можно задать вам вопрос?",
+    "en": "Jim, may I ask you a question?"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.19",
+  "title": "Reflexive verb учиться",
+  "explanation": "Some verbs have a suffix: **-ся** after consonants and **-сь** after vowels. They are called reflexive verbs. Учиться is an -ишь reflexive verb; the я ending has -у- (not -ю-) and the они ending -а- (not -я-) as required by the «вижу» spelling rule. Учиться means to study / be a student at an institution (учиться в университете, учиться на факультете).",
+  "tables": "| | учиться |\n|---|---|\n| я | учусь |\n| ты | учишься |\n| он, она | учится |\n| мы | учимся |\n| вы | учитесь |\n| они | учатся |",
+  "examples": [
+   {
+    "ru": "Джим учится у нас в университете.",
+    "en": "Jim studies at our university."
+   },
+   {
+    "ru": "Я учусь на факультете журналистики.",
+    "en": "I'm majoring in journalism."
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.20",
+  "title": "To know and to know how: знать and уметь",
+  "explanation": "English \"to know\" by itself refers to knowing someone or something, and also occurs in \"to know how (to do something)\". Russian distinguishes: **знать** = to know (someone/something); **уметь** = to know how (also a regular vowel-stem -ешь verb).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Я знаю, что вы умеете чинить лифты.",
+    "en": "I know you know how to fix elevators."
+   },
+   {
+    "ru": "А что ещё вы умеете?",
+    "en": "What else do you know how to do?"
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "section": "4.21",
+  "title": "Summary of case uses (Это надо знать)",
+  "explanation": "**Nominative**: subject; predicate nominative. **Accusative**: direct object; в/на + destination (куда?); играть в + game/sport. **Genitive**: у + possessor (with есть); нет + missing item; linking two nouns. **Prepositional**: в/на + location (где?); играть на + instrument; на + transport; о/об + topic.",
+  "tables": "",
+  "examples": [],
+  "note": "Section number is not printed; this is the end-of-chapter case-uses summary table."
+ },
+ {
+  "chapter": 5,
+  "section": "5.1",
+  "title": "Prepositional case (singular): adjectives and possessives",
+  "explanation": "Adjectives, adjectives used as nouns, and possessives (and, in a later lesson, pronouns) also have Prepositional-case endings. Keep in mind hard/soft-series vowel letters, spelling rules (unstressed о → е after hushers) and stress; then the apparent variations are regular. Masculine and neuter: **-ом/-ем**; feminine: **-ой/-ей**; possessives: моём, моей, нашем, нашей.",
+  "tables": "| | m. | n. | f. |\n|---|---|---|---|\n| hard adjective | в новом (доме) | в новом (письме) | в новой (комнате) |\n| soft/shushers | в хорошем | в хорошем | в хорошей |\n| possessive | в моём | в моём | в моей |\n(Per the course handout: Prep. -ом / -ой / -ом / plural -ых.)",
+  "examples": [
+   {
+    "ru": "В моей комнате везде книги — на книжной полке.",
+    "en": "There are books everywhere in my room—on the bookshelf."
+   },
+   {
+    "ru": "У нас дома везде цветы: в столовой, на балконе, в кухне.",
+    "en": "At our house there are flowers everywhere: in the dining room, on the balcony, in the kitchen."
+   }
+  ],
+  "note": "Example endings in the table are constructed from the book's endings rule and handout; the book's own example column was OCR-unreadable."
+ },
+ {
+  "chapter": 5,
+  "section": "5.2",
+  "title": "End-stressed masculine nouns; Prepositional case in stressed -у",
+  "explanation": "Some masculine nouns take a stressed **-у** (not -е) in the Prepositional case after в/на (the handout example: мост — на мосту). Such forms are marked in the vocabulary lists.",
+  "tables": "",
+  "examples": [],
+  "note": "Only a summary line was read; see handout \"Noun Case Endings\"."
+ },
+ {
+  "chapter": 5,
+  "section": "5.3",
+  "title": "A productive suffix: -овать verbs",
+  "explanation": "Infinitives in -овать form a huge subgroup of -ешь verbs: the -ова- portion changes to -у-, then regular -ешь endings are added. Many are easily recognizable from English.",
+  "tables": "| | парковать |\n|---|---|\n| я | паркую |\n| ты | паркуешь |\n| он, она | паркует |\n| мы | паркуем |\n| вы | паркуете |\n| они | паркуют |",
+  "examples": [
+   {
+    "ru": "Папа паркует машину на улице.",
+    "en": "Dad parks the car on the street."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.4",
+  "title": "Wanting: хотеть",
+  "explanation": "**Хотеть** can be used with a noun (the thing wanted, Accusative) or with an infinitive. It is an irregular verb: я/ты/он forms follow the -ешь pattern, мы/вы/они follow the -ишь pattern.",
+  "tables": "| | хотеть | with noun | with infinitive |\n|---|---|---|---|\n| я | хочу | Я хочу новый рюкзак. | Я хочу слушать музыку. |\n| ты | хочешь | Ты хочешь кофе? | Что ты хочешь делать? |\n| он, она | хочет | Он (она) хочет машину. | Он (она) хочет купить ... |\n| мы | хотим | Мы хотим магнитофон. | Мы хотим учиться в Московском университете. |\n| вы | хотите | Вы хотите бутерброд? | Вы хотите гулять? |\n| они | хотят | Они хотят собаку. | Они хотят жить в Санкт-Петербурге. |",
+  "examples": [
+   {
+    "ru": "Я хочу новый рюкзак.",
+    "en": "I want a new backpack."
+   },
+   {
+    "ru": "Мы хотим учиться в Московском университете.",
+    "en": "We want to study at Moscow University."
+   },
+   {
+    "ru": "Они хотят жить в Санкт-Петербурге.",
+    "en": "They want to live in St. Petersburg."
+   }
+  ],
+  "note": "The sentence \"mixed -ешь/-ишь\" is a restatement of the printed forms (хочешь, хочет vs. хотим, хотите, хотят)."
+ },
+ {
+  "chapter": 5,
+  "section": "5.5",
+  "title": "Accusative case: pronouns",
+  "explanation": "Accusative case forms of personal pronouns are the same as the Genitive forms (see Lesson 4). The Accusative forms for he, she, it, they (его, её, их) take an initial **н-** when governed by a preposition (него, неё, них).",
+  "tables": "| Nominative | Accusative | Genitive |\n|---|---|---|\n| кто | кого | кого |\n| что | что | чего |\n| я | меня | меня |\n| ты | тебя | тебя |\n| он, оно | его | его |\n| она | её | её |\n| мы | нас | нас |\n| вы | вас | вас |\n| они | их | их |",
+  "examples": [
+   {
+    "ru": "Он говорит, что хорошо вас помнит.",
+    "en": "He says he remembers you well."
+   },
+   {
+    "ru": "Как тебя зовут?",
+    "en": "What's your name?"
+   },
+   {
+    "ru": "Ты меня не понимаешь?",
+    "en": "Don't you understand me?"
+   }
+  ],
+  "note": "Table filled from the book's statement \"same as Genitive\" and the Lesson 4 Genitive pronoun forms."
+ },
+ {
+  "chapter": 5,
+  "section": "5.6",
+  "title": "Accusative case: animate masculine nouns",
+  "explanation": "Animate masculine nouns have the same form in the Accusative as in the Genitive (and so do the words that modify them). Feminine -а/-я nouns (and \"masquerading masculines\") change -а/-я → -у/-ю; feminine -ь, neuters and inanimates: no change.",
+  "tables": "| Nominative type | Accusative ending | Examples |\n|---|---|---|\n| Feminine and masquerading masculines (-а/-я) | delete -а/-я; add -у/-ю | статья → статью; Вова → Вову; дядя → дядю |\n| Masculine animates | same as Genitive | директор → директора; американец → американца; преподаватель → преподавателя |\n| All other types (singular; plural except plural animates, covered in Lesson 8) | no change | упражнение; feminine -ь |",
+  "examples": [
+   {
+    "ru": "Вы хорошо знаете директора?",
+    "en": "Do you know the director well?"
+   },
+   {
+    "ru": "Почему ты не слушаешь преподавателя?",
+    "en": "Why aren't you listening to the teacher?"
+   },
+   {
+    "ru": "Валентина Сергеевна ждёт мужа.",
+    "en": "Valentina Sergeevna is waiting for her husband."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.7",
+  "title": "Reflexive verbs: past tense forms",
+  "explanation": "The reflexive principle from the present tense also holds in the past: if the form ends in a consonant, add **-ся**; if it ends in a vowel, add **-сь**.",
+  "tables": "| | родиться (past) |\n|---|---|\n| он | родился |\n| она | родилась |\n| они | родились |",
+  "examples": [
+   {
+    "ru": "Он родился на Кавказе.",
+    "en": "He was born in the Caucasus."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.8",
+  "title": "Verbs of motion: ходили куда = были где",
+  "explanation": "**Ходить** is related to идти (to go without a vehicle) but implies at least one round trip: going somewhere and returning. So «ходили куда» (Accusative) equals «были где» (Prepositional). For now use ходить only in the past tense.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Вчера мы ходили на выставку.",
+    "en": "Yesterday we went to an exhibit."
+   },
+   {
+    "ru": "Вчера мы были на выставке.",
+    "en": "Yesterday we were at an exhibit."
+   },
+   {
+    "ru": "У него есть не только книги, но и старые карты.",
+    "en": "He has not only books, but also old maps."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.9",
+  "title": "Intensifiers: так, такой",
+  "explanation": "**Очень** (very) is used with verbs, adverbs and adjectives. Stronger: **так** (with adverbs and verbs: so, so very, so much) and **такой (-ая, -ое, -ие)** (with nouns and adjectives, agrees with the noun: such, such a, so, a real).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Я очень люблю американский рок.",
+    "en": "I like American rock a lot!"
+   },
+   {
+    "ru": "По-моему, Саша очень хорошо играет классику.",
+    "en": "In my opinion, Sasha plays classical music really well."
+   },
+   {
+    "ru": "Это очень большая кухня.",
+    "en": "That's a very large kitchen."
+   },
+   {
+    "ru": "Потому ты так хорошо говоришь по-русски!",
+    "en": "That's why you speak Russian so well!"
+   },
+   {
+    "ru": "Это такая интересная книга!",
+    "en": "It is such an interesting book!"
+   },
+   {
+    "ru": "Лена такая красивая!",
+    "en": "Lena is so beautiful!"
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.10",
+  "title": "Being able: мочь",
+  "explanation": "**Мочь** (to be able; can) is conjugated: я могу, ты можешь, он может, мы можем, вы можете, они могут. Used with an infinitive.",
+  "tables": "| | мочь |\n|---|---|\n| я | могу |\n| ты | можешь |\n| он, она | может |\n| мы | можем |\n| вы | можете |\n| они | могут |",
+  "examples": [
+   {
+    "ru": "Я не могу пойти сегодня вечером в кино.",
+    "en": "I can't go to the movies tonight."
+   }
+  ],
+  "note": "Forms are from the vocabulary key forms; the section text itself was not extracted."
+ },
+ {
+  "chapter": 5,
+  "section": "5.11",
+  "title": "Genitive singular: adjectives and possessives",
+  "explanation": "Adjectives and possessives modifying Genitive singular nouns take their own endings: masculine and neuter **-ого/-его**, feminine **-ой/-ей**. The г in -ого/-его is pronounced [в] (as in его). Hard/soft vowels, spelling rules and stress explain the variations.",
+  "tables": "| | m./n. | f. |\n|---|---|---|\n| hard | -ого (проездного) | -ой (зубной) |\n| soft / hushers | -его (хорошего) | -ей (хорошей) |\n| possessives | моего, нашего | моей, нашей |",
+  "examples": [
+   {
+    "ru": "Нет моего размера.",
+    "en": "They don't have my size."
+   },
+   {
+    "ru": "У меня нет проездного билета.",
+    "en": "I don't have a bus pass."
+   },
+   {
+    "ru": "Тут нет хорошего кресла.",
+    "en": "There's no good armchair here."
+   },
+   {
+    "ru": "В киоске нет зубной пасты.",
+    "en": "There's no toothpaste at the kiosk."
+   },
+   {
+    "ru": "В нашем районе нет хорошей аптеки.",
+    "en": "There's no good drugstore in our neighborhood."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.12",
+  "title": "The dash (тире)",
+  "explanation": "The dash is used: (1) in affirmative equational sentences (A = B); (2) to replace part of a sentence (especially the predicate) that can easily be understood from context; (3) to set off a part of a sentence (such as an appositive) that specifies or explains the preceding word or phrase. In print a space is usually left on each side of the dash.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Джим — американец.",
+    "en": "Jim is an American."
+   },
+   {
+    "ru": "Таня — дочь моего старого друга.",
+    "en": "Tanya is the daughter of my old friend."
+   },
+   {
+    "ru": "Я редко езжу в Петербург, а он — в Москву.",
+    "en": "I rarely go to Petersburg, but he (goes) to Moscow."
+   }
+  ],
+  "note": "Section number inferred; heading text not extracted."
+ },
+ {
+  "chapter": 5,
+  "section": "5.13",
+  "title": "Pointing and distinguishing things: это vs. этот",
+  "explanation": "**Это** (this is, that is, these are, those are) is used in sentences of introduction and naming and never changes form. When you distinguish one thing from other similar things (This book is mine), **этот (эта, это, эти)** is an adjective that agrees in gender, number and case with the noun.",
+  "tables": "| Introducing (это never changes) | Distinguishing (этот agrees) |\n|---|---|\n| Это мой ковёр. | Этот ковёр мой. |\n| Это моё одеяло. | Это одеяло моё. |\n| Это моя подушка. | Эта подушка моя. |",
+  "examples": [
+   {
+    "ru": "Это мой ковёр.",
+    "en": "This is (that's) my rug."
+   },
+   {
+    "ru": "Этот ковёр мой.",
+    "en": "This (that) rug is mine."
+   },
+   {
+    "ru": "Нет, Илья Ильич, не этот, а вон тот.",
+    "en": "No, Ilya Ilyich, not that one, but the one over there."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.14",
+  "title": "Contrasting similar items: этот, тот",
+  "explanation": "To contrast two of the same items (this book is mine, and that book is hers) use **тот** (that) with **этот**. The form of этот or тот always agrees in gender, number and case with its noun. Note the unusual plural forms (эти vs. те).",
+  "tables": "| | this | that |\n|---|---|---|\n| masculine | этот сыр | тот шоколад |\n| feminine | эта выставка | та диета |\n| neuter | это пирожное | то (that) |\n| plural | эти | те |",
+  "examples": [
+   {
+    "ru": "этот сыр",
+    "en": "this cheese"
+   },
+   {
+    "ru": "тот шоколад",
+    "en": "that chocolate"
+   },
+   {
+    "ru": "эта выставка",
+    "en": "this exhibition"
+   },
+   {
+    "ru": "та диета",
+    "en": "that diet"
+   },
+   {
+    "ru": "это пирожное",
+    "en": "this pastry"
+   }
+  ],
+  "note": "Neuter тот and plural те completed from the stated pattern (то, те); the OCR of that table row was unreadable."
+ },
+ {
+  "chapter": 5,
+  "section": "5.15",
+  "title": "Accusative case: adjectives and possessives",
+  "explanation": "Only the feminine forms are new: feminine adjectives and possessives end **-ую/-юю** (and моя → мою). Masculine inanimate and neuter forms are the same as Nominative; masculine animates take the Genitive form (-ого/-его); plural inanimates are the same as Nominative.",
+  "tables": "| | Masculine inanimate | Masculine animate | Feminine | Neuter | Plural inanimate |\n|---|---|---|---|---|---|\n| new | новый (стол) | нового (друга) | новую (машину) | новое | новые |\n| good | хороший | хорошего | хорошую | хорошее | хорошие |\n| my | мой | моего | мою | моё | мои |",
+  "examples": [
+   {
+    "ru": "Моего научного руководителя вы знаете.",
+    "en": "You know my academic adviser."
+   },
+   {
+    "ru": "Видите высокого парня, который открывает бутылку?",
+    "en": "Do you see the tall guy who's opening the bottle?"
+   },
+   {
+    "ru": "Прежде всего — минеральную воду.",
+    "en": "First of all [we'd like] mineral water."
+   }
+  ],
+  "note": "Table filled from the stated rule plus the handout; examples from the book text."
+ },
+ {
+  "chapter": 5,
+  "section": "5.16",
+  "title": "Clause links: который",
+  "explanation": "A relative clause is introduced by a form of the relative pronoun **который** (who, which, that). It takes regular adjectival endings; its number and gender depend on the antecedent (the case depends on its role in its own clause). Relative pronouns must always be included in Russian and are always preceded by a comma.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Видите высокого парня, который открывает бутылку?",
+    "en": "Do you see the tall guy who's opening the bottle?"
+   },
+   {
+    "ru": "Соседка, которая живёт на втором этаже, очень симпатичная.",
+    "en": "The neighbor who lives on the second floor is very nice."
+   },
+   {
+    "ru": "Студенты, которые живут здесь, говорят по-русски.",
+    "en": "The students who live here speak Russian."
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "section": "5.17",
+  "title": "Round-trip and habitual travel: ходить, ездить",
+  "explanation": "**Ходить** and **ездить** (vehicle/distance) describe making one or more trips to a particular destination and returning. They can refer to a single completed round trip (past tense only) or habitual trips. A destination is usually stated.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Вчера мы ходили на выставку.",
+    "en": "Yesterday we went to the exhibition."
+   },
+   {
+    "ru": "Мы часто ходим в это кафе.",
+    "en": "We come to this cafe a lot."
+   },
+   {
+    "ru": "Я теперь редко езжу в Петербург.",
+    "en": "I rarely go to St. Petersburg these days."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.1",
+  "title": "Dative case forms",
+  "explanation": "The Dative case is used (among other uses) for expressing doing something to or for someone. Pronouns and noun endings: masculine/neuter **-у/-ю**; feminine -а/-я **-е** (-ия → -ии; -ь → -и); adjectives **-ому/-ему** (m./n.), **-ой/-ей** (f.); possessives моему/моей etc. The nouns мать and дочь insert -ер- before the -и ending. Masculine nouns in -а/-я (папа) take feminine endings. Internal patterns: мне–тебе, ему–кому–чему, нам–вам–им; -ому/-ему and -ой/-ей repeat in adjectives and possessives. Also: use **на ты** among family and peers, **на вы** with adults outside the family.",
+  "tables": "| Nominative | Dative |\n|---|---|\n| кто / что | кому / чему |\n| я, ты | мне, тебе |\n| он, оно / она | ему / ей |\n| мы, вы, они | нам, вам, им |\n\n| Noun type | Ending | Example |\n|---|---|---|\n| masculine/neuter | -у | брат → брату |\n| -й / -ь / -е | -ю | Сергей → Сергею; рояль → роялю; упражнение → упражнению |\n| feminine -а/-я | -е | сестра → сестре |\n| -ия | -ии | станция → станции |\n| feminine -ь | -и | дверь → двери |\n| мать, дочь | -и (after -ер-) | матери, дочери |",
+  "examples": [
+   {
+    "ru": "Вова, а почему ты говоришь Саше «ты»?",
+    "en": "Vova, why do you say «ty» to Sasha?"
+   }
+  ],
+  "note": "Feminine -а/-я Dative -е follows the handout (Noun Case Endings); the book table row was unreadable."
+ },
+ {
+  "chapter": 6,
+  "section": "6.2",
+  "title": "Telling your age: Сколько тебе лет? (numerals through 49)",
+  "explanation": "Age: <person in Dative + numeral + \"year\" word>. The \"year\" word: **год** with numerals ending in один; **года** with numerals ending in два, три, четыре; **лет** with all other numerals. After мало/много/сколько always лет. Do not ask an adult (one you address на вы) about age.",
+  "tables": "| Numeral | Year word |\n|---|---|\n| 1, 21, 31, 41 | год |\n| 2–4, 22–24, 32–34, 42–44 | года |\n| 5–20, 25–30, 35–40, 45–49 | лет |\n\nNumerals 13–19: тринадцать, четырнадцать, пятнадцать, шестнадцать, семнадцать, восемнадцать, девятнадцать; 20 двадцать; 30 тридцать; 40 сорок.",
+  "examples": [
+   {
+    "ru": "— Сколько тебе лет? — Мне двенадцать лет.",
+    "en": "\"How old are you?\" \"I'm twelve years old.\""
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.3",
+  "title": "Approximate age and cardinal numerals 50–100",
+  "explanation": "To express approximate age, put the \"year\" word before the numeral. Masculine nouns ending in -а/-я take feminine endings when declined, but adjectives and past verbs follow biology (masculine). In 50–80 the soft sign is in the middle of the word; 11–30 have it at the end.",
+  "tables": "| 50 | пятьдесят | 80 | восемьдесят |\n|---|---|---|---|\n| 60 | шестьдесят | 90 | девяносто |\n| 70 | семьдесят | 100 | сто |",
+  "examples": [
+   {
+    "ru": "Анне сорок пять лет.",
+    "en": "Anna is forty-five years old."
+   },
+   {
+    "ru": "Анне лет сорок пять.",
+    "en": "Anna is about forty-five years old."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.4",
+  "title": "Liking something: (мне) нравится ...",
+  "explanation": "A \"turned around\" construction: the person who likes is in the Dative; the thing liked is the grammatical subject. Use **нравится** for singular subjects, **нравятся** for plural subjects. The singular нравится can also be used with infinitives.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Нам нравится комната и нравится хозяйка.",
+    "en": "We like the room and (we) like the landlady."
+   },
+   {
+    "ru": "Вам нравится ваша новая квартира?",
+    "en": "Do you like your new apartment?"
+   },
+   {
+    "ru": "Вам нравятся ваши новые соседи?",
+    "en": "Do you like your new neighbors?"
+   },
+   {
+    "ru": "Нам нравится слушать классику.",
+    "en": "We like listening to classical music."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.5",
+  "title": "нравиться and любить",
+  "explanation": "Like English like and love, they overlap. **Любить** denotes greater depth of feeling and/or longer-term attachment. **Нравиться** is the only choice for first impressions; очень нравиться expresses a very positive attitude to something familiar but not truly \"loved\".",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Андрей и Наташа любят друг друга.",
+    "en": "Andrei and Natasha love each other."
+   },
+   {
+    "ru": "Я очень люблю музыку Моцарта.",
+    "en": "I really love Mozart's music."
+   },
+   {
+    "ru": "Мы любим играть в волейбол.",
+    "en": "We love to play volleyball."
+   },
+   {
+    "ru": "Мне нравится ваш город.",
+    "en": "I like your town."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.6",
+  "title": "Verbs: the future will, will be (буду)",
+  "explanation": "Russian doesn't normally express \"to be\" in the present, but expresses will/will be in the future with быть: forms can be used alone (Это будет сюрприз) or with infinitives to express future meanings (Я буду говорить тебе «вы»).",
+  "tables": "| | быть (future) |\n|---|---|\n| я | буду |\n| ты | будешь |\n| он, она | будет |\n| мы | будем |\n| вы | будете |\n| они | будут |",
+  "examples": [
+   {
+    "ru": "Теперь я буду говорить тебе «вы».",
+    "en": "Now (from now on) I'll use «вы»."
+   },
+   {
+    "ru": "Это будет сюрприз.",
+    "en": "It'll be a surprise."
+   },
+   {
+    "ru": "Что будете заказывать?",
+    "en": "What'll you have?"
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.7",
+  "title": "Command forms (imperatives)",
+  "explanation": "Take the они form, drop -ют/-ут or -ят/-ат to find the stem. Vowel stems → **-й(те)**; consonant stems → **-и(те)**. The «на ты» form is -й/-и, the «на вы» form -йте/-ите.",
+  "tables": "| -й(те) (vowel stems) | -и(те) (consonant stems) |\n|---|---|\n| Слушай(те)! | Пиши(те)! |\n| Читай(те)! | Помоги(те)! |\n| Играй(те)! | Смотри(те)! |",
+  "examples": [
+   {
+    "ru": "Читайте громко!",
+    "en": "Read loudly!"
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.8",
+  "title": "Numerals and the case after 1–4; ordinals",
+  "explanation": "**1**: один/одна/одно agrees with the gender of the noun. **2**: два (m., n.) / две (f.) + Genitive singular. **3, 4**: три, четыре + Genitive singular. Ordinals are adjectives (первый, второй, третий): третий is irregular (третий, третье, третья; Genitive третьего, третьей; Prepositional третьем, третьей; Dative третьему, третьей).",
+  "tables": "| Numeral | What happens | Example |\n|---|---|---|\n| 1 | один / одна / одно | У меня один стол, одна лампа и одно кресло. |\n| 2 | два (m., n.), две (f.) + Gen. sg. | У меня два брата и две сестры. |\n| 3, 4 | + Gen. sg. | В коридоре три студента. В этом доме четыре квартиры. |",
+  "examples": [
+   {
+    "ru": "На столе два письма.",
+    "en": "There are two letters on the table."
+   },
+   {
+    "ru": "В комнате две кровати.",
+    "en": "There are two beds in the room."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.9",
+  "title": "Calendar dates",
+  "explanation": "Which date: <ordinal numeral (neuter nominative) + month in Genitive>. Month names are masculine (Genitive: января, февраля, ... июля, августа, сентября, октября, ноября, декабря). Stress stays on the stem for the six months beginning with March and shifts to the ending for the six beginning with September. To give the weekday, begin with it in the Nominative.",
+  "tables": "| Nominative | Genitive |\n|---|---|\n| июль | июля |\n| август | августа |\n| сентябрь | сентября |\n| октябрь | октября |\n| ноябрь | ноября |\n| декабрь | декабря |",
+  "examples": [
+   {
+    "ru": "— Какое сегодня число? — Сегодня семнадцатое февраля.",
+    "en": "\"What's today's date?\" \"Today is the 17th of February.\""
+   },
+   {
+    "ru": "Сегодня среда, двадцать третье марта.",
+    "en": "Today is Wednesday, March 23."
+   }
+  ],
+  "note": "Other month genitives follow the same -я/-а pattern; only июль–декабрь were legible in the table."
+ },
+ {
+  "chapter": 6,
+  "section": "6.10",
+  "title": "Additional meanings of «у» phrases",
+  "explanation": "Besides possession, <у + Genitive> can mean at someone's place (у соседки), at our institution/country (у нас в университете, у нас в Америке), and \"in the family of\" (У меня и родители, и брат — врачи).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "— Нет, она у соседки.",
+    "en": "\"No, she's at a neighbor's.\""
+   },
+   {
+    "ru": "Джим учится у нас в университете.",
+    "en": "Jim studies at our university."
+   },
+   {
+    "ru": "У нас в Америке студенты и аспиранты обычно работают.",
+    "en": "In America, students and graduate students usually work."
+   },
+   {
+    "ru": "У меня и родители, и брат — врачи.",
+    "en": "My parents and brother are all doctors."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.11",
+  "title": "Missing in the past and future: не было, не будет + Genitive",
+  "explanation": "Present: <нет + Genitive>. Past: <не было + Genitive> (pronounced as one word with stress on не: [не́был]). Future: <не будет + Genitive>.",
+  "tables": "| Tense | Pattern | Example |\n|---|---|---|\n| Present | нет + Gen. | Лены нет дома. |\n| Past | не было + Gen. | Лены не было дома. |\n| Future | не будет + Gen. | Лены не будет дома. |",
+  "examples": [
+   {
+    "ru": "Правда, не было стола.",
+    "en": "True, there was no table."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.12",
+  "title": "Telling what you need: нужен, нужна, нужно, нужны",
+  "explanation": "<Dative of person + нужен (нужна, нужно, нужны) + Nominative of item needed>. The item needed is the grammatical subject, so the short form agrees with it in gender and number. Negated with не.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Мне нужна хорошая квартира.",
+    "en": "I need a good apartment."
+   },
+   {
+    "ru": "Моей сестре нужен новый компьютер.",
+    "en": "My sister needs a new computer."
+   },
+   {
+    "ru": "Тебе нужны новые сапоги.",
+    "en": "You need new boots."
+   },
+   {
+    "ru": "Мне стол не нужен.",
+    "en": "I don't need a table."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.13",
+  "title": "Having to / being supposed to: (не) надо + infinitive",
+  "explanation": "<Dative of person + (не) надо + infinitive> says someone must (shouldn't) / has to (doesn't have to) do something. With no person expressed the meaning is generic: one must (not).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Нам даже не надо покупать мебель.",
+    "en": "We don't even have to buy furniture."
+   },
+   {
+    "ru": "Кроме того, надо писать интересно, оригинально.",
+    "en": "Besides, one must write interestingly, creatively."
+   },
+   {
+    "ru": "Не надо здесь фотографировать.",
+    "en": "You're not supposed to take pictures here."
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "section": "6.14",
+  "title": "Short-form adjectives",
+  "explanation": "Short-form adjectives are used only predicatively (after a noun, pronoun or быть). They have no case forms; they reflect only gender and number of the antecedent. Short forms expressing emotions often go with neuter «Это» (Это очень скучно, Это хорошо).",
+  "tables": "| | m. | f. | n. | pl. | meaning |\n|---|---|---|---|---|---|\n| должен | должен | должна | должно | должны | should, supposed to |\n| похож | похож | похожа | похоже | похожи | similar, alike |\n| рад | рад | рада | (not common) | рады | glad, pleased |\n| уверен | уверен | уверена | уверено | уверены | sure, positive |",
+  "examples": [
+   {
+    "ru": "Я, к сожалению, должен идти.",
+    "en": "I, unfortunately, must be going."
+   },
+   {
+    "ru": "Я рада, что вам комната нравится.",
+    "en": "I'm glad that you like the room."
+   },
+   {
+    "ru": "Он очень похож на вас.",
+    "en": "He looks a lot like you."
+   }
+  ],
+  "note": "Usage notes: должен (obligation; from долг \"debt\") overlaps надо, which expresses necessity; \"should not\" is usually не надо; похож is usually followed by на + Accusative."
+ },
+ {
+  "chapter": 7,
+  "section": "7.1",
+  "title": "To study: учить and заниматься",
+  "explanation": "**Учить + Accusative** = to memorize or, colloquially, to study something specific (vocabulary, lines in a play, a foreign language). **Заниматься** (no object) = to study in general, to do homework.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Это английские слова, которые я учу.",
+    "en": "These are English words that I'm studying."
+   },
+   {
+    "ru": "Сейчас нет времени, надо много заниматься.",
+    "en": "There's no time now, I have to study a lot."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.2",
+  "title": "\"On\" a certain day of the week: в субботу",
+  "explanation": "To say on a certain day of the week use **в + Accusative** of the day (в субботу, в воскресенье, в пятницу).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "У нас будет новоселье или в субботу или в воскресенье.",
+    "en": "We'll have our housewarming either on Saturday or on Sunday."
+   },
+   {
+    "ru": "— В субботу будет баскетбольный матч.",
+    "en": "There will be a basketball game on Saturday."
+   }
+  ],
+  "note": "The rule line was cut in the scan; the form is shown by the quoted examples."
+ },
+ {
+  "chapter": 7,
+  "section": "7.3",
+  "title": "Introduction to aspect",
+  "explanation": "Russian verbs have aspect: **imperfective** (учила, from учить) and **perfective** (выучила, from выучить). English has a similar option without calling it aspect: \"I saw her as she was crossing the street\" (action in progress ≈ imperfective) vs. \"She crossed the street and entered the building\" (one-time completed action ≈ perfective).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Света всё утро учила английские слова. Вот слова, которые она выучила.",
+    "en": "Sveta studied English (vocab) words all morning. Here are the words she learned."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.4",
+  "title": "The perfective aspect: one-time completion",
+  "explanation": "Concentrate on the fundamental meaning: a single completed action, often with focus on the result. Use the perfective for one-time completion; use the imperfective in nearly all other situations.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "— Что ты делал вчера вечером? — Я писал курсовую.",
+    "en": "\"What did you do last night?\" \"I was writing a term paper.\""
+   },
+   {
+    "ru": "— Ты написал? — Конечно, написал.",
+    "en": "\"Did you finish?\" \"Of course, I finished it.\""
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.5",
+  "title": "The imperfective aspect: ongoing, repeated, habitual",
+  "explanation": "The imperfective is associated with ongoing, repeated, or habitual/characteristic actions or states in the present, past or future. Words of frequency (всегда, иногда, каждый день, никогда, обычно, часто) and time-frame words (season, part of day) are commonly associated with it.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Сейчас я не работаю.",
+    "en": "I'm not working now."
+   },
+   {
+    "ru": "Летом я работала два месяца.",
+    "en": "In the summer I worked for two months."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.6",
+  "title": "Aspect: imperfective and perfective counterparts",
+  "explanation": "Nearly all Russian verbs have an imperfective form and most also have a perfective counterpart expressing one-time completion in the past or future. In this book pairs are shown imperfective / perfective. Perfective verbs have **no present tense**.",
+  "tables": "| Imperfective | Perfective |\n|---|---|\n| писать — to write, to be writing | написать — to finish writing (a particular thing) |\n| читать — to read, to be reading | прочитать — to read (something) all the way through |\n| учить — to study (a specific thing) | выучить — to learn |",
+  "examples": []
+ },
+ {
+  "chapter": 7,
+  "section": "7.7",
+  "title": "Aspect: to begin (or finish) doing something",
+  "explanation": "With начинать / начать (to begin) and кончать / кончить (to finish) followed by an infinitive, the infinitive is imperfective. The imperfective verb of beginning/finishing is used for habitual action, the perfective for a single occasion.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Пять минут назад у нас начал работать телефон!",
+    "en": "Our phone began working five minutes ago!"
+   },
+   {
+    "ru": "Обычно я начинаю делать домашнее задание в семь часов, а вчера я начала в восемь.",
+    "en": "Usually I begin doing my homework at 7:00, but today I started at 8:00."
+   },
+   {
+    "ru": "Обычно я кончаю заниматься в десять часов, а вчера вечером я кончила в одиннадцать.",
+    "en": "Usually I finish studying at 10:00, but last night I finished at 11:00."
+   }
+  ],
+  "note": "Rule sentence about the infinitive after begin/finish reconstructed from the examples (the paragraph was cut off in the scan)."
+ },
+ {
+  "chapter": 7,
+  "section": "7.9",
+  "title": "Expressing thanks",
+  "explanation": "**Спасибо** (Thanks); **Большое спасибо** (Thanks a lot). To say what you're thanking for: <**Спасибо за** + Accusative>.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Спасибо, Илья Ильич.",
+    "en": "Thanks, Ilya Ilyich."
+   },
+   {
+    "ru": "Спасибо за приглашение.",
+    "en": "Thanks for the invitation."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.10",
+  "title": "Aspect in the future: imperfective",
+  "explanation": "The future tense learned in 6.6 (быть + imperfective infinitive) is the imperfective future: ongoing, repeated or habitual actions or states in the future.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "В субботу они будут праздновать новоселье.",
+    "en": "On Saturday they'll celebrate their housewarming."
+   },
+   {
+    "ru": "Я буду работать весь вечер.",
+    "en": "I'll be working all evening."
+   },
+   {
+    "ru": "Летом мы будем учиться в Москве.",
+    "en": "In the summer we'll be studying in Moscow."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.11",
+  "title": "Aspect in the future: perfective",
+  "explanation": "The perfective future conveys a one-time completed action (often with focus on the result) in the future. It uses the perfective infinitive's conjugated forms, which look like the present tense of an imperfective verb but have future meaning.",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Я тебе позвоню через полчаса.",
+    "en": "I'll call you back in half an hour."
+   },
+   {
+    "ru": "Я тебе потом всё объясню.",
+    "en": "I'll explain everything to you later."
+   },
+   {
+    "ru": "Ты опоздаешь на лекции.",
+    "en": "You'll be late for classes."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.12",
+  "title": "Aspect and tense: summary",
+  "explanation": "The imperfective has present, past and future; the perfective has only past and future.",
+  "tables": "| | Imperfective (ongoing, repeated, habitual) | Perfective (one-time completion) |\n|---|---|---|\n| Present | я пишу | does not exist |\n| Past | я писал (писала) | я написал (написала) |\n| Future | я буду писать | я напишу |",
+  "examples": []
+ },
+ {
+  "chapter": 7,
+  "section": "7.12",
+  "title": "Time expression (Так говорят): пора",
+  "explanation": "<Dative + **пора** + в/на + destination in Accusative> = it's time (for someone) to go (somewhere). The verb \"go\" is usually omitted; if context is clear, simply **Пора!**",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "А тебе, кстати, пора в университет.",
+    "en": "And by the way, it's time for you to go to the university."
+   },
+   {
+    "ru": "Мамочка, мне пора в институт.",
+    "en": "Mom, it's time for me to go to the institute."
+   }
+  ],
+  "note": "Printed as a «Так говорят» (Culture of speech) box right after 7.12, without its own section number."
+ },
+ {
+  "chapter": 7,
+  "section": "7.13",
+  "title": "Prepositional case of pronouns and это",
+  "explanation": "Prepositional forms of the pronouns and of the demonstrative **это**. **О** becomes **об** before этом and **обо** before мне (обо has no stress of its own; it is pronounced together with the following word).",
+  "tables": "| Nominative | Prepositional |\n|---|---|\n| кто / что | (о) ком / (о) чём |\n| я | (обо) мне |\n| ты | (о) тебе |\n| он, оно | (о) нём |\n| она | (о) ней |\n| мы | (о) нас |\n| вы | (о) вас |\n| они | (о) них |\n| это | (об) этом |",
+  "examples": [
+   {
+    "ru": "Мы недавно о тебе говорили.",
+    "en": "We were just (recently) talking about you."
+   },
+   {
+    "ru": "Ты обязательно должен рассказать мне об этом.",
+    "en": "You absolutely must tell me about that."
+   },
+   {
+    "ru": "Но об этом ни слова.",
+    "en": "Don't say a word about this."
+   }
+  ],
+  "note": "нас/вас/них rows not legible in the scan; filled from the standard pattern (same as the Genitive pronoun forms with a preposition). Also in this part: многие (many) is always plural, adjective or noun; это as a connector referring back to a previous statement."
+ },
+ {
+  "chapter": 7,
+  "section": "7.14",
+  "title": "What time is it? A.M. and P.M.",
+  "explanation": "Ask: **Который час?** Answer a round hour: <(сейчас +) number + \"hour\" word>. Give minutes by dropping the hour word and adding the minutes. Everyday A.M./P.M. use the Genitive: **утра, дня, вечера, ночи** (not the adverbs утром, днём, вечером, ночью, which mean \"in the morning\" etc.). Russia uses a 24-hour clock for schedules. To say \"at\" a time use **в + Accusative**: в семь часов вечера.",
+  "tables": "| | Example |\n|---|---|\n| 8 AM | 8 часов утра |\n| 1 PM | час дня |\n| 7 PM | 7 часов вечера |\n| 2 AM | 2 часа ночи |",
+  "examples": [
+   {
+    "ru": "— Скажите, пожалуйста, который час? — Сейчас два часа.",
+    "en": "\"Can you please tell me what time it is?\" \"It's two o'clock.\""
+   },
+   {
+    "ru": "Сейчас два двадцать пять.",
+    "en": "It's two twenty-five."
+   },
+   {
+    "ru": "— В субботу, в семь часов вечера.",
+    "en": "\"On Saturday at 7:00 p.m.\""
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.15",
+  "title": "Verbs of \"studying\"",
+  "explanation": "The English verb \"study\" corresponds to several Russian verbs, from general to specific: (1) **учиться** = to be a student, attend school (no perfective); (2) **заниматься** = prepare for classes, do homework (no perfective); (3) **учить** = study/memorize something specific; (4) **изучать** + Accusative = study a subject in depth over time (perfective not introduced); (5) **готовиться / подготовиться к экзамену** (по + Dative) = prepare for an exam; (6) a colloquial way to talk about courses: **У меня химия, история и русский язык.**",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Я студентка, учусь в университете на факультете журналистики.",
+    "en": "I'm a student, I study in the journalism department at the university."
+   },
+   {
+    "ru": "Я много занимаюсь.",
+    "en": "I study a lot."
+   },
+   {
+    "ru": "Джим изучает русскую историю.",
+    "en": "Jim studies Russian history."
+   },
+   {
+    "ru": "Мне надо готовиться к экзамену по истории.",
+    "en": "I have to get ready for a history exam."
+   },
+   {
+    "ru": "— Какие у тебя предметы в этом семестре? — У меня химия, история и русский язык.",
+    "en": "\"What subjects are you taking this semester?\" \"I have chemistry, history, and Russian.\""
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.16",
+  "title": "Past tense of verbs like мочь / смочь",
+  "explanation": "The past tense of many verbs ending in -чь follows the pattern of мочь / смочь: the masculine singular has no -л.",
+  "tables": "| | смочь | помочь |\n|---|---|---|\n| m. | смог | помог |\n| n. | смогло | помогло |\n| f. | смогла | помогла |\n| pl. | смогли | помогли |",
+  "examples": [
+   {
+    "ru": "Я не могла вспомнить.",
+    "en": "I couldn't recall."
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.17",
+  "title": "Past tense of -ти verbs",
+  "explanation": "Infinitives in -ти lose this stressed ending in all forms; all other forms (past, non-past, imperative) are end-stressed. The masculine past has no -л and -ё- instead of -е-. Many -ти verbs are based on идти: <prefix + -йти> (прийти, найти, пойти). All prefixed -йти forms are perfective, almost all are end-stressed. With кто use the masculine singular.",
+  "tables": "| | принести | прийти | найти | пойти |\n|---|---|---|---|---|\n| m. | принёс | пришёл | нашёл | пошёл |\n| n. | принесло | пришло | нашло | пошло |\n| f. | принесла | пришла | нашла | пошла |\n| pl. | принесли | пришли | нашли | пошли |",
+  "examples": [
+   {
+    "ru": "Джим принёс гитару.",
+    "en": "Jim brought his guitar."
+   },
+   {
+    "ru": "Он пришёл к Татьяне Дмитриевне по делу.",
+    "en": "He had come to see Tatiana Dmitrievna on business."
+   },
+   {
+    "ru": "Мы наконец нашли комнату, которая нам очень понравилась.",
+    "en": "We finally found a room that we really liked."
+   },
+   {
+    "ru": "Белка, пошли!",
+    "en": "Belka, let's go!"
+   },
+   {
+    "ru": "Кто принёс гитару?",
+    "en": "Who brought the guitar?"
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "section": "7.18",
+  "title": "Reported speech",
+  "explanation": "Reported speech: a statement (Она говорит) followed by a что-clause, versus direct speech in quotation marks (« »).",
+  "tables": "",
+  "examples": [
+   {
+    "ru": "Она говорит, что он очень хорошо читает лекции.",
+    "en": "She says that he gives good lectures."
+   },
+   {
+    "ru": "Она сердится: «Саша, не смей выбрасывать стол! На чём ты будешь писать?»",
+    "en": "She gets angry: \"Sasha, don't you dare throw out the table! What will you write on?\""
+   }
+  ],
+  "note": "The explanatory paragraph was unreadable; description limited to what the examples show. Also covers ждать + Genitive (general, indefinite: Мы ждём автобуса — we're waiting for a bus) vs. + Accusative (a particular item: Мы ждём автобус — we're waiting for the bus)."
+ },
+ {
+  "chapter": 7,
+  "section": "7.19",
+  "title": "Whether (or not): inquiries using ли",
+  "explanation": "Two ways to embed \"whether (or not)\" questions. Conversational: put the focus of the inquiry (often the verb) first in the dependent clause and **или нет** at the end. More formal: the focus is still first, followed by the particle **ли**.",
+  "tables": "| Style | Pattern | Example |\n|---|---|---|\n| conversational | focus ... или нет | Я не знаю, купил он машину или нет. |\n| formal | focus + ли ... | Я не знаю, купил ли он машину. |",
+  "examples": [
+   {
+    "ru": "Я не знаю, купил он машину или нет.",
+    "en": "I don't know whether he bought a car or not."
+   },
+   {
+    "ru": "Я не знаю, купил ли он машину.",
+    "en": "I don't know whether he bought a car."
+   },
+   {
+    "ru": "Он спросил меня, люблю ли я литературу.",
+    "en": "He asked me if I like literature."
+   },
+   {
+    "ru": "Он спросил, хорошо ли я знаю «Евгения Онегина».",
+    "en": "He asked whether I know Eugene Onegin well."
+   }
+  ]
+ }
+]

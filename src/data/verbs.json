@@ -1,0 +1,2498 @@
+{
+ "verbs": [
+  {
+   "infinitive": "знать",
+   "english": "to know",
+   "chapter_introduced": 1,
+   "chapters": [
+    1,
+    3
+   ],
+   "present": {
+    "я": "знаю",
+    "ты": "знаешь",
+    "он/она": "знает",
+    "мы": "знаем",
+    "вы": "знаете",
+    "они": "знают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "знал",
+    "f.": "знала",
+    "n.": "знало",
+    "pl.": "знали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "dictionary form: знать | key forms: знаю, знаешь, знают"
+  },
+  {
+   "infinitive": "жить",
+   "english": "to live",
+   "chapter_introduced": 2,
+   "chapters": [
+    2,
+    3
+   ],
+   "present": {
+    "я": "живу",
+    "ты": "живёшь",
+    "он/она": "живёт",
+    "мы": "живём",
+    "вы": "живёте",
+    "они": "живут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "жил",
+    "f.": "жила",
+    "n.": "жило",
+    "pl.": "жили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "dictionary form: жить | key forms: живу, живёшь, живут"
+  },
+  {
+   "infinitive": "играть",
+   "english": "to play",
+   "chapter_introduced": 2,
+   "chapters": [
+    2,
+    3
+   ],
+   "present": {
+    "я": "играю",
+    "ты": "играешь",
+    "он/она": "играет",
+    "мы": "играем",
+    "вы": "играете",
+    "они": "играют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "играл",
+    "f.": "играла",
+    "n.": "играло",
+    "pl.": "играли"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "dictionary form: играть | key forms: играю, играешь, играют"
+  },
+  {
+   "infinitive": "гулять",
+   "english": "to walk; to go for a walk; to take a walk",
+   "chapter_introduced": 3,
+   "chapters": [
+    3
+   ],
+   "present": {
+    "я": "гуляю",
+    "ты": "гуляешь",
+    "он/она": "гуляет",
+    "мы": "гуляем",
+    "вы": "гуляете",
+    "они": "гуляют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "гулял",
+    "f.": "гуляла",
+    "n.": "гуляло",
+    "pl.": "гуляли"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: гуляю, гуляешь, гуляют"
+  },
+  {
+   "infinitive": "делать",
+   "english": "1. to do; 2. to make",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    7
+   ],
+   "present": {
+    "я": "делаю",
+    "ты": "делаешь",
+    "он/она": "делает",
+    "мы": "делаем",
+    "вы": "делаете",
+    "они": "делают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "делал",
+    "f.": "делала",
+    "n.": "делало",
+    "pl.": "делали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "сделать",
+    "future": {
+     "я": "сделаю",
+     "ты": "сделаешь",
+     "он/она": "сделает",
+     "мы": "сделаем",
+     "вы": "сделаете",
+     "они": "сделают"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: делаю, делаешь, делают | key forms: делаю, делаешь, делают; pfv.: сделать"
+  },
+  {
+   "infinitive": "ехать",
+   "english": "to go (by vehicle); to ride; to drive",
+   "chapter_introduced": 3,
+   "chapters": [
+    3
+   ],
+   "present": {
+    "я": "еду",
+    "ты": "едешь",
+    "он/она": "едет",
+    "мы": "едем",
+    "вы": "едете",
+    "они": "едут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "ехал",
+    "f.": "ехала",
+    "n.": "ехало",
+    "pl.": "ехали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: еду, едешь, едут"
+  },
+  {
+   "infinitive": "идти",
+   "english": "1. to go; 2. to walk",
+   "chapter_introduced": 3,
+   "chapters": [
+    3
+   ],
+   "present": {
+    "я": "иду",
+    "ты": "идёшь",
+    "он/она": "идёт",
+    "мы": "идём",
+    "вы": "идёте",
+    "они": "идут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "book_notes": "key forms: иду, идёшь, идут",
+   "past_note": "past tense (шёл, шла, шло, шли) not shown in the book text read; only prefixed -йти past forms (пришёл, нашёл, пошёл) appear in 7.17"
+  },
+  {
+   "infinitive": "отдыхать",
+   "english": "to rest",
+   "chapter_introduced": 3,
+   "chapters": [
+    3
+   ],
+   "present": {
+    "я": "отдыхаю",
+    "ты": "отдыхаешь",
+    "он/она": "отдыхает",
+    "мы": "отдыхаем",
+    "вы": "отдыхаете",
+    "они": "отдыхают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "отдыхал",
+    "f.": "отдыхала",
+    "n.": "отдыхало",
+    "pl.": "отдыхали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: отдыхаю, отдыхаешь, отдыхают"
+  },
+  {
+   "infinitive": "писать",
+   "english": "to write",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    7
+   ],
+   "present": {
+    "я": "пишу",
+    "ты": "пишешь",
+    "он/она": "пишет",
+    "мы": "пишем",
+    "вы": "пишете",
+    "они": "пишут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "писал",
+    "f.": "писала",
+    "n.": "писало",
+    "pl.": "писали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "написать",
+    "future": {
+     "я": "напишу",
+     "ты": "напишешь",
+     "он/она": "напишет",
+     "мы": "напишем",
+     "вы": "напишете",
+     "они": "напишут"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: пишу, пишешь, пишут | key forms: пишу, пишешь, пишут; pfv.: написать"
+  },
+  {
+   "infinitive": "понимать",
+   "english": "to understand",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    7
+   ],
+   "present": {
+    "я": "понимаю",
+    "ты": "понимаешь",
+    "он/она": "понимает",
+    "мы": "понимаем",
+    "вы": "понимаете",
+    "они": "понимают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "понимал",
+    "f.": "понимала",
+    "n.": "понимало",
+    "pl.": "понимали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "понять",
+    "future": {
+     "я": "пойму",
+     "ты": "поймёшь",
+     "он/она": "поймёт",
+     "мы": "поймём",
+     "вы": "поймёте",
+     "они": "поймут"
+    },
+    "past": {
+     "m.": "понял",
+     "f.": "поняла",
+     "n.": "поняло",
+     "pl.": "поняли"
+    }
+   },
+   "book_notes": "key forms: понимаю, понимаешь, понимают | key forms: понимаю, понимаешь, понимают; pfv.: понять (пойму, поймёшь, поймут; past понял, поняла, поняло, поняли)"
+  },
+  {
+   "infinitive": "работать",
+   "english": "to work",
+   "chapter_introduced": 3,
+   "chapters": [
+    3
+   ],
+   "present": {
+    "я": "работаю",
+    "ты": "работаешь",
+    "он/она": "работает",
+    "мы": "работаем",
+    "вы": "работаете",
+    "они": "работают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "работал",
+    "f.": "работала",
+    "n.": "работало",
+    "pl.": "работали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: работаю, работаешь, работают"
+  },
+  {
+   "infinitive": "слушать",
+   "english": "to listen (to)",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    7
+   ],
+   "present": {
+    "я": "слушаю",
+    "ты": "слушаешь",
+    "он/она": "слушает",
+    "мы": "слушаем",
+    "вы": "слушаете",
+    "они": "слушают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "слушал",
+    "f.": "слушала",
+    "n.": "слушало",
+    "pl.": "слушали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "послушать",
+    "future": {
+     "я": "послушаю",
+     "ты": "послушаешь",
+     "он/она": "послушает",
+     "мы": "послушаем",
+     "вы": "послушаете",
+     "они": "послушают"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: слушаю, слушаешь, слушают | key forms: слушаю, слушаешь, слушают; pfv.: послушать"
+  },
+  {
+   "infinitive": "смотреть",
+   "english": "to look (at); to watch",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    4
+   ],
+   "present": {
+    "я": "смотрю",
+    "ты": "смотришь",
+    "он/она": "смотрит",
+    "мы": "смотрим",
+    "вы": "смотрите",
+    "они": "смотрят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "смотрел",
+    "f.": "смотрела",
+    "n.": "смотрело",
+    "pl.": "смотрели"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "infinitive only at this stage | key forms: смотрю, смотришь, смотрят"
+  },
+  {
+   "infinitive": "читать",
+   "english": "to read",
+   "chapter_introduced": 3,
+   "chapters": [
+    3,
+    7
+   ],
+   "present": {
+    "я": "читаю",
+    "ты": "читаешь",
+    "он/она": "читает",
+    "мы": "читаем",
+    "вы": "читаете",
+    "они": "читают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "читал",
+    "f.": "читала",
+    "n.": "читало",
+    "pl.": "читали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "прочитать",
+    "future": {
+     "я": "прочитаю",
+     "ты": "прочитаешь",
+     "он/она": "прочитает",
+     "мы": "прочитаем",
+     "вы": "прочитаете",
+     "они": "прочитают"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: читаю, читаешь, читают | key forms: читаю, читаешь, читают; pfv.: прочитать"
+  },
+  {
+   "infinitive": "быть",
+   "english": "will; will be",
+   "chapter_introduced": 4,
+   "chapters": [
+    4,
+    6
+   ],
+   "conjugation_type": "быть: no present-tense form is written; future буду...; past был, была, было, были",
+   "past": {
+    "m.": "был",
+    "f.": "была",
+    "n.": "было",
+    "pl.": "были"
+   },
+   "book_notes": "key forms: буду, будешь, будут",
+   "future": {
+    "я": "буду",
+    "ты": "будешь",
+    "он/она": "будет",
+    "мы": "будем",
+    "вы": "будете",
+    "они": "будут"
+   },
+   "future_note": "я, ты, они given (буду, будешь, будут); он/она, мы, вы filled in by pattern (будет, будем, будете), as in 6.6 table."
+  },
+  {
+   "infinitive": "видеть",
+   "english": "to see",
+   "chapter_introduced": 4,
+   "chapters": [
+    4,
+    7
+   ],
+   "present": {
+    "я": "вижу",
+    "ты": "видишь",
+    "он/она": "видит",
+    "мы": "видим",
+    "вы": "видите",
+    "они": "видят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "видел",
+    "f.": "видела",
+    "n.": "видело",
+    "pl.": "видели"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "увидеть",
+    "future": {
+     "я": "увижу",
+     "ты": "увидишь",
+     "он/она": "увидит",
+     "мы": "увидим",
+     "вы": "увидите",
+     "они": "увидят"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: вижу, видишь, видят | key forms: вижу, видишь, видят; pfv.: увидеть"
+  },
+  {
+   "infinitive": "говорить",
+   "english": "1. (impfv. only) to speak; to talk; 2. to say; to tell",
+   "chapter_introduced": 4,
+   "chapters": [
+    4,
+    7
+   ],
+   "present": {
+    "я": "говорю",
+    "ты": "говоришь",
+    "он/она": "говорит",
+    "мы": "говорим",
+    "вы": "говорите",
+    "они": "говорят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "говорил",
+    "f.": "говорила",
+    "n.": "говорило",
+    "pl.": "говорили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "сказать",
+    "future": {
+     "я": "скажу",
+     "ты": "скажешь",
+     "он/она": "скажет",
+     "мы": "скажем",
+     "вы": "скажете",
+     "они": "скажут"
+    }
+   },
+   "book_notes": "key forms: говорю, говоришь, говорят | key forms: говорю, говоришь, говорят; pfv. (meaning 2): сказать (скажу, скажешь, скажут)"
+  },
+  {
+   "infinitive": "любить",
+   "english": "1. to love; 2. to like",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "люблю",
+    "ты": "любишь",
+    "он/она": "любит",
+    "мы": "любим",
+    "вы": "любите",
+    "они": "любят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "любил",
+    "f.": "любила",
+    "n.": "любило",
+    "pl.": "любили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: люблю, любишь, любят"
+  },
+  {
+   "infinitive": "преподавать",
+   "english": "to teach",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "преподаю",
+    "ты": "преподаёшь",
+    "он/она": "преподаёт",
+    "мы": "преподаём",
+    "вы": "преподаёте",
+    "они": "преподают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "преподавал",
+    "f.": "преподавала",
+    "n.": "преподавало",
+    "pl.": "преподавали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: преподаю, преподаёшь, преподают"
+  },
+  {
+   "infinitive": "спать",
+   "english": "to sleep",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "сплю",
+    "ты": "спишь",
+    "он/она": "спит",
+    "мы": "спим",
+    "вы": "спите",
+    "они": "спят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "спал",
+    "f.": "спала",
+    "n.": "спало",
+    "pl.": "спали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: сплю, спишь, спят"
+  },
+  {
+   "infinitive": "уметь",
+   "english": "to know how (to do something); to be able to",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "умею",
+    "ты": "умеешь",
+    "он/она": "умеет",
+    "мы": "умеем",
+    "вы": "умеете",
+    "они": "умеют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "умел",
+    "f.": "умела",
+    "n.": "умело",
+    "pl.": "умели"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: умею, умеешь, умеют"
+  },
+  {
+   "infinitive": "учиться",
+   "english": "to study; to be a student",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "учусь",
+    "ты": "учишься",
+    "он/она": "учится",
+    "мы": "учимся",
+    "вы": "учитесь",
+    "они": "учатся"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь reflexive",
+   "past": {
+    "m.": "учился",
+    "f.": "училась",
+    "n.": "училось",
+    "pl.": "учились"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: учусь, учишься, учатся"
+  },
+  {
+   "infinitive": "чинить",
+   "english": "to fix; to repair",
+   "chapter_introduced": 4,
+   "chapters": [
+    4
+   ],
+   "present": {
+    "я": "чиню",
+    "ты": "чинишь",
+    "он/она": "чинит",
+    "мы": "чиним",
+    "вы": "чините",
+    "они": "чинят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "чинил",
+    "f.": "чинила",
+    "n.": "чинило",
+    "pl.": "чинили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: чиню, чинишь, чинят"
+  },
+  {
+   "infinitive": "давать",
+   "english": "to give",
+   "chapter_introduced": 5,
+   "chapters": [
+    5,
+    7
+   ],
+   "present": {
+    "я": "даю",
+    "ты": "даёшь",
+    "он/она": "даёт",
+    "мы": "даём",
+    "вы": "даёте",
+    "они": "дают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "давал",
+    "f.": "давала",
+    "n.": "давало",
+    "pl.": "давали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "дать",
+    "future": {
+     "я": "дам",
+     "ты": "дашь",
+     "он/она": "даст",
+     "мы": "дадим",
+     "вы": "дадите",
+     "они": "дадут"
+    },
+    "past": {
+     "m.": "дал",
+     "f.": "дала",
+     "n.": "дало",
+     "pl.": "дали"
+    }
+   },
+   "book_notes": "key forms: даю, даёшь, дают | key forms: даю, даёшь, дают; pfv.: дать (дам, дашь, даст, дадим, дадите, дадут; past дал, дала, дало, дали)"
+  },
+  {
+   "infinitive": "думать",
+   "english": "to think",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "думаю",
+    "ты": "думаешь",
+    "он/она": "думает",
+    "мы": "думаем",
+    "вы": "думаете",
+    "они": "думают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "думал",
+    "f.": "думала",
+    "n.": "думало",
+    "pl.": "думали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: думаю, думаешь, думают"
+  },
+  {
+   "infinitive": "ездить",
+   "english": "to go (by vehicle)",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "езжу",
+    "ты": "ездишь",
+    "он/она": "ездит",
+    "мы": "ездим",
+    "вы": "ездите",
+    "они": "ездят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "ездил",
+    "f.": "ездила",
+    "n.": "ездило",
+    "pl.": "ездили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: езжу, ездишь, ездят; multidirectional of ехать"
+  },
+  {
+   "infinitive": "есть",
+   "english": "to eat",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "ем",
+    "ты": "ешь",
+    "он/она": "ест",
+    "мы": "едим",
+    "вы": "едите",
+    "они": "едят"
+   },
+   "conjugation_type": "irregular (to eat)",
+   "book_notes": "key forms: ем, ешь, ест, едим, едите, едят",
+   "past_note": "past tense not given in the book at this stage"
+  },
+  {
+   "infinitive": "ждать",
+   "english": "to wait (for)",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "жду",
+    "ты": "ждёшь",
+    "он/она": "ждёт",
+    "мы": "ждём",
+    "вы": "ждёте",
+    "они": "ждут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "ждал",
+    "f.": "ждала",
+    "n.": "ждало",
+    "pl.": "ждали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: жду, ждёшь, ждут"
+  },
+  {
+   "infinitive": "купить",
+   "english": "to buy",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "past": {
+    "m.": "купил",
+    "f.": "купила",
+    "n.": "купило",
+    "pl.": "купили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "use only in the infinitive or past tense (at this stage)"
+  },
+  {
+   "infinitive": "мочь",
+   "english": "to be able",
+   "chapter_introduced": 5,
+   "chapters": [
+    5,
+    7
+   ],
+   "present": {
+    "я": "могу",
+    "ты": "можешь",
+    "он/она": "может",
+    "мы": "можем",
+    "вы": "можете",
+    "они": "могут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "irregular -ешь with г/ж alternation (могу, можешь ... могут)",
+   "past": {
+    "m.": "мог",
+    "f.": "могла",
+    "n.": "могло",
+    "pl.": "могли"
+   },
+   "aspect": {
+    "perfective": "смочь",
+    "future": {
+     "я": "смогу",
+     "ты": "сможешь",
+     "он/она": "сможет",
+     "мы": "сможем",
+     "вы": "сможете",
+     "они": "смогут"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: могу, можешь, может, можем, можете, могут | key forms: могу, можешь, могут; past мог, могла, могло, могли; pfv.: смочь"
+  },
+  {
+   "infinitive": "опаздывать",
+   "english": "to be late",
+   "chapter_introduced": 5,
+   "chapters": [
+    5,
+    7
+   ],
+   "present": {
+    "я": "опаздываю",
+    "ты": "опаздываешь",
+    "он/она": "опаздывает",
+    "мы": "опаздываем",
+    "вы": "опаздываете",
+    "они": "опаздывают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "опаздывал",
+    "f.": "опаздывала",
+    "n.": "опаздывало",
+    "pl.": "опаздывали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "опоздать",
+    "future": {
+     "я": "опоздаю",
+     "ты": "опоздаешь",
+     "он/она": "опоздает",
+     "мы": "опоздаем",
+     "вы": "опоздаете",
+     "они": "опоздают"
+    }
+   },
+   "book_notes": "key forms: опаздываю, опаздываешь, опаздывают | key forms: опаздываю, опаздываешь, опаздывают; pfv.: опоздать (опоздаю, опоздаешь, опоздают)"
+  },
+  {
+   "infinitive": "отдавать",
+   "english": "to return; to give (back)",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "отдаю",
+    "ты": "отдаёшь",
+    "он/она": "отдаёт",
+    "мы": "отдаём",
+    "вы": "отдаёте",
+    "они": "отдают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "отдавал",
+    "f.": "отдавала",
+    "n.": "отдавало",
+    "pl.": "отдавали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: отдаю, отдаёшь, отдают"
+  },
+  {
+   "infinitive": "открывать",
+   "english": "to open",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "открываю",
+    "ты": "открываешь",
+    "он/она": "открывает",
+    "мы": "открываем",
+    "вы": "открываете",
+    "они": "открывают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "открывал",
+    "f.": "открывала",
+    "n.": "открывало",
+    "pl.": "открывали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: открываю, открываешь, открывают"
+  },
+  {
+   "infinitive": "парковать",
+   "english": "to park",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "паркую",
+    "ты": "паркуешь",
+    "он/она": "паркует",
+    "мы": "паркуем",
+    "вы": "паркуете",
+    "они": "паркуют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "парковал",
+    "f.": "парковала",
+    "n.": "парковало",
+    "pl.": "парковали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: паркую, паркуешь, паркуют"
+  },
+  {
+   "infinitive": "пить",
+   "english": "to drink",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "пью",
+    "ты": "пьёшь",
+    "он/она": "пьёт",
+    "мы": "пьём",
+    "вы": "пьёте",
+    "они": "пьют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "пил",
+    "f.": "пила",
+    "n.": "пило",
+    "pl.": "пили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: пью, пьёшь, пьют"
+  },
+  {
+   "infinitive": "платить",
+   "english": "to pay",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "плачу",
+    "ты": "платишь",
+    "он/она": "платит",
+    "мы": "платим",
+    "вы": "платите",
+    "они": "платят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "платил",
+    "f.": "платила",
+    "n.": "платило",
+    "pl.": "платили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: плачу, платишь, платят"
+  },
+  {
+   "infinitive": "получать",
+   "english": "to receive; to get",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "получаю",
+    "ты": "получаешь",
+    "он/она": "получает",
+    "мы": "получаем",
+    "вы": "получаете",
+    "они": "получают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "получал",
+    "f.": "получала",
+    "n.": "получало",
+    "pl.": "получали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: получаю, получаешь, получают"
+  },
+  {
+   "infinitive": "помнить",
+   "english": "to remember",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "помню",
+    "ты": "помнишь",
+    "он/она": "помнит",
+    "мы": "помним",
+    "вы": "помните",
+    "они": "помнят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "помнил",
+    "f.": "помнила",
+    "n.": "помнило",
+    "pl.": "помнили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: помню, помнишь, помнят"
+  },
+  {
+   "infinitive": "помочь",
+   "english": "to help",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "book_notes": "use only in the infinitive (at this stage)"
+  },
+  {
+   "infinitive": "продавать",
+   "english": "to sell",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "продаю",
+    "ты": "продаёшь",
+    "он/она": "продаёт",
+    "мы": "продаём",
+    "вы": "продаёте",
+    "они": "продают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "продавал",
+    "f.": "продавала",
+    "n.": "продавало",
+    "pl.": "продавали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: продаю, продаёшь, продают"
+  },
+  {
+   "infinitive": "родиться",
+   "english": "to be born",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "past": {
+    "m.": "родился",
+    "f.": "родилась",
+    "n.": "родилось",
+    "pl.": "родились"
+   },
+   "book_notes": "use only past tense forms: родился, родилась, родились"
+  },
+  {
+   "infinitive": "собираться",
+   "english": "1. to be planning to go somewhere; 2. (+ infin.) to intend, to be about (to do something)",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "собираюсь",
+    "ты": "собираешься",
+    "он/она": "собирается",
+    "мы": "собираемся",
+    "вы": "собираетесь",
+    "они": "собираются"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь reflexive",
+   "past": {
+    "m.": "собирался",
+    "f.": "собиралась",
+    "n.": "собиралось",
+    "pl.": "собирались"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: собираюсь, собираешься, собираются"
+  },
+  {
+   "infinitive": "ходить",
+   "english": "1. to go; 2. to walk",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "хожу",
+    "ты": "ходишь",
+    "он/она": "ходит",
+    "мы": "ходим",
+    "вы": "ходите",
+    "они": "ходят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "ходил",
+    "f.": "ходила",
+    "n.": "ходило",
+    "pl.": "ходили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: хожу, ходишь, ходят; multidirectional of идти"
+  },
+  {
+   "infinitive": "хотеть",
+   "english": "to want",
+   "chapter_introduced": 5,
+   "chapters": [
+    5
+   ],
+   "present": {
+    "я": "хочу",
+    "ты": "хочешь",
+    "он/она": "хочет",
+    "мы": "хотим",
+    "вы": "хотите",
+    "они": "хотят"
+   },
+   "conjugation_type": "irregular: -ешь forms (хочу, хочешь, хочет) + -ишь forms (хотим, хотите, хотят)",
+   "past": {
+    "m.": "хотел",
+    "f.": "хотела",
+    "n.": "хотело",
+    "pl.": "хотели"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: хочу, хочешь, хочет, хотим, хотите, хотят"
+  },
+  {
+   "infinitive": "готовить",
+   "english": "to cook",
+   "chapter_introduced": 6,
+   "chapters": [
+    6,
+    7
+   ],
+   "present": {
+    "я": "готовлю",
+    "ты": "готовишь",
+    "он/она": "готовит",
+    "мы": "готовим",
+    "вы": "готовите",
+    "они": "готовят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "готовил",
+    "f.": "готовила",
+    "n.": "готовило",
+    "pl.": "готовили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "приготовить",
+    "future": {
+     "я": "приготовлю",
+     "ты": "приготовишь",
+     "он/она": "приготовит",
+     "мы": "приготовим",
+     "вы": "приготовите",
+     "они": "приготовят"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: готовлю, готовишь, готовят | key forms: готовлю, готовишь, готовят; pfv.: приготовить"
+  },
+  {
+   "infinitive": "нравиться",
+   "english": "to be pleasing (to someone)",
+   "chapter_introduced": 6,
+   "chapters": [
+    6,
+    7
+   ],
+   "past": {
+    "m.": "нравился",
+    "f.": "нравилась",
+    "n.": "нравилось",
+    "pl.": "нравились"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "понравиться"
+   },
+   "book_notes": "usually 3rd person: нравится, нравятся; takes Dative | usually 3rd person: нравится, нравятся (+ Dat.); pfv.: понравиться",
+   "present": {
+    "он/она/оно": "нравится",
+    "они": "нравятся"
+   },
+   "conjugation_type": "-ишь (3rd person forms only in the book)"
+  },
+  {
+   "infinitive": "принимать",
+   "english": "to accept; to take",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "принимаю",
+    "ты": "принимаешь",
+    "он/она": "принимает",
+    "мы": "принимаем",
+    "вы": "принимаете",
+    "они": "принимают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "принимал",
+    "f.": "принимала",
+    "n.": "принимало",
+    "pl.": "принимали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: принимаю, принимаешь, принимают"
+  },
+  {
+   "infinitive": "приносить",
+   "english": "to bring",
+   "chapter_introduced": 6,
+   "chapters": [
+    6,
+    7
+   ],
+   "present": {
+    "я": "приношу",
+    "ты": "приносишь",
+    "он/она": "приносит",
+    "мы": "приносим",
+    "вы": "приносите",
+    "они": "приносят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "приносил",
+    "f.": "приносила",
+    "n.": "приносило",
+    "pl.": "приносили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "принести",
+    "future": {
+     "я": "принесу",
+     "ты": "принесёшь",
+     "он/она": "принесёт",
+     "мы": "принесём",
+     "вы": "принесёте",
+     "они": "принесут"
+    },
+    "past": {
+     "m.": "принёс",
+     "f.": "принесла",
+     "n.": "принесло",
+     "pl.": "принесли"
+    }
+   },
+   "book_notes": "key forms: приношу, приносишь, приносят | key forms: приношу, приносишь, приносят; pfv.: принести (принесу, принесёшь, принесут; past принёс, принесла, принесло, принесли)"
+  },
+  {
+   "infinitive": "разговаривать",
+   "english": "to talk; to speak",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "разговариваю",
+    "ты": "разговариваешь",
+    "он/она": "разговаривает",
+    "мы": "разговариваем",
+    "вы": "разговариваете",
+    "они": "разговаривают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "разговаривал",
+    "f.": "разговаривала",
+    "n.": "разговаривало",
+    "pl.": "разговаривали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: разговариваю, разговариваешь, разговаривают"
+  },
+  {
+   "infinitive": "расти",
+   "english": "to grow up",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "расту",
+    "ты": "растёшь",
+    "он/она": "растёт",
+    "мы": "растём",
+    "вы": "растёте",
+    "они": "растут"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "рос",
+    "f.": "росла",
+    "n.": "росло",
+    "pl.": "росли"
+   },
+   "book_notes": "key forms: расту, растёшь, растут; past: рос, росла, росло, росли"
+  },
+  {
+   "infinitive": "сдавать",
+   "english": "to rent out (an apartment)",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "сдаю",
+    "ты": "сдаёшь",
+    "он/она": "сдаёт",
+    "мы": "сдаём",
+    "вы": "сдаёте",
+    "они": "сдают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ёшь (end-stressed -ешь)",
+   "past": {
+    "m.": "сдавал",
+    "f.": "сдавала",
+    "n.": "сдавало",
+    "pl.": "сдавали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: сдаю, сдаёшь, сдают"
+  },
+  {
+   "infinitive": "сказать",
+   "english": "to say; to tell",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "past": {
+    "m.": "сказал",
+    "f.": "сказала",
+    "n.": "сказало",
+    "pl.": "сказали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "use only in the infinitive or past tense (at this stage)"
+  },
+  {
+   "infinitive": "слышать",
+   "english": "to hear",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "слышу",
+    "ты": "слышишь",
+    "он/она": "слышит",
+    "мы": "слышим",
+    "вы": "слышите",
+    "они": "слышат"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "слышал",
+    "f.": "слышала",
+    "n.": "слышало",
+    "pl.": "слышали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: слышу, слышишь, слышат"
+  },
+  {
+   "infinitive": "снимать",
+   "english": "to rent",
+   "chapter_introduced": 6,
+   "chapters": [
+    6,
+    7
+   ],
+   "present": {
+    "я": "снимаю",
+    "ты": "снимаешь",
+    "он/она": "снимает",
+    "мы": "снимаем",
+    "вы": "снимаете",
+    "они": "снимают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "снимал",
+    "f.": "снимала",
+    "n.": "снимало",
+    "pl.": "снимали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "снять",
+    "future": {
+     "я": "сниму",
+     "ты": "снимешь",
+     "он/она": "снимет",
+     "мы": "снимем",
+     "вы": "снимете",
+     "они": "снимут"
+    },
+    "past": {
+     "m.": "снял",
+     "f.": "сняла",
+     "n.": "сняло",
+     "pl.": "сняли"
+    }
+   },
+   "book_notes": "key forms: снимаю, снимаешь, снимают | key forms: снимаю, снимаешь, снимают; pfv.: снять (сниму, снимешь, снимут; past снял, сняла, сняло, сняли)"
+  },
+  {
+   "infinitive": "спрашивать",
+   "english": "1. (+ Acc. or у + Gen.) to ask (someone); 2. (+ Acc. or о + Prep.) to ask (about); to inquire",
+   "chapter_introduced": 6,
+   "chapters": [
+    6,
+    7
+   ],
+   "present": {
+    "я": "спрашиваю",
+    "ты": "спрашиваешь",
+    "он/она": "спрашивает",
+    "мы": "спрашиваем",
+    "вы": "спрашиваете",
+    "они": "спрашивают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "спрашивал",
+    "f.": "спрашивала",
+    "n.": "спрашивало",
+    "pl.": "спрашивали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "спросить",
+    "future": {
+     "я": "спрошу",
+     "ты": "спросишь",
+     "он/она": "спросит",
+     "мы": "спросим",
+     "вы": "спросите",
+     "они": "спросят"
+    }
+   },
+   "book_notes": "key forms: спрашиваю, спрашиваешь, спрашивают; usually + Acc. or о + Prep. | key forms: спрашиваю, спрашиваешь, спрашивают; pfv.: спросить (спрошу, спросишь, спросят)"
+  },
+  {
+   "infinitive": "стоить",
+   "english": "to cost",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "past": {
+    "m.": "стоил",
+    "f.": "стоила",
+    "n.": "стоило",
+    "pl.": "стоили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "usually 3rd person: стоит, стоят",
+   "present": {
+    "он/она/оно": "стоит",
+    "они": "стоят"
+   },
+   "conjugation_type": "-ишь (3rd person forms only in the book)"
+  },
+  {
+   "infinitive": "стоять",
+   "english": "to stand; to be; there is (are)",
+   "chapter_introduced": 6,
+   "chapters": [
+    6
+   ],
+   "present": {
+    "я": "стою",
+    "ты": "стоишь",
+    "он/она": "стоит",
+    "мы": "стоим",
+    "вы": "стоите",
+    "они": "стоят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "стоял",
+    "f.": "стояла",
+    "n.": "стояло",
+    "pl.": "стояли"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "book_notes": "key forms: стою, стоишь, стоят"
+  },
+  {
+   "infinitive": "покупать",
+   "english": "to buy",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "покупаю",
+    "ты": "покупаешь",
+    "он/она": "покупает",
+    "мы": "покупаем",
+    "вы": "покупаете",
+    "они": "покупают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "покупал",
+    "f.": "покупала",
+    "n.": "покупало",
+    "pl.": "покупали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "купить",
+    "future": {
+     "я": "куплю",
+     "ты": "купишь",
+     "он/она": "купит",
+     "мы": "купим",
+     "вы": "купите",
+     "они": "купят"
+    }
+   },
+   "book_notes": "key forms: покупаю, покупаешь, покупают; pfv.: купить (куплю, купишь, купят)"
+  },
+  {
+   "infinitive": "помогать",
+   "english": "to help",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "помогаю",
+    "ты": "помогаешь",
+    "он/она": "помогает",
+    "мы": "помогаем",
+    "вы": "помогаете",
+    "они": "помогают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "помогал",
+    "f.": "помогала",
+    "n.": "помогало",
+    "pl.": "помогали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "помочь",
+    "future": {
+     "я": "помогу",
+     "ты": "поможешь",
+     "он/она": "поможет",
+     "мы": "поможем",
+     "вы": "поможете",
+     "они": "помогут"
+    },
+    "past": {
+     "m.": "помог",
+     "f.": "помогла",
+     "n.": "помогло",
+     "pl.": "помогли"
+    }
+   },
+   "book_notes": "(+ Dat.); key forms: помогаю, помогаешь, помогают; pfv.: помочь (помогу, поможешь, помогут; past помог, помогла, помогло, помогли)"
+  },
+  {
+   "infinitive": "дарить",
+   "english": "to give (as a present)",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "дарю",
+    "ты": "даришь",
+    "он/она": "дарит",
+    "мы": "дарим",
+    "вы": "дарите",
+    "они": "дарят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "дарил",
+    "f.": "дарила",
+    "n.": "дарило",
+    "pl.": "дарили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "подарить",
+    "future": {
+     "я": "подарю",
+     "ты": "подаришь",
+     "он/она": "подарит",
+     "мы": "подарим",
+     "вы": "подарите",
+     "они": "подарят"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "(+ Dat. + Acc.); key forms: дарю, даришь, дарят; pfv.: подарить"
+  },
+  {
+   "infinitive": "заканчивать",
+   "english": "to finish",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "заканчиваю",
+    "ты": "заканчиваешь",
+    "он/она": "заканчивает",
+    "мы": "заканчиваем",
+    "вы": "заканчиваете",
+    "они": "заканчивают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "заканчивал",
+    "f.": "заканчивала",
+    "n.": "заканчивало",
+    "pl.": "заканчивали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "закончить",
+    "future": {
+     "я": "закончу",
+     "ты": "закончишь",
+     "он/она": "закончит",
+     "мы": "закончим",
+     "вы": "закончите",
+     "они": "закончат"
+    }
+   },
+   "book_notes": "key forms: заканчиваю, заканчиваешь, заканчивают; pfv.: закончить (закончу, закончишь, закончат)"
+  },
+  {
+   "infinitive": "заниматься",
+   "english": "to study",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "занимаюсь",
+    "ты": "занимаешься",
+    "он/она": "занимается",
+    "мы": "занимаемся",
+    "вы": "занимаетесь",
+    "они": "занимаются"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь reflexive",
+   "past": {
+    "m.": "занимался",
+    "f.": "занималась",
+    "n.": "занималось",
+    "pl.": "занимались"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": null,
+    "note": "no perfective in this meaning"
+   },
+   "book_notes": "key forms: занимаюсь, занимаешься, занимаются; no pfv. in this meaning"
+  },
+  {
+   "infinitive": "звонить",
+   "english": "to call; to phone",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "звоню",
+    "ты": "звонишь",
+    "он/она": "звонит",
+    "мы": "звоним",
+    "вы": "звоните",
+    "они": "звонят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "звонил",
+    "f.": "звонила",
+    "n.": "звонило",
+    "pl.": "звонили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "позвонить",
+    "future": {
+     "я": "позвоню",
+     "ты": "позвонишь",
+     "он/она": "позвонит",
+     "мы": "позвоним",
+     "вы": "позвоните",
+     "они": "позвонят"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "(+ Dat.); key forms: звоню, звонишь, звонят; pfv.: позвонить"
+  },
+  {
+   "infinitive": "изучать",
+   "english": "to study (in depth)",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "изучаю",
+    "ты": "изучаешь",
+    "он/она": "изучает",
+    "мы": "изучаем",
+    "вы": "изучаете",
+    "они": "изучают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "изучал",
+    "f.": "изучала",
+    "n.": "изучало",
+    "pl.": "изучали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": null,
+    "note": "perfective not introduced in the book at this stage"
+   },
+   "book_notes": "key forms: изучаю, изучаешь, изучают; pfv. not introduced at this time"
+  },
+  {
+   "infinitive": "кончать",
+   "english": "to finish",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "кончаю",
+    "ты": "кончаешь",
+    "он/она": "кончает",
+    "мы": "кончаем",
+    "вы": "кончаете",
+    "они": "кончают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "кончал",
+    "f.": "кончала",
+    "n.": "кончало",
+    "pl.": "кончали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "кончить",
+    "future": {
+     "я": "кончу",
+     "ты": "кончишь",
+     "он/она": "кончит",
+     "мы": "кончим",
+     "вы": "кончите",
+     "они": "кончат"
+    }
+   },
+   "book_notes": "key forms: кончаю, кончаешь, кончают; pfv.: кончить (кончу, кончишь, кончат)"
+  },
+  {
+   "infinitive": "мешать",
+   "english": "to bother; to disturb",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "мешаю",
+    "ты": "мешаешь",
+    "он/она": "мешает",
+    "мы": "мешаем",
+    "вы": "мешаете",
+    "они": "мешают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "мешал",
+    "f.": "мешала",
+    "n.": "мешало",
+    "pl.": "мешали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "помешать"
+   },
+   "book_notes": "key forms: мешаю, мешаешь, мешают; pfv.: помешать (+ Dat.)"
+  },
+  {
+   "infinitive": "находить",
+   "english": "to find",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "нахожу",
+    "ты": "находишь",
+    "он/она": "находит",
+    "мы": "находим",
+    "вы": "находите",
+    "они": "находят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "находил",
+    "f.": "находила",
+    "n.": "находило",
+    "pl.": "находили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "найти",
+    "future": {
+     "я": "найду",
+     "ты": "найдёшь",
+     "он/она": "найдёт",
+     "мы": "найдём",
+     "вы": "найдёте",
+     "они": "найдут"
+    },
+    "past": {
+     "m.": "нашёл",
+     "f.": "нашла",
+     "n.": "нашло",
+     "pl.": "нашли"
+    }
+   },
+   "book_notes": "key forms: нахожу, находишь, находят; pfv.: найти (найду, найдёшь, найдут; past нашёл, нашла, нашло, нашли)"
+  },
+  {
+   "infinitive": "начинать",
+   "english": "to begin",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "начинаю",
+    "ты": "начинаешь",
+    "он/она": "начинает",
+    "мы": "начинаем",
+    "вы": "начинаете",
+    "они": "начинают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "начинал",
+    "f.": "начинала",
+    "n.": "начинало",
+    "pl.": "начинали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "начать",
+    "future": {
+     "я": "начну",
+     "ты": "начнёшь",
+     "он/она": "начнёт",
+     "мы": "начнём",
+     "вы": "начнёте",
+     "они": "начнут"
+    },
+    "past": {
+     "m.": "начал",
+     "f.": "начала",
+     "n.": "начало",
+     "pl.": "начали"
+    }
+   },
+   "book_notes": "key forms: начинаю, начинаешь, начинают; pfv.: начать (начну, начнёшь, начнут; past начал, начала, начало, начали)"
+  },
+  {
+   "infinitive": "объяснять",
+   "english": "to explain",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "объясняю",
+    "ты": "объясняешь",
+    "он/она": "объясняет",
+    "мы": "объясняем",
+    "вы": "объясняете",
+    "они": "объясняют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "объяснял",
+    "f.": "объясняла",
+    "n.": "объясняло",
+    "pl.": "объясняли"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "объяснить",
+    "future": {
+     "я": "объясню",
+     "ты": "объяснишь",
+     "он/она": "объяснит",
+     "мы": "объясним",
+     "вы": "объясните",
+     "они": "объяснят"
+    }
+   },
+   "book_notes": "key forms: объясняю, объясняешь, объясняют; pfv.: объяснить (объясню, объяснишь, объяснят)"
+  },
+  {
+   "infinitive": "попадать",
+   "english": "to end up calling (some place)",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "попадаю",
+    "ты": "попадаешь",
+    "он/она": "попадает",
+    "мы": "попадаем",
+    "вы": "попадаете",
+    "они": "попадают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "попадал",
+    "f.": "попадала",
+    "n.": "попадало",
+    "pl.": "попадали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "попасть",
+    "future": {
+     "я": "попаду",
+     "ты": "попадёшь",
+     "он/она": "попадёт",
+     "мы": "попадём",
+     "вы": "попадёте",
+     "они": "попадут"
+    },
+    "past": {
+     "m.": "попал",
+     "f.": "попала",
+     "n.": "попало",
+     "pl.": "попали"
+    }
+   },
+   "book_notes": "куда; key forms: попадаю, попадаешь, попадают; pfv.: попасть (попаду, попадёшь, попадут; past попал, попала, попало, попали)"
+  },
+  {
+   "infinitive": "праздновать",
+   "english": "to celebrate",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "праздную",
+    "ты": "празднуешь",
+    "он/она": "празднует",
+    "мы": "празднуем",
+    "вы": "празднуете",
+    "они": "празднуют"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "праздновал",
+    "f.": "праздновала",
+    "n.": "праздновало",
+    "pl.": "праздновали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "отпраздновать",
+    "future": {
+     "я": "отпраздную",
+     "ты": "отпразднуешь",
+     "он/она": "отпразднует",
+     "мы": "отпразднуем",
+     "вы": "отпразднуете",
+     "они": "отпразднуют"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: праздную, празднуешь, празднуют; pfv.: отпраздновать"
+  },
+  {
+   "infinitive": "предлагать",
+   "english": "1. to offer; 2. to suggest",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "предлагаю",
+    "ты": "предлагаешь",
+    "он/она": "предлагает",
+    "мы": "предлагаем",
+    "вы": "предлагаете",
+    "они": "предлагают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "предлагал",
+    "f.": "предлагала",
+    "n.": "предлагало",
+    "pl.": "предлагали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "предложить",
+    "future": {
+     "я": "предложу",
+     "ты": "предложишь",
+     "он/она": "предложит",
+     "мы": "предложим",
+     "вы": "предложите",
+     "они": "предложат"
+    }
+   },
+   "book_notes": "key forms: предлагаю, предлагаешь, предлагают; pfv.: предложить (предложу, предложишь, предложат)"
+  },
+  {
+   "infinitive": "приглашать",
+   "english": "to invite",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "приглашаю",
+    "ты": "приглашаешь",
+    "он/она": "приглашает",
+    "мы": "приглашаем",
+    "вы": "приглашаете",
+    "они": "приглашают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "приглашал",
+    "f.": "приглашала",
+    "n.": "приглашало",
+    "pl.": "приглашали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "пригласить",
+    "future": {
+     "я": "приглашу",
+     "ты": "пригласишь",
+     "он/она": "пригласит",
+     "мы": "пригласим",
+     "вы": "пригласите",
+     "они": "пригласят"
+    }
+   },
+   "book_notes": "key forms: приглашаю, приглашаешь, приглашают; pfv.: пригласить (приглашу, пригласишь, пригласят)"
+  },
+  {
+   "infinitive": "приходить",
+   "english": "to come; to arrive; to come back",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "прихожу",
+    "ты": "приходишь",
+    "он/она": "приходит",
+    "мы": "приходим",
+    "вы": "приходите",
+    "они": "приходят"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "приходил",
+    "f.": "приходила",
+    "n.": "приходило",
+    "pl.": "приходили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "прийти",
+    "future": {
+     "я": "приду",
+     "ты": "придёшь",
+     "он/она": "придёт",
+     "мы": "придём",
+     "вы": "придёте",
+     "они": "придут"
+    },
+    "past": {
+     "m.": "пришёл",
+     "f.": "пришла",
+     "n.": "пришло",
+     "pl.": "пришли"
+    }
+   },
+   "book_notes": "key forms: прихожу, приходишь, приходят; pfv.: прийти (приду, придёшь, придут; past пришёл, пришла, пришло, пришли)"
+  },
+  {
+   "infinitive": "рассказывать",
+   "english": "to tell; to relate",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "рассказываю",
+    "ты": "рассказываешь",
+    "он/она": "рассказывает",
+    "мы": "рассказываем",
+    "вы": "рассказываете",
+    "они": "рассказывают"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ешь",
+   "past": {
+    "m.": "рассказывал",
+    "f.": "рассказывала",
+    "n.": "рассказывало",
+    "pl.": "рассказывали"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "рассказать",
+    "future": {
+     "я": "расскажу",
+     "ты": "расскажешь",
+     "он/она": "расскажет",
+     "мы": "расскажем",
+     "вы": "расскажете",
+     "они": "расскажут"
+    }
+   },
+   "book_notes": "key forms: рассказываю, рассказываешь, рассказывают; pfv.: рассказать (расскажу, расскажешь, расскажут)"
+  },
+  {
+   "infinitive": "учить",
+   "english": "to study (something); (to try) to memorize",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "учу",
+    "ты": "учишь",
+    "он/она": "учит",
+    "мы": "учим",
+    "вы": "учите",
+    "они": "учат"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь",
+   "past": {
+    "m.": "учил",
+    "f.": "учила",
+    "n.": "учило",
+    "pl.": "учили"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "выучить",
+    "future": {
+     "я": "выучу",
+     "ты": "выучишь",
+     "он/она": "выучит",
+     "мы": "выучим",
+     "вы": "выучите",
+     "они": "выучат"
+    }
+   },
+   "book_notes": "key forms: учу, учишь, учат; pfv.: выучить (выучу, выучишь, выучат) = to learn; to memorize"
+  },
+  {
+   "infinitive": "готовиться",
+   "english": "to prepare for an exam; to study for an exam",
+   "chapter_introduced": 7,
+   "chapters": [
+    7
+   ],
+   "present": {
+    "я": "готовлюсь",
+    "ты": "готовишься",
+    "он/она": "готовится",
+    "мы": "готовимся",
+    "вы": "готовитесь",
+    "они": "готовятся"
+   },
+   "present_note": "я, ты, они given in the book; он/она, мы, вы filled in by the standard pattern of the verb type (see grammar sections 3.2–3.5, 4.6).",
+   "conjugation_type": "-ишь reflexive",
+   "past": {
+    "m.": "готовился",
+    "f.": "готовилась",
+    "n.": "готовилось",
+    "pl.": "готовились"
+   },
+   "past_note": "Formed by the regular rule (4.14/5.7): drop -ть, add -л/-ла/-ло/-ли (-лся/-лась/-лось/-лись for -ться).",
+   "aspect": {
+    "perfective": "подготовиться",
+    "future": {
+     "я": "подготовлюсь",
+     "ты": "подготовишься",
+     "он/она": "подготовится",
+     "мы": "подготовимся",
+     "вы": "подготовитесь",
+     "они": "подготовятся"
+    },
+    "future_note": "Perfective future = prefix + the imperfective present forms (7.11). Stress not marked."
+   },
+   "book_notes": "key forms: готовлюсь, готовишься, готовятся; pfv.: подготовиться к экзамену"
+  }
+ ],
+ "patterns": {
+  "present_patterns": {
+   "-ешь (basic: читать)": {
+    "ending": [
+     "-ю",
+     "-ешь",
+     "-ет",
+     "-ем",
+     "-ете",
+     "-ют"
+    ],
+    "example": "читать",
+    "chapter": 3,
+    "section": "3.2"
+   },
+   "-ёшь (end-stressed: жить)": {
+    "ending": [
+     "-у",
+     "-ёшь",
+     "-ёт",
+     "-ём",
+     "-ёте",
+     "-ут"
+    ],
+    "example": "жить",
+    "chapter": 3,
+    "section": "3.3"
+   },
+   "-ешь shifting stress (писать, ехать)": {
+    "ending": [
+     "-у",
+     "-ешь",
+     "-ет",
+     "-ем",
+     "-ете",
+     "-ут"
+    ],
+    "example": "писать",
+    "chapter": 3,
+    "section": "3.5",
+    "note": "stress on the ending of я form, then on the stem; consonant stem so -у/-ут"
+   },
+   "-ишь (говорить)": {
+    "ending": [
+     "-ю",
+     "-ишь",
+     "-ит",
+     "-им",
+     "-ите",
+     "-ят"
+    ],
+    "example": "говорить",
+    "chapter": 4,
+    "section": "4.6",
+    "note": "-у/-ат instead of -ю/-ят when required by the «вижу» spelling rule (4.8)"
+   },
+   "-овать (парковать)": {
+    "ending": "-ова- → -у-, then -ешь endings",
+    "example": "парковать: паркую, паркуешь, паркуют",
+    "chapter": 5,
+    "section": "5.3"
+   },
+   "reflexive (учиться)": {
+    "ending": "add -ся after consonants, -сь after vowels",
+    "example": "учусь, учишься, учится, учимся, учитесь, учатся",
+    "chapter": 4,
+    "section": "4.19"
+   }
+  },
+  "past_tense": {
+   "rule": "drop -ть, add -л (m.), -ла (f.), -ло (n.), -ли (pl. and formal вы)",
+   "chapter": 4,
+   "section": "4.14",
+   "быть": [
+    "был",
+    "была",
+    "было",
+    "были"
+   ],
+   "reflexive": "-лся / -лась / -лось / -лись (5.7)",
+   "мочь-type (-чь)": "masculine has no -л: смог, смогла, смогло, смогли (7.16)",
+   "-ти verbs": "masculine has no -л and -ё-: принёс, принесла, принесло, принесли; пришёл, пришла, пришло, пришли; нашёл, нашла...; пошёл, пошла... (7.17)"
+  },
+  "imperatives": {
+   "rule": "drop -ют/-ут/-ят/-ат from the они form to get the stem; vowel stem → -й / -йте; consonant stem → -и / -ите",
+   "chapter": 6,
+   "section": "6.7",
+   "examples": [
+    "слушай(те)",
+    "читай(те)",
+    "играй(те)",
+    "пиши(те)",
+    "помоги(те)",
+    "смотри(те)"
+   ]
+  },
+  "future": {
+   "imperfective": "быть (буду, будешь, будет, будем, будете, будут) + imperfective infinitive",
+   "perfective": "conjugated perfective verb (looks like present tense) - one-time completed action",
+   "chapter": [
+    6,
+    7
+   ],
+   "sections": [
+    "6.6",
+    "7.10",
+    "7.11"
+   ]
+  },
+  "aspect_summary": {
+   "imperfective": "present, past, future; ongoing, repeated or habitual",
+   "perfective": "past and future only; one-time completion",
+   "chapter": 7,
+   "section": "7.12"
+  },
+  "motion_verbs": {
+   "идти / ходить": "on foot (and in town). идти = one direction, going now; ходить = round trip, habitual (past tense in ch.5)",
+   "ехать / ездить": "by vehicle or long distance; ехать = one direction; ездить = round trip, habitual",
+   "destination": "в/на + Accusative (куда?)",
+   "location": "в/на + Prepositional (где?)",
+   "sections": [
+    "3.10",
+    "5.8",
+    "5.17"
+   ]
+  }
+ }
+}

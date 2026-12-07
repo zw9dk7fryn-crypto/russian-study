@@ -1,0 +1,8712 @@
+[
+ {
+  "id": "c1-0001",
+  "russian": "врач",
+  "english": "physician; doctor",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Name and Profession",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0002",
+  "russian": "имя",
+  "english": "(first) name",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Name and Profession",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0003",
+  "russian": "музыкант",
+  "english": "musician",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Name and Profession",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0004",
+  "russian": "отчество",
+  "english": "patronymic",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Name and Profession",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0005",
+  "russian": "фамилия",
+  "english": "last name",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Name and Profession",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0006",
+  "russian": "блузка",
+  "english": "blouse",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0007",
+  "russian": "брюки",
+  "english": "pants; trousers",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "notes": "plural only"
+ },
+ {
+  "id": "c1-0008",
+  "russian": "галстук",
+  "english": "tie",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0009",
+  "russian": "джинсы",
+  "english": "jeans",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "notes": "plural only"
+ },
+ {
+  "id": "c1-0010",
+  "russian": "жакет",
+  "english": "(woman's) jacket",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0011",
+  "russian": "костюм",
+  "english": "suit",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0012",
+  "russian": "кроссовки",
+  "english": "sneakers",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "notes": "plural only"
+ },
+ {
+  "id": "c1-0013",
+  "russian": "куртка",
+  "english": "(casual) jacket",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0014",
+  "russian": "пиджак",
+  "english": "(man's) suit jacket",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0015",
+  "russian": "пуловер",
+  "english": "V-neck sweater",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0016",
+  "russian": "рубашка",
+  "english": "shirt",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0017",
+  "russian": "свитер",
+  "english": "(high-neck) sweater",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0018",
+  "russian": "туфли",
+  "english": "shoes",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "notes": "plural only"
+ },
+ {
+  "id": "c1-0019",
+  "russian": "футболка",
+  "english": "T-shirt; sport shirt",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0020",
+  "russian": "юбка",
+  "english": "skirt",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Clothes",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0021",
+  "russian": "бутерброд",
+  "english": "sandwich",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0022",
+  "russian": "буфет",
+  "english": "snack bar",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0023",
+  "russian": "кофе",
+  "english": "coffee",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "indeclinable"
+ },
+ {
+  "id": "c1-0024",
+  "russian": "меню",
+  "english": "menu",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "indeclinable"
+ },
+ {
+  "id": "c1-0025",
+  "russian": "мороженое",
+  "english": "ice cream",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c1-0026",
+  "russian": "пирожок",
+  "english": "pirozhok (small filled pastry)",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0027",
+  "russian": "сок",
+  "english": "juice",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0028",
+  "russian": "чай",
+  "english": "tea",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Food and Drink",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0029",
+  "russian": "аспирант/аспирантка",
+  "english": "(male/female) graduate student",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c1-0030",
+  "russian": "буква",
+  "english": "letter (of the alphabet)",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0031",
+  "russian": "газета",
+  "english": "newspaper",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0032",
+  "russian": "журнал",
+  "english": "magazine; journal",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0033",
+  "russian": "звук",
+  "english": "sound",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0034",
+  "russian": "карандаш",
+  "english": "pencil",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0035",
+  "russian": "книга",
+  "english": "book",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0036",
+  "russian": "письмо",
+  "english": "letter",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0037",
+  "russian": "ручка",
+  "english": "pen",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0038",
+  "russian": "слово",
+  "english": "word",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0039",
+  "russian": "студент/студентка",
+  "english": "student",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c1-0040",
+  "russian": "упражнение",
+  "english": "exercise",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Studies",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0041",
+  "russian": "билет",
+  "english": "ticket",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0042",
+  "russian": "виза",
+  "english": "visa",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0043",
+  "russian": "паспорт",
+  "english": "passport",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0044",
+  "russian": "рюкзак",
+  "english": "backpack; knapsack",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0045",
+  "russian": "сумка",
+  "english": "bag",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0046",
+  "russian": "чемодан",
+  "english": "suitcase",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Travel",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0047",
+  "russian": "год",
+  "english": "year",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0048",
+  "russian": "день",
+  "english": "day",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0049",
+  "russian": "календарь",
+  "english": "calendar",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0050",
+  "russian": "месяц",
+  "english": "month",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0051",
+  "russian": "неделя",
+  "english": "week",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0052",
+  "russian": "январь",
+  "english": "January",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0053",
+  "russian": "февраль",
+  "english": "February",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0054",
+  "russian": "март",
+  "english": "March",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0055",
+  "russian": "апрель",
+  "english": "April",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0056",
+  "russian": "май",
+  "english": "May",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0057",
+  "russian": "июнь",
+  "english": "June",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0058",
+  "russian": "июль",
+  "english": "July",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0059",
+  "russian": "август",
+  "english": "August",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0060",
+  "russian": "сентябрь",
+  "english": "September",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0061",
+  "russian": "октябрь",
+  "english": "October",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0062",
+  "russian": "ноябрь",
+  "english": "November",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0063",
+  "russian": "декабрь",
+  "english": "December",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Months",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c1-0064",
+  "russian": "понедельник",
+  "english": "Monday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0065",
+  "russian": "вторник",
+  "english": "Tuesday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0066",
+  "russian": "среда",
+  "english": "Wednesday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0067",
+  "russian": "четверг",
+  "english": "Thursday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0068",
+  "russian": "пятница",
+  "english": "Friday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0069",
+  "russian": "суббота",
+  "english": "Saturday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0070",
+  "russian": "воскресенье",
+  "english": "Sunday",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Days of the Week",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0071",
+  "russian": "география",
+  "english": "geography",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0072",
+  "russian": "город",
+  "english": "city; town",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0073",
+  "russian": "континент",
+  "english": "continent",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0074",
+  "russian": "океан",
+  "english": "ocean",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0075",
+  "russian": "река",
+  "english": "river",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0076",
+  "russian": "страна",
+  "english": "country",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Space",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0077",
+  "russian": "Австралия",
+  "english": "Australia",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0078",
+  "russian": "Азия",
+  "english": "Asia",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0079",
+  "russian": "Америка",
+  "english": "America",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0080",
+  "russian": "Африка",
+  "english": "Africa",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0081",
+  "russian": "Вашингтон",
+  "english": "Washington",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0082",
+  "russian": "Европа",
+  "english": "Europe",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0083",
+  "russian": "Канада",
+  "english": "Canada",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0084",
+  "russian": "Лос-Анджелес",
+  "english": "Los Angeles",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0085",
+  "russian": "Москва",
+  "english": "Moscow",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0086",
+  "russian": "Нью-Йорк",
+  "english": "New York",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0087",
+  "russian": "Россия",
+  "english": "Russia",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0088",
+  "russian": "Санкт-Петербург",
+  "english": "St. Petersburg",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0089",
+  "russian": "Северная Америка",
+  "english": "North America",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0090",
+  "russian": "Сиэтл",
+  "english": "Seattle",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0091",
+  "russian": "США (Соединённые Штаты Америки)",
+  "english": "USA (United States of America)",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "notes": ""
+ },
+ {
+  "id": "c1-0092",
+  "russian": "Чикаго",
+  "english": "Chicago",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "notes": ""
+ },
+ {
+  "id": "c1-0093",
+  "russian": "Южная Америка",
+  "english": "South America",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Geographical Names",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0094",
+  "russian": "стадион",
+  "english": "stadium",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0095",
+  "russian": "театр",
+  "english": "theater",
+  "chapter": 1,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c1-0096",
+  "russian": "кто",
+  "english": "who",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c1-0097",
+  "russian": "что",
+  "english": "what",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c1-0098",
+  "russian": "это",
+  "english": "that's (this is) ...; those (these) are...",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c1-0099",
+  "russian": "я",
+  "english": "I",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0100",
+  "russian": "ты",
+  "english": "you (informal)",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0101",
+  "russian": "он",
+  "english": "he; it",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0102",
+  "russian": "она",
+  "english": "she; it",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0103",
+  "russian": "оно",
+  "english": "it",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0104",
+  "russian": "мы",
+  "english": "we",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0105",
+  "russian": "вы",
+  "english": "you (formal or plural)",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0106",
+  "russian": "они",
+  "english": "they",
+  "chapter": 1,
+  "part_of_speech": "pronoun",
+  "topic": "Personal Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c1-0107",
+  "russian": "мой (моя, моё, мои)",
+  "english": "my; mine",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0108",
+  "russian": "твой (твоя, твоё, твои)",
+  "english": "your; yours (informal)",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0109",
+  "russian": "его",
+  "english": "his; its",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0110",
+  "russian": "её",
+  "english": "her; hers; its",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0111",
+  "russian": "наш (наша, наше, наши)",
+  "english": "our; ours",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0112",
+  "russian": "ваш (ваша, ваше, ваши)",
+  "english": "your; yours (formal or plural)",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0113",
+  "russian": "их",
+  "english": "their; theirs",
+  "chapter": 1,
+  "part_of_speech": "possessive adjective",
+  "notes": ""
+ },
+ {
+  "id": "c1-0114",
+  "russian": "знаю (знать)",
+  "english": "I know",
+  "chapter": 1,
+  "part_of_speech": "verb",
+  "notes": "dictionary form: знать"
+ },
+ {
+  "id": "c1-0115",
+  "russian": "вот",
+  "english": "here (is/are)",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0116",
+  "russian": "где",
+  "english": "where",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0117",
+  "russian": "дома",
+  "english": "at home",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0118",
+  "russian": "завтра",
+  "english": "tomorrow",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0119",
+  "russian": "здесь",
+  "english": "here",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0120",
+  "russian": "как",
+  "english": "how",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0121",
+  "russian": "неплохо",
+  "english": "quite well",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0122",
+  "russian": "очень",
+  "english": "very",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0123",
+  "russian": "плохо",
+  "english": "badly",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0124",
+  "russian": "сегодня",
+  "english": "today",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0125",
+  "russian": "там",
+  "english": "there",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0126",
+  "russian": "хорошо",
+  "english": "well",
+  "chapter": 1,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c1-0127",
+  "russian": "а",
+  "english": "and (contrastive)",
+  "chapter": 1,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c1-0128",
+  "russian": "да",
+  "english": "yes",
+  "chapter": 1,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c1-0129",
+  "russian": "и",
+  "english": "and",
+  "chapter": 1,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c1-0130",
+  "russian": "не",
+  "english": "not",
+  "chapter": 1,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c1-0131",
+  "russian": "нет",
+  "english": "no",
+  "chapter": 1,
+  "part_of_speech": "other",
+  "notes": "used at the beginning of a negative response"
+ },
+ {
+  "id": "c1-0132",
+  "russian": "До свидания!",
+  "english": "Good-bye!",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0133",
+  "russian": "Здравствуйте!",
+  "english": "Hello!",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0134",
+  "russian": "Извините",
+  "english": "Excuse me.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0135",
+  "russian": "Как ваше имя и отчество?",
+  "english": "What's your name and patronymic?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0136",
+  "russian": "Как дела?",
+  "english": "How are things? How are you doing?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0137",
+  "russian": "Как по-русски ...?",
+  "english": "What's the Russian for ...?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0138",
+  "russian": "Как тебя (его, её, вас) зовут?",
+  "english": "What is your (his, her, your formal) name?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0139",
+  "russian": "Как у тебя (у вас) дела?",
+  "english": "How are things (with you)? How are you doing?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0140",
+  "russian": "Какой сегодня день?",
+  "english": "What day is today?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0141",
+  "russian": "Кто это?",
+  "english": "Who's that (this)?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0142",
+  "russian": "Меня (его, её) зовут...",
+  "english": "My (his, her) name is...",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0143",
+  "russian": "Ничего.",
+  "english": "Okay; all right; not (too) bad",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": "in response to Как дела?"
+ },
+ {
+  "id": "c1-0144",
+  "russian": "Очень приятно!",
+  "english": "Pleased to meet you; Nice to meet you.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": "when meeting someone"
+ },
+ {
+  "id": "c1-0145",
+  "russian": "Пожалуйста.",
+  "english": "1. please; 2. You're welcome! 3. Here you are.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0146",
+  "russian": "Пока!",
+  "english": "Bye! See you later.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": "informal"
+ },
+ {
+  "id": "c1-0147",
+  "russian": "Привет!",
+  "english": "Hi! Hello there!",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": "informal"
+ },
+ {
+  "id": "c1-0148",
+  "russian": "Спасибо.",
+  "english": "Thank you; Thanks.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c1-0149",
+  "russian": "Хорошо, спасибо.",
+  "english": "Fine, thanks.",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": "in response to Как дела?"
+ },
+ {
+  "id": "c1-0150",
+  "russian": "Что это?",
+  "english": "What's that (this)?",
+  "chapter": 1,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0151",
+  "russian": "бабушка",
+  "english": "grandmother",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0152",
+  "russian": "брат",
+  "english": "brother",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. братья"
+ },
+ {
+  "id": "c2-0153",
+  "russian": "внук/внучка",
+  "english": "grandson/granddaughter",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c2-0154",
+  "russian": "двоюродная сестра",
+  "english": "cousin (female)",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0155",
+  "russian": "двоюродный брат",
+  "english": "cousin (male)",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0156",
+  "russian": "девочка",
+  "english": "(little) girl",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0157",
+  "russian": "дедушка",
+  "english": "grandfather",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "book rule (1.21): masculine by biology despite -а ending",
+  "notes": ""
+ },
+ {
+  "id": "c2-0158",
+  "russian": "дети",
+  "english": "children",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "notes": "plural only"
+ },
+ {
+  "id": "c2-0159",
+  "russian": "дочь",
+  "english": "daughter",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "pl. дочери"
+ },
+ {
+  "id": "c2-0160",
+  "russian": "дядя",
+  "english": "uncle",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c2-0161",
+  "russian": "жена",
+  "english": "wife",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. жёны"
+ },
+ {
+  "id": "c2-0162",
+  "russian": "мальчик",
+  "english": "boy",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0163",
+  "russian": "мама",
+  "english": "mom; mother",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0164",
+  "russian": "мать",
+  "english": "mother",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "pl. матери"
+ },
+ {
+  "id": "c2-0165",
+  "russian": "муж",
+  "english": "husband",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. мужья"
+ },
+ {
+  "id": "c2-0166",
+  "russian": "отец",
+  "english": "father",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. отцы; fleeting vowel (-е- drops when endings are added)"
+ },
+ {
+  "id": "c2-0167",
+  "russian": "папа",
+  "english": "dad",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "book rule (1.21): masculine by biology despite -а ending",
+  "notes": ""
+ },
+ {
+  "id": "c2-0168",
+  "russian": "родители",
+  "english": "parents",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "notes": "plural only"
+ },
+ {
+  "id": "c2-0169",
+  "russian": "семья",
+  "english": "family",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. семьи"
+ },
+ {
+  "id": "c2-0170",
+  "russian": "сестра",
+  "english": "sister",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. сёстры"
+ },
+ {
+  "id": "c2-0171",
+  "russian": "сын",
+  "english": "son",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. сыновья"
+ },
+ {
+  "id": "c2-0172",
+  "russian": "тётя",
+  "english": "aunt",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Family, Family Members, Children",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0173",
+  "russian": "адрес",
+  "english": "address",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. адреса"
+ },
+ {
+  "id": "c2-0174",
+  "russian": "магазин",
+  "english": "store; shop",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0175",
+  "russian": "метро",
+  "english": "subway; metro",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "indeclinable"
+ },
+ {
+  "id": "c2-0176",
+  "russian": "номер",
+  "english": "number",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. номера"
+ },
+ {
+  "id": "c2-0177",
+  "russian": "улица",
+  "english": "street",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0178",
+  "russian": "центр",
+  "english": "downtown",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood, Location, and Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0179",
+  "russian": "балкон",
+  "english": "balcony",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0180",
+  "russian": "ванная",
+  "english": "bathroom",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c2-0181",
+  "russian": "дверь",
+  "english": "door",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c2-0182",
+  "russian": "дом",
+  "english": "1. house; 2. building",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. дома"
+ },
+ {
+  "id": "c2-0183",
+  "russian": "квартира",
+  "english": "apartment",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0184",
+  "russian": "комната",
+  "english": "room",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0185",
+  "russian": "кухня",
+  "english": "kitchen",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0186",
+  "russian": "лифт",
+  "english": "elevator",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0187",
+  "russian": "окно",
+  "english": "window",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. окна"
+ },
+ {
+  "id": "c2-0188",
+  "russian": "подъезд",
+  "english": "entrance (to a building)",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0189",
+  "russian": "пол",
+  "english": "floor",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. полы"
+ },
+ {
+  "id": "c2-0190",
+  "russian": "потолок",
+  "english": "ceiling",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. потолки; fleeting vowel"
+ },
+ {
+  "id": "c2-0191",
+  "russian": "сосед/соседка",
+  "english": "neighbor",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "pl. соседи"
+ },
+ {
+  "id": "c2-0192",
+  "russian": "спальня",
+  "english": "bedroom",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0193",
+  "russian": "стена",
+  "english": "wall",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. стены"
+ },
+ {
+  "id": "c2-0194",
+  "russian": "столовая",
+  "english": "dining room",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c2-0195",
+  "russian": "туалет",
+  "english": "bathroom; restroom",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0196",
+  "russian": "этаж",
+  "english": "floor; story",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "House and Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. этажи"
+ },
+ {
+  "id": "c2-0197",
+  "russian": "диван",
+  "english": "couch",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Furniture",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0198",
+  "russian": "книжная полка",
+  "english": "bookshelf",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Furniture",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0199",
+  "russian": "подушка",
+  "english": "pillow; cushion",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Furniture",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0200",
+  "russian": "рояль",
+  "english": "piano",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Furniture",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c2-0201",
+  "russian": "кот",
+  "english": "tomcat",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Pets",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. коты"
+ },
+ {
+  "id": "c2-0202",
+  "russian": "кошка",
+  "english": "cat",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Pets",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0203",
+  "russian": "собака",
+  "english": "dog",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Pets",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0204",
+  "russian": "журналист/журналистка",
+  "english": "journalist",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Studies and Professions",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c2-0205",
+  "russian": "пианист/пианистка",
+  "english": "pianist",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Studies and Professions",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c2-0206",
+  "russian": "профессор",
+  "english": "professor",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Studies and Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. профессора"
+ },
+ {
+  "id": "c2-0207",
+  "russian": "школьник/школьница",
+  "english": "schoolboy/schoolgirl",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Studies and Professions",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c2-0208",
+  "russian": "американец/американка",
+  "english": "an American",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "fleeting vowel (американ(е)ц)"
+ },
+ {
+  "id": "c2-0209",
+  "russian": "магнитофон",
+  "english": "tape recorder; tape player",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c2-0210",
+  "russian": "русский/русская",
+  "english": "a Russian",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "pl. русские; noun, declines like an adjective"
+ },
+ {
+  "id": "c2-0211",
+  "russian": "часы",
+  "english": "clock; watch",
+  "chapter": 2,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "notes": "plural only"
+ },
+ {
+  "id": "c2-0212",
+  "russian": "чей (чья, чьё, чьи)",
+  "english": "whose",
+  "chapter": 2,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c2-0213",
+  "russian": "большой",
+  "english": "big; large",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0214",
+  "russian": "дорогой",
+  "english": "dear",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0215",
+  "russian": "какой...",
+  "english": "what a...",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0216",
+  "russian": "красивый",
+  "english": "beautiful; good-looking",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0217",
+  "russian": "маленький",
+  "english": "small; little",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0218",
+  "russian": "новый",
+  "english": "new",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0219",
+  "russian": "плохой",
+  "english": "bad",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0220",
+  "russian": "русский",
+  "english": "Russian",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0221",
+  "russian": "старый",
+  "english": "old",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0222",
+  "russian": "хороший",
+  "english": "good; nice",
+  "chapter": 2,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c2-0223",
+  "russian": "близко",
+  "english": "(it's/that's) near; (it's/that's) close",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": "used as predicate"
+ },
+ {
+  "id": "c2-0224",
+  "russian": "внизу",
+  "english": "downstairs",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0225",
+  "russian": "далеко",
+  "english": "far; far away",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0226",
+  "russian": "почему",
+  "english": "why",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0227",
+  "russian": "слева",
+  "english": "on the left",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0228",
+  "russian": "справа",
+  "english": "on the right",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0229",
+  "russian": "тоже",
+  "english": "also; too",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0230",
+  "russian": "тут",
+  "english": "here",
+  "chapter": 2,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c2-0231",
+  "russian": "ноль (or нуль)",
+  "english": "zero",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0232",
+  "russian": "один",
+  "english": "one",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0233",
+  "russian": "два",
+  "english": "two",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0234",
+  "russian": "три",
+  "english": "three",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0235",
+  "russian": "четыре",
+  "english": "four",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0236",
+  "russian": "пять",
+  "english": "five",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0237",
+  "russian": "шесть",
+  "english": "six",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0238",
+  "russian": "семь",
+  "english": "seven",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0239",
+  "russian": "восемь",
+  "english": "eight",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0240",
+  "russian": "девять",
+  "english": "nine",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0241",
+  "russian": "десять",
+  "english": "ten",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0242",
+  "russian": "одиннадцать",
+  "english": "eleven",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0243",
+  "russian": "двенадцать",
+  "english": "twelve",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0244",
+  "russian": "первый",
+  "english": "first",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0245",
+  "russian": "второй",
+  "english": "second",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0246",
+  "russian": "третий",
+  "english": "third",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0247",
+  "russian": "четвёртый",
+  "english": "fourth",
+  "chapter": 2,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c2-0248",
+  "russian": "живёт, живут (жить)",
+  "english": "he/she/it lives, they live",
+  "chapter": 2,
+  "part_of_speech": "verb",
+  "notes": "dictionary form: жить"
+ },
+ {
+  "id": "c2-0249",
+  "russian": "играет (играть)",
+  "english": "he/she plays",
+  "chapter": 2,
+  "part_of_speech": "verb",
+  "notes": "dictionary form: играть"
+ },
+ {
+  "id": "c2-0250",
+  "russian": "вон",
+  "english": "(over) there",
+  "chapter": 2,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c2-0251",
+  "russian": "или",
+  "english": "or",
+  "chapter": 2,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c2-0252",
+  "russian": "ну",
+  "english": "well",
+  "chapter": 2,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c2-0253",
+  "russian": "так",
+  "english": "so; then",
+  "chapter": 2,
+  "part_of_speech": "other",
+  "notes": "particle"
+ },
+ {
+  "id": "c2-0254",
+  "russian": "Давайте познакомимся.",
+  "english": "Let's introduce ourselves; Let's get acquainted.",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0255",
+  "russian": "кажется",
+  "english": "it seems",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c2-0256",
+  "russian": "Как громко он играет!",
+  "english": "He plays so loud!",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0257",
+  "russian": "Какой ужас!",
+  "english": "That's horrible!; How awful!",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0258",
+  "russian": "муж и жена Кругловы",
+  "english": "Mr. and Mrs. Kruglov; the Kruglovs, husband and wife",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0259",
+  "russian": "Ничего.",
+  "english": "That's OK; That's all right.",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": "in response to an apology"
+ },
+ {
+  "id": "c2-0260",
+  "russian": "номер телефона",
+  "english": "(tele)phone number",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0261",
+  "russian": "Очень рад.",
+  "english": "Pleased/Nice to meet you.",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0262",
+  "russian": "Познакомьтесь, это...",
+  "english": "I'd like you to meet...; Meet...; Let me introduce...",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": "when introducing someone"
+ },
+ {
+  "id": "c2-0263",
+  "russian": "Сейчас!",
+  "english": "I'll be right there!",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": "when being called by someone"
+ },
+ {
+  "id": "c2-0264",
+  "russian": "Это здорово!",
+  "english": "It's/That's great!",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c2-0265",
+  "russian": "Это ужасно!",
+  "english": "It's/That's horrible!; How awful!",
+  "chapter": 2,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0266",
+  "russian": "автобус",
+  "english": "bus",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0267",
+  "russian": "аптека",
+  "english": "drugstore; pharmacy",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0268",
+  "russian": "аэропорт",
+  "english": "airport",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0269",
+  "russian": "банк",
+  "english": "bank",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0270",
+  "russian": "кафе",
+  "english": "café",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "indeclinable"
+ },
+ {
+  "id": "c3-0271",
+  "russian": "микрорайон",
+  "english": "neighborhood",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0272",
+  "russian": "остановка автобуса",
+  "english": "bus stop",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0273",
+  "russian": "поликлиника",
+  "english": "outpatient clinic",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0274",
+  "russian": "почта",
+  "english": "post office",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0275",
+  "russian": "район",
+  "english": "district; section (of town)",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0276",
+  "russian": "универсам",
+  "english": "supermarket",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Neighborhood",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0277",
+  "russian": "картина",
+  "english": "picture; painting",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0278",
+  "russian": "ковёр",
+  "english": "carpet; rug",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. ковры; fleeting vowel (ков(ё)р)"
+ },
+ {
+  "id": "c3-0279",
+  "russian": "кресло",
+  "english": "armchair; easy chair",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0280",
+  "russian": "кровать",
+  "english": "bed",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c3-0281",
+  "russian": "лампа",
+  "english": "lamp",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0282",
+  "russian": "мебель",
+  "english": "furniture",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c3-0283",
+  "russian": "одеяло",
+  "english": "blanket",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0284",
+  "russian": "полка",
+  "english": "shelf",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0285",
+  "russian": "стол",
+  "english": "table",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0286",
+  "russian": "стул",
+  "english": "chair",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. стулья"
+ },
+ {
+  "id": "c3-0287",
+  "russian": "телевизор",
+  "english": "television (set)",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0288",
+  "russian": "телефон",
+  "english": "telephone",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0289",
+  "russian": "цветок",
+  "english": "flower",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Furniture, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. цветы; fleeting vowel (цвет(о)к)"
+ },
+ {
+  "id": "c3-0290",
+  "russian": "колбаса",
+  "english": "sausage",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Food",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0291",
+  "russian": "молоко",
+  "english": "milk",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Food",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0292",
+  "russian": "продукты",
+  "english": "groceries",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Food",
+  "notes": "plural only"
+ },
+ {
+  "id": "c3-0293",
+  "russian": "хлеб",
+  "english": "bread",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Food",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0294",
+  "russian": "библиотека",
+  "english": "library",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0295",
+  "russian": "домашнее задание",
+  "english": "homework (assignment)",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0296",
+  "russian": "карта",
+  "english": "map",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0297",
+  "russian": "курсовая (курсовая работа)",
+  "english": "term paper",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c3-0298",
+  "russian": "профессия",
+  "english": "profession",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0299",
+  "russian": "работа",
+  "english": "work",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0300",
+  "russian": "сочинение",
+  "english": "composition (a written assignment)",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0301",
+  "russian": "статья",
+  "english": "article",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0302",
+  "russian": "тема",
+  "english": "topic; subject; theme",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0303",
+  "russian": "университет",
+  "english": "university",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Studies, Books, Work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0304",
+  "russian": "виолончелист/виолончелистка",
+  "english": "cellist",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c3-0305",
+  "russian": "виолончель",
+  "english": "cello",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c3-0306",
+  "russian": "гитара",
+  "english": "guitar",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0307",
+  "russian": "гитарист/гитаристка",
+  "english": "guitarist",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c3-0308",
+  "russian": "композитор",
+  "english": "composer",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0309",
+  "russian": "консерватория",
+  "english": "conservatory",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0310",
+  "russian": "контрабас",
+  "english": "double bass; bass; bass viol",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0311",
+  "russian": "концерт",
+  "english": "concert",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0312",
+  "russian": "музыка",
+  "english": "music",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0313",
+  "russian": "рок",
+  "english": "rock (music)",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0314",
+  "russian": "саксофон",
+  "english": "saxophone",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0315",
+  "russian": "саксофонист",
+  "english": "saxophonist",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0316",
+  "russian": "скрипач/скрипачка",
+  "english": "violinist",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c3-0317",
+  "russian": "скрипка",
+  "english": "violin",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0318",
+  "russian": "труба",
+  "english": "trumpet",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0319",
+  "russian": "спортзал",
+  "english": "gym; gymnasium",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Sport, Hobbies",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c3-0320",
+  "russian": "теннис",
+  "english": "tennis",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Sport, Hobbies",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pronounced тэ-"
+ },
+ {
+  "id": "c3-0321",
+  "russian": "шахматы",
+  "english": "chess",
+  "chapter": 3,
+  "part_of_speech": "noun",
+  "topic": "Sport, Hobbies",
+  "notes": "plural only"
+ },
+ {
+  "id": "c3-0322",
+  "russian": "американский",
+  "english": "American",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0323",
+  "russian": "замечательный",
+  "english": "wonderful; marvelous",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0324",
+  "russian": "импортный",
+  "english": "imported",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0325",
+  "russian": "интересный",
+  "english": "interesting",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0326",
+  "russian": "какой",
+  "english": "which; what (kind of)",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0327",
+  "russian": "классический",
+  "english": "classical",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0328",
+  "russian": "любимый",
+  "english": "favorite",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0329",
+  "russian": "небольшой",
+  "english": "not large",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0330",
+  "russian": "отличный",
+  "english": "excellent",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0331",
+  "russian": "светлый",
+  "english": "bright; light",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0332",
+  "russian": "симпатичный",
+  "english": "nice; likable",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0333",
+  "russian": "трудный",
+  "english": "difficult; hard",
+  "chapter": 3,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c3-0334",
+  "russian": "гулять",
+  "english": "to walk; to go for a walk; to take a walk",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: гуляю, гуляешь, гуляют"
+ },
+ {
+  "id": "c3-0335",
+  "russian": "делать",
+  "english": "to do",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: делаю, делаешь, делают"
+ },
+ {
+  "id": "c3-0336",
+  "russian": "ехать",
+  "english": "to go (by vehicle); to ride; to drive",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: еду, едешь, едут"
+ },
+ {
+  "id": "c3-0337",
+  "russian": "жить",
+  "english": "to live",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: живу, живёшь, живут"
+ },
+ {
+  "id": "c3-0338",
+  "russian": "знать",
+  "english": "to know",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: знаю, знаешь, знают"
+ },
+ {
+  "id": "c3-0339",
+  "russian": "играть",
+  "english": "to play",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: играю, играешь, играют"
+ },
+ {
+  "id": "c3-0340",
+  "russian": "идти",
+  "english": "1. to go; 2. to walk",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: иду, идёшь, идут"
+ },
+ {
+  "id": "c3-0341",
+  "russian": "отдыхать",
+  "english": "to rest",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: отдыхаю, отдыхаешь, отдыхают"
+ },
+ {
+  "id": "c3-0342",
+  "russian": "писать",
+  "english": "to write",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: пишу, пишешь, пишут"
+ },
+ {
+  "id": "c3-0343",
+  "russian": "понимать",
+  "english": "to understand",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: понимаю, понимаешь, понимают"
+ },
+ {
+  "id": "c3-0344",
+  "russian": "работать",
+  "english": "to work",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: работаю, работаешь, работают"
+ },
+ {
+  "id": "c3-0345",
+  "russian": "слушать",
+  "english": "to listen (to)",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: слушаю, слушаешь, слушают"
+ },
+ {
+  "id": "c3-0346",
+  "russian": "смотреть",
+  "english": "to look (at); to watch",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "infinitive only at this stage"
+ },
+ {
+  "id": "c3-0347",
+  "russian": "читать",
+  "english": "to read",
+  "chapter": 3,
+  "part_of_speech": "verb",
+  "notes": "key forms: читаю, читаешь, читают"
+ },
+ {
+  "id": "c3-0348",
+  "russian": "вечером",
+  "english": "in the evening",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0349",
+  "russian": "домой",
+  "english": "home",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": "indicates direction"
+ },
+ {
+  "id": "c3-0350",
+  "russian": "интересно",
+  "english": "interestingly; engagingly",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0351",
+  "russian": "куда",
+  "english": "where (to)",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": "indicates direction"
+ },
+ {
+  "id": "c3-0352",
+  "russian": "мало",
+  "english": "little; few",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0353",
+  "russian": "много",
+  "english": "much",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0354",
+  "russian": "надо",
+  "english": "(one) has to; (one) must",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0355",
+  "russian": "налево",
+  "english": "to the left; on the left",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0356",
+  "russian": "направо",
+  "english": "to the right; on the right",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0357",
+  "russian": "нелегко",
+  "english": "(it's/that's) not easy",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0358",
+  "russian": "опять",
+  "english": "again",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0359",
+  "russian": "оригинально",
+  "english": "creatively",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0360",
+  "russian": "оттуда",
+  "english": "from there",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0361",
+  "russian": "потом",
+  "english": "1. then; after that; 2. later (on)",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0362",
+  "russian": "поэтому",
+  "english": "that's why; therefore; so",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0363",
+  "russian": "рядом",
+  "english": "(right) nearby; next door",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0364",
+  "russian": "сейчас",
+  "english": "1. now; right now; 2. right away; at once",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0365",
+  "russian": "теперь",
+  "english": "now",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0366",
+  "russian": "туда",
+  "english": "there",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": "indicates direction"
+ },
+ {
+  "id": "c3-0367",
+  "russian": "уже",
+  "english": "already",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0368",
+  "russian": "утром",
+  "english": "in the morning",
+  "chapter": 3,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c3-0369",
+  "russian": "в",
+  "english": "1. (+ Acc., to denote a destination) to; into; 2. (+ Prep., to denote location) in; at",
+  "chapter": 3,
+  "part_of_speech": "preposition",
+  "notes": ""
+ },
+ {
+  "id": "c3-0370",
+  "russian": "на",
+  "english": "1. (+ Acc., to denote a destination) to; 2. (+ Prep., to denote location) on; 3. (+ Prep., at an event, an open place, and so on) at; in",
+  "chapter": 3,
+  "part_of_speech": "preposition",
+  "notes": ""
+ },
+ {
+  "id": "c3-0371",
+  "russian": "если",
+  "english": "if",
+  "chapter": 3,
+  "part_of_speech": "conjunction",
+  "notes": ""
+ },
+ {
+  "id": "c3-0372",
+  "russian": "но",
+  "english": "but",
+  "chapter": 3,
+  "part_of_speech": "conjunction",
+  "notes": ""
+ },
+ {
+  "id": "c3-0373",
+  "russian": "что",
+  "english": "that",
+  "chapter": 3,
+  "part_of_speech": "conjunction",
+  "notes": ""
+ },
+ {
+  "id": "c3-0374",
+  "russian": "даже",
+  "english": "even",
+  "chapter": 3,
+  "part_of_speech": "other",
+  "notes": "particle"
+ },
+ {
+  "id": "c3-0375",
+  "russian": "разве",
+  "english": "really?",
+  "chapter": 3,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c3-0376",
+  "russian": "Вы не знаете ...?",
+  "english": "Do you (happen to) know...?",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "used when a person asking for information does not know what response will be given"
+ },
+ {
+  "id": "c3-0377",
+  "russian": "Добрый день!",
+  "english": "Good day!; Good afternoon!",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0378",
+  "russian": "Заходи!",
+  "english": "Come in!",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0379",
+  "russian": "значит",
+  "english": "so; then",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c3-0380",
+  "russian": "И вообще...",
+  "english": "and ... anyway",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "used to introduce a statement which is more general than what precedes it"
+ },
+ {
+  "id": "c3-0381",
+  "russian": "играть в шахматы",
+  "english": "to play chess",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0382",
+  "russian": "как видишь (как видите)",
+  "english": "as you can see",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0383",
+  "russian": "какая разница?",
+  "english": "what's the difference?; what difference does it make?",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0384",
+  "russian": "конечно",
+  "english": "of course",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c3-0385",
+  "russian": "кроме того",
+  "english": "besides (that); moreover",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c3-0386",
+  "russian": "по-моему",
+  "english": "in my opinion",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c3-0387",
+  "russian": "Смотрите!",
+  "english": "Look!",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0388",
+  "russian": "Так это...",
+  "english": "So this is (these are)...",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0389",
+  "russian": "что ж",
+  "english": "well",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c3-0390",
+  "russian": "Что-что?",
+  "english": "Beg your pardon?",
+  "chapter": 3,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0391",
+  "russian": "автомеханик",
+  "english": "auto mechanic",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0392",
+  "russian": "водитель такси",
+  "english": "taxi driver",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "notes": ""
+ },
+ {
+  "id": "c4-0393",
+  "russian": "инженер",
+  "english": "engineer",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0394",
+  "russian": "историк",
+  "english": "historian",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0395",
+  "russian": "официант/официантка",
+  "english": "waiter/waitress",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c4-0396",
+  "russian": "почтальон",
+  "english": "mail carrier",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0397",
+  "russian": "преподаватель/преподавательница",
+  "english": "instructor (in college); teacher",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c4-0398",
+  "russian": "электрик",
+  "english": "electrician",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0399",
+  "russian": "юрист",
+  "english": "lawyer",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Professions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0400",
+  "russian": "биржа",
+  "english": "stock exchange",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0401",
+  "russian": "завод",
+  "english": "plant; factory",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0402",
+  "russian": "лаборатория",
+  "english": "laboratory",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0403",
+  "russian": "магазин электроники",
+  "english": "electronics store",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0404",
+  "russian": "ресторан",
+  "english": "restaurant",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0405",
+  "russian": "фирма",
+  "english": "firm; business; company",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Places of work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0406",
+  "russian": "ванна",
+  "english": "bathtub",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "House, Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0407",
+  "russian": "вода",
+  "english": "water",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "House, Apartment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Acc. sing. воду"
+ },
+ {
+  "id": "c4-0408",
+  "russian": "душ",
+  "english": "shower",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "House, Apartment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0409",
+  "russian": "будильник",
+  "english": "alarm clock",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0410",
+  "russian": "микроволновая печь",
+  "english": "microwave oven",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "notes": ""
+ },
+ {
+  "id": "c4-0411",
+  "russian": "пылесос",
+  "english": "vacuum cleaner",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0412",
+  "russian": "стиральная машина",
+  "english": "washing machine",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0413",
+  "russian": "тостер",
+  "english": "toaster",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pronounced -тэ"
+ },
+ {
+  "id": "c4-0414",
+  "russian": "холодильник",
+  "english": "refrigerator",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0415",
+  "russian": "электроника",
+  "english": "electronics",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Appliances, Gadgets",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0416",
+  "russian": "вопрос",
+  "english": "question",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0417",
+  "russian": "кафедра",
+  "english": "department",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0418",
+  "russian": "контрольная",
+  "english": "test; quiz",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c4-0419",
+  "russian": "практика",
+  "english": "practice",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0420",
+  "russian": "пятёрка",
+  "english": "a \"five\" (top grade in Russian schools)",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0421",
+  "russian": "урок",
+  "english": "homework",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "usually plural: уроки"
+ },
+ {
+  "id": "c4-0422",
+  "russian": "факультет",
+  "english": "department",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0423",
+  "russian": "школа",
+  "english": "school",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0424",
+  "russian": "язык",
+  "english": "language",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Studies, University, School",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0425",
+  "russian": "балет",
+  "english": "ballet",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0426",
+  "russian": "группа",
+  "english": "group",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0427",
+  "russian": "джаз",
+  "english": "jazz",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0428",
+  "russian": "зал",
+  "english": "hall; auditorium",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0429",
+  "russian": "клуб",
+  "english": "club",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0430",
+  "russian": "музей",
+  "english": "museum",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0431",
+  "russian": "опера",
+  "english": "opera",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Arts, Music, Entertainment",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0432",
+  "russian": "гость/гостья",
+  "english": "guest",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "Gen. sing. гостя"
+ },
+ {
+  "id": "c4-0433",
+  "russian": "день рождения",
+  "english": "birthday",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "head noun день is marked m. in the Ch.1 list",
+  "notes": ""
+ },
+ {
+  "id": "c4-0434",
+  "russian": "директор",
+  "english": "director; manager",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0435",
+  "russian": "женщина",
+  "english": "woman",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0436",
+  "russian": "кошмар",
+  "english": "nightmare",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0437",
+  "russian": "миллионер",
+  "english": "millionaire",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0438",
+  "russian": "опыт",
+  "english": "experience",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0439",
+  "russian": "проблема",
+  "english": "problem",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0440",
+  "russian": "такси",
+  "english": "taxi; cab",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "indeclinable"
+ },
+ {
+  "id": "c4-0441",
+  "russian": "ужас",
+  "english": "horror",
+  "chapter": 4,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c4-0442",
+  "russian": "все",
+  "english": "everybody; everyone",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "notes": "pl. of весь"
+ },
+ {
+  "id": "c4-0443",
+  "russian": "всё",
+  "english": "everything; all",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c4-0444",
+  "russian": "никого",
+  "english": "no one; nobody",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "notes": "Gen. and Acc. of никто"
+ },
+ {
+  "id": "c4-0445",
+  "russian": "никто",
+  "english": "no one; nobody",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c4-0446",
+  "russian": "кого",
+  "english": "whom",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0447",
+  "russian": "чего",
+  "english": "what",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0448",
+  "russian": "меня",
+  "english": "me",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0449",
+  "russian": "тебя",
+  "english": "you (informal sg.)",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0450",
+  "russian": "его (него)",
+  "english": "him; it",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0451",
+  "russian": "её (неё)",
+  "english": "her; it",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0452",
+  "russian": "нас",
+  "english": "us",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0453",
+  "russian": "вас",
+  "english": "you (formal or pl.)",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0454",
+  "russian": "их (них)",
+  "english": "them",
+  "chapter": 4,
+  "part_of_speech": "pronoun",
+  "topic": "Genitive Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c4-0455",
+  "russian": "московский",
+  "english": "Moscow (adj.)",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0456",
+  "russian": "настоящий",
+  "english": "real; true",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0457",
+  "russian": "неплохой",
+  "english": "pretty good; not (a) bad",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0458",
+  "russian": "несимпатичный",
+  "english": "unpleasant",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0459",
+  "russian": "никакой",
+  "english": "no... (at all); not any",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0460",
+  "russian": "ужасный",
+  "english": "horrible; terrible",
+  "chapter": 4,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c4-0461",
+  "russian": "быть",
+  "english": "to be",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0462",
+  "russian": "видеть",
+  "english": "to see",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: вижу, видишь, видят"
+ },
+ {
+  "id": "c4-0463",
+  "russian": "говорить",
+  "english": "1. to speak; to talk; 2. to say; to tell",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: говорю, говоришь, говорят"
+ },
+ {
+  "id": "c4-0464",
+  "russian": "есть",
+  "english": "there is (are)",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0465",
+  "russian": "любить",
+  "english": "1. to love; 2. to like",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: люблю, любишь, любят"
+ },
+ {
+  "id": "c4-0466",
+  "russian": "преподавать",
+  "english": "to teach",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: преподаю, преподаёшь, преподают"
+ },
+ {
+  "id": "c4-0467",
+  "russian": "смотреть",
+  "english": "to look (at); to watch",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: смотрю, смотришь, смотрят"
+ },
+ {
+  "id": "c4-0468",
+  "russian": "спать",
+  "english": "to sleep",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: сплю, спишь, спят"
+ },
+ {
+  "id": "c4-0469",
+  "russian": "уметь",
+  "english": "to know how (to do something); to be able to",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: умею, умеешь, умеют"
+ },
+ {
+  "id": "c4-0470",
+  "russian": "учиться",
+  "english": "to study; to be a student",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: учусь, учишься, учатся"
+ },
+ {
+  "id": "c4-0471",
+  "russian": "чинить",
+  "english": "to fix; to repair",
+  "chapter": 4,
+  "part_of_speech": "verb",
+  "notes": "key forms: чиню, чинишь, чинят"
+ },
+ {
+  "id": "c4-0472",
+  "russian": "быстро",
+  "english": "quickly; fast",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0473",
+  "russian": "всегда",
+  "english": "always",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0474",
+  "russian": "вчера",
+  "english": "yesterday",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0475",
+  "russian": "громко",
+  "english": "loudly",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0476",
+  "russian": "ещё",
+  "english": "else",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0477",
+  "russian": "ещё не...",
+  "english": "not yet",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0478",
+  "russian": "когда",
+  "english": "when",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0479",
+  "russian": "немного",
+  "english": "a little",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0480",
+  "russian": "никогда",
+  "english": "never",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0481",
+  "russian": "обычно",
+  "english": "usually",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0482",
+  "russian": "по-английски",
+  "english": "(in) English",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0483",
+  "russian": "по-испански",
+  "english": "(in) Spanish",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0484",
+  "russian": "по-итальянски",
+  "english": "(in) Italian",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0485",
+  "russian": "по-китайски",
+  "english": "(in) Chinese",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0486",
+  "russian": "по-немецки",
+  "english": "(in) German",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0487",
+  "russian": "по-португальски",
+  "english": "(in) Portuguese",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0488",
+  "russian": "по-русски",
+  "english": "(in) Russian",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0489",
+  "russian": "потом",
+  "english": "later (on)",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0490",
+  "russian": "по-французски",
+  "english": "(in) French",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0491",
+  "russian": "по-японски",
+  "english": "(in) Japanese",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0492",
+  "russian": "слишком",
+  "english": "too",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0493",
+  "russian": "тихо",
+  "english": "quietly; softly",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0494",
+  "russian": "только",
+  "english": "only",
+  "chapter": 4,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c4-0495",
+  "russian": "же",
+  "english": "surely; after all",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": "particle (used for emphasis)"
+ },
+ {
+  "id": "c4-0496",
+  "russian": "зато",
+  "english": "but (then); but on the other hand",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": "often но зато"
+ },
+ {
+  "id": "c4-0497",
+  "russian": "зачем",
+  "english": "what (does one need ...) for; why",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c4-0498",
+  "russian": "можно",
+  "english": "one can; one may",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c4-0499",
+  "russian": "невозможно",
+  "english": "(it's/that's) impossible",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c4-0500",
+  "russian": "нельзя",
+  "english": "one may not; it is forbidden",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c4-0501",
+  "russian": "нет",
+  "english": "I (you, etc.) don't have...; I (you, etc.) have no...",
+  "chapter": 4,
+  "part_of_speech": "other",
+  "notes": "predicative (usually у + Gen. + нет + Gen.)"
+ },
+ {
+  "id": "c4-0502",
+  "russian": "о (об)",
+  "english": "about; of",
+  "chapter": 4,
+  "part_of_speech": "preposition",
+  "notes": "+ Prep."
+ },
+ {
+  "id": "c4-0503",
+  "russian": "Боже мой",
+  "english": "Good heavens!; My goodness!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0504",
+  "russian": "Вот видишь (видите)!",
+  "english": "You see!; See!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0505",
+  "russian": "Всё слышно.",
+  "english": "I (we, and so on) can hear everything.",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0506",
+  "russian": "говорить по-английски (по-русски, etc.)",
+  "english": "to speak English (Russian, etc.)",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0507",
+  "russian": "золотые руки (у + Gen.)",
+  "english": "(one is) good with one's hands",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0508",
+  "russian": "играть на рояле (на гитаре)",
+  "english": "to play the piano (guitar)",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0509",
+  "russian": "Кто (что) ещё?",
+  "english": "Who (what) else?",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0510",
+  "russian": "может быть",
+  "english": "maybe; perhaps",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c4-0511",
+  "russian": "Можно задать вам вопрос?",
+  "english": "May I ask you a question?",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0512",
+  "russian": "Молодец!",
+  "english": "Good job!; Well done!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0513",
+  "russian": "Очень приятно познакомиться.",
+  "english": "(It's/It was) very nice to meet you.",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0514",
+  "russian": "Помогите!",
+  "english": "Help!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0515",
+  "russian": "потому что",
+  "english": "because",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0516",
+  "russian": "Пошли!",
+  "english": "Let's go!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0517",
+  "russian": "Прекрасно!",
+  "english": "It's (that's) wonderful!",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0518",
+  "russian": "Расскажите о (об)...",
+  "english": "Tell me (us) about ...",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0519",
+  "russian": "то есть",
+  "english": "that is",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": "often abbreviated т. е."
+ },
+ {
+  "id": "c4-0520",
+  "russian": "У меня (есть)..., У тебя (есть)..., etc.",
+  "english": "I have..., you have..., etc.",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c4-0521",
+  "russian": "Что делать?",
+  "english": "What should (can) we (I) do?",
+  "chapter": 4,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0522",
+  "russian": "девушка",
+  "english": "girl; young woman",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0523",
+  "russian": "друг",
+  "english": "friend",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. друзья"
+ },
+ {
+  "id": "c5-0524",
+  "russian": "жизнь",
+  "english": "life",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c5-0525",
+  "russian": "любовь",
+  "english": "love",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "Gen. любви; fleeting vowel (люб(о)вь)"
+ },
+ {
+  "id": "c5-0526",
+  "russian": "люди",
+  "english": "people",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "notes": "plural; sing. человек"
+ },
+ {
+  "id": "c5-0527",
+  "russian": "молодой человек",
+  "english": "young man",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0528",
+  "russian": "парень",
+  "english": "guy; fellow",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "fleeting vowel (пар(е)нь)"
+ },
+ {
+  "id": "c5-0529",
+  "russian": "подруга",
+  "english": "(female) friend",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0530",
+  "russian": "сюрприз",
+  "english": "surprise",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0531",
+  "russian": "человек",
+  "english": "person; man",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. люди"
+ },
+ {
+  "id": "c5-0532",
+  "russian": "шутка",
+  "english": "joke",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "People, Their Behavior and Emotions",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0533",
+  "russian": "институт",
+  "english": "institute",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0534",
+  "russian": "история",
+  "english": "history",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0535",
+  "russian": "кассета",
+  "english": "cassette",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0536",
+  "russian": "общежитие",
+  "english": "dormitory",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0537",
+  "russian": "одноклассник/одноклассница",
+  "english": "classmate",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c5-0538",
+  "russian": "радио",
+  "english": "radio",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0539",
+  "russian": "кинозвезда",
+  "english": "movie star",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Literature, Theater, Art",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. кинозвёзды"
+ },
+ {
+  "id": "c5-0540",
+  "russian": "название",
+  "english": "name",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Literature, Theater, Art",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0541",
+  "russian": "пьеса",
+  "english": "play",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Literature, Theater, Art",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0542",
+  "russian": "рассказ",
+  "english": "(short) story",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Literature, Theater, Art",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0543",
+  "russian": "бутылка",
+  "english": "bottle",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0544",
+  "russian": "ветчина",
+  "english": "ham",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0545",
+  "russian": "минеральная вода",
+  "english": "mineral water",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0546",
+  "russian": "овсянка",
+  "english": "oatmeal",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "colloquial (овсяная каша)"
+ },
+ {
+  "id": "c5-0547",
+  "russian": "пирожное",
+  "english": "pastry",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c5-0548",
+  "russian": "счёт",
+  "english": "check",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0549",
+  "russian": "сыр",
+  "english": "cheese",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0550",
+  "russian": "торт",
+  "english": "cake",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0551",
+  "russian": "фрукты",
+  "english": "fruit",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "notes": "usually plural"
+ },
+ {
+  "id": "c5-0552",
+  "russian": "чёрный кофе",
+  "english": "black coffee",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0553",
+  "russian": "шоколад",
+  "english": "chocolate",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0554",
+  "russian": "яичница",
+  "english": "fried eggs",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pronounced -шн-"
+ },
+ {
+  "id": "c5-0555",
+  "russian": "аспирин",
+  "english": "aspirin",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0556",
+  "russian": "зубная паста",
+  "english": "toothpaste",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0557",
+  "russian": "зубная щётка",
+  "english": "toothbrush",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0558",
+  "russian": "мыло",
+  "english": "soap",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0559",
+  "russian": "туалетная бумага",
+  "english": "toilet paper",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0560",
+  "russian": "шампунь",
+  "english": "shampoo",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Medicine, Personal Hygiene",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c5-0561",
+  "russian": "автобусная остановка",
+  "english": "bus stop",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Transportation",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0562",
+  "russian": "гараж",
+  "english": "garage",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Gen. sing. гаража"
+ },
+ {
+  "id": "c5-0563",
+  "russian": "машина",
+  "english": "car",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Transportation",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0564",
+  "russian": "проездной билет",
+  "english": "metro (bus, trolley, tram) pass",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Transportation",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "проездной: noun, declines like an adjective"
+ },
+ {
+  "id": "c5-0565",
+  "russian": "бизнес",
+  "english": "business",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0566",
+  "russian": "гостиная",
+  "english": "living room",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c5-0567",
+  "russian": "киоск",
+  "english": "kiosk; stand",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0568",
+  "russian": "место",
+  "english": "space; room",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0569",
+  "russian": "объявление",
+  "english": "advertisement; ad",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0570",
+  "russian": "открытка",
+  "english": "postcard",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0571",
+  "russian": "площадь",
+  "english": "(city) square",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c5-0572",
+  "russian": "размер",
+  "english": "size",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0573",
+  "russian": "рубль",
+  "english": "ruble",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "Gen. sing. рубля"
+ },
+ {
+  "id": "c5-0574",
+  "russian": "сапоги",
+  "english": "boots",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "notes": "plural; sing. сапог, Gen. sing. сапога"
+ },
+ {
+  "id": "c5-0575",
+  "russian": "сигарета",
+  "english": "cigarette",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0576",
+  "russian": "утро",
+  "english": "morning",
+  "chapter": 5,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c5-0577",
+  "russian": "который",
+  "english": "who; that; which",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c5-0578",
+  "russian": "ничего",
+  "english": "nothing",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c5-0579",
+  "russian": "тот (та, то, те)",
+  "english": "that; this one",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c5-0580",
+  "russian": "этот (эта, это, эти)",
+  "english": "this; that",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "notes": ""
+ },
+ {
+  "id": "c5-0581",
+  "russian": "кого",
+  "english": "whom",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0582",
+  "russian": "что",
+  "english": "what",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0583",
+  "russian": "меня",
+  "english": "me",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0584",
+  "russian": "тебя",
+  "english": "you (informal sing.)",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0585",
+  "russian": "его (него)",
+  "english": "him; it",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0586",
+  "russian": "её (неё)",
+  "english": "her; it",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0587",
+  "russian": "нас",
+  "english": "us",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0588",
+  "russian": "вас",
+  "english": "you (formal or pl.)",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0589",
+  "russian": "их (них)",
+  "english": "them",
+  "chapter": 5,
+  "part_of_speech": "pronoun",
+  "topic": "Accusative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c5-0590",
+  "russian": "должен (должна, должно, должны)",
+  "english": "must; have to",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": "used as predicate"
+ },
+ {
+  "id": "c5-0591",
+  "russian": "дорогой",
+  "english": "expensive",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0592",
+  "russian": "другой",
+  "english": "other; another",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0593",
+  "russian": "каждый",
+  "english": "every; each",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0594",
+  "russian": "молодой",
+  "english": "young",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0595",
+  "russian": "недорогой",
+  "english": "inexpensive",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0596",
+  "russian": "нехороший",
+  "english": "bad",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0597",
+  "russian": "прошлый",
+  "english": "last (preceding the present one)",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0598",
+  "russian": "разный",
+  "english": "1. different; 2. various",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0599",
+  "russian": "резиновый",
+  "english": "rubber (adj.)",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0600",
+  "russian": "такой",
+  "english": "1. such (a); like that; this kind of; 2. (with adj. + noun) such (a); (with adj.) so",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0601",
+  "russian": "чистый",
+  "english": "clean",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0602",
+  "russian": "экономический",
+  "english": "economics (adj.); (institute) of economics",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0603",
+  "russian": "юридический",
+  "english": "law (adj.); (department) of law",
+  "chapter": 5,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c5-0604",
+  "russian": "давать",
+  "english": "to give",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: даю, даёшь, дают"
+ },
+ {
+  "id": "c5-0605",
+  "russian": "думать",
+  "english": "to think",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: думаю, думаешь, думают"
+ },
+ {
+  "id": "c5-0606",
+  "russian": "ездить",
+  "english": "to go (by vehicle)",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: езжу, ездишь, ездят; multidirectional of ехать"
+ },
+ {
+  "id": "c5-0607",
+  "russian": "есть",
+  "english": "to eat",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: ем, ешь, ест, едим, едите, едят"
+ },
+ {
+  "id": "c5-0608",
+  "russian": "ждать",
+  "english": "to wait (for)",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: жду, ждёшь, ждут"
+ },
+ {
+  "id": "c5-0609",
+  "russian": "купить",
+  "english": "to buy",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "use only in the infinitive or past tense (at this stage)"
+ },
+ {
+  "id": "c5-0610",
+  "russian": "мочь",
+  "english": "to be able",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: могу, можешь, может, можем, можете, могут"
+ },
+ {
+  "id": "c5-0611",
+  "russian": "опаздывать",
+  "english": "to be late",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: опаздываю, опаздываешь, опаздывают"
+ },
+ {
+  "id": "c5-0612",
+  "russian": "отдавать",
+  "english": "to return; to give (back)",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: отдаю, отдаёшь, отдают"
+ },
+ {
+  "id": "c5-0613",
+  "russian": "открывать",
+  "english": "to open",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: открываю, открываешь, открывают"
+ },
+ {
+  "id": "c5-0614",
+  "russian": "парковать",
+  "english": "to park",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: паркую, паркуешь, паркуют"
+ },
+ {
+  "id": "c5-0615",
+  "russian": "пить",
+  "english": "to drink",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: пью, пьёшь, пьют"
+ },
+ {
+  "id": "c5-0616",
+  "russian": "платить",
+  "english": "to pay",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: плачу, платишь, платят"
+ },
+ {
+  "id": "c5-0617",
+  "russian": "получать",
+  "english": "to receive; to get",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: получаю, получаешь, получают"
+ },
+ {
+  "id": "c5-0618",
+  "russian": "помнить",
+  "english": "to remember",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: помню, помнишь, помнят"
+ },
+ {
+  "id": "c5-0619",
+  "russian": "помочь",
+  "english": "to help",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "use only in the infinitive (at this stage)"
+ },
+ {
+  "id": "c5-0620",
+  "russian": "продавать",
+  "english": "to sell",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: продаю, продаёшь, продают"
+ },
+ {
+  "id": "c5-0621",
+  "russian": "родиться",
+  "english": "to be born",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "use only past tense forms: родился, родилась, родились"
+ },
+ {
+  "id": "c5-0622",
+  "russian": "собираться",
+  "english": "1. to be planning to go somewhere; 2. (+ infin.) to intend, to be about (to do something)",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: собираюсь, собираешься, собираются"
+ },
+ {
+  "id": "c5-0623",
+  "russian": "ходить",
+  "english": "1. to go; 2. to walk",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: хожу, ходишь, ходят; multidirectional of идти"
+ },
+ {
+  "id": "c5-0624",
+  "russian": "хотеть",
+  "english": "to want",
+  "chapter": 5,
+  "part_of_speech": "verb",
+  "notes": "key forms: хочу, хочешь, хочет, хотим, хотите, хотят"
+ },
+ {
+  "id": "c5-0625",
+  "russian": "бесплатно",
+  "english": "free (of charge); for free",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0626",
+  "russian": "везде",
+  "english": "everywhere",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0627",
+  "russian": "действительно",
+  "english": "really; indeed",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0628",
+  "russian": "кстати",
+  "english": "by the way; incidentally",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0629",
+  "russian": "нигде",
+  "english": "nowhere",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0630",
+  "russian": "по-московски",
+  "english": "Moscow style",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0631",
+  "russian": "редко",
+  "english": "rarely",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0632",
+  "russian": "так",
+  "english": "1. (in) this way; like this; like that; thus; 2. (with advs. and short-form adjs.) so; (with verbs) so much",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0633",
+  "russian": "тоже",
+  "english": "(with a negated verb) either",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0634",
+  "russian": "часто",
+  "english": "often",
+  "chapter": 5,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c5-0635",
+  "russian": "близко от",
+  "english": "close to, near",
+  "chapter": 5,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen."
+ },
+ {
+  "id": "c5-0636",
+  "russian": "далеко (недалеко) от",
+  "english": "far (not far) from",
+  "chapter": 5,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen."
+ },
+ {
+  "id": "c5-0637",
+  "russian": "от",
+  "english": "from",
+  "chapter": 5,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen."
+ },
+ {
+  "id": "c5-0638",
+  "russian": "итак",
+  "english": "so; and so",
+  "chapter": 5,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c5-0639",
+  "russian": "как",
+  "english": "as, like",
+  "chapter": 5,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c5-0640",
+  "russian": "пятьсот",
+  "english": "five hundred",
+  "chapter": 5,
+  "part_of_speech": "numeral",
+  "notes": ""
+ },
+ {
+  "id": "c5-0641",
+  "russian": "в прошлом году",
+  "english": "last year",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0642",
+  "russian": "ещё один (одна, одно)",
+  "english": "one more",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0643",
+  "russian": "к сожалению",
+  "english": "unfortunately",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c5-0644",
+  "russian": "ни слова",
+  "english": "don't say (breathe) a word (about it)",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0645",
+  "russian": "Ну что ты!",
+  "english": "What are you talking about! What do you mean!",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0646",
+  "russian": "Отлично(!)",
+  "english": "Excellent!",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0647",
+  "russian": "прежде всего",
+  "english": "first of all",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0648",
+  "russian": "Скажите, пожалуйста...",
+  "english": "(Could you) please tell me...",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0649",
+  "russian": "Что будете заказывать?",
+  "english": "What can I get you?; Are you ready to order?",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c5-0650",
+  "russian": "Я угощаю",
+  "english": "(It's) my treat; It's on me",
+  "chapter": 5,
+  "part_of_speech": "phrase/expression",
+  "notes": "when offering to pay for another or others at a restaurant"
+ },
+ {
+  "id": "c6-0651",
+  "russian": "исторический факультет",
+  "english": "history department",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0652",
+  "russian": "класс",
+  "english": "grade (in school)",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0653",
+  "russian": "курс",
+  "english": "year (of college)",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0654",
+  "russian": "учитель/учительница",
+  "english": "teacher",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Studies, University",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "pl. учителя"
+ },
+ {
+  "id": "c6-0655",
+  "russian": "бандероль",
+  "english": "package (containing printed matter)",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "f",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": ""
+ },
+ {
+  "id": "c6-0656",
+  "russian": "валюта",
+  "english": "foreign currency",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0657",
+  "russian": "конверт",
+  "english": "envelope",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0658",
+  "russian": "марка",
+  "english": "stamp",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0659",
+  "russian": "обмен",
+  "english": "exchange",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0660",
+  "russian": "почта",
+  "english": "mail",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0661",
+  "russian": "телеграмма",
+  "english": "telegram",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Mail and Post Office",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0662",
+  "russian": "двухкомнатная квартира",
+  "english": "two-room apartment",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0663",
+  "russian": "новоселье",
+  "english": "housewarming",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0664",
+  "russian": "подарок",
+  "english": "present; gift",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "fleeting vowel (подар(о)к)"
+ },
+ {
+  "id": "c6-0665",
+  "russian": "фотография",
+  "english": "photograph",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0666",
+  "russian": "хозяин/хозяйка",
+  "english": "landlord/landlady",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": ""
+ },
+ {
+  "id": "c6-0667",
+  "russian": "шкаф",
+  "english": "wardrobe; cabinet",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Prep. sing. в шкафу; pl. шкафы"
+ },
+ {
+  "id": "c6-0668",
+  "russian": "шоссе",
+  "english": "highway",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "House and Home",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pronounced -сэ"
+ },
+ {
+  "id": "c6-0669",
+  "russian": "армия",
+  "english": "army",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0670",
+  "russian": "главное",
+  "english": "the main thing",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c6-0671",
+  "russian": "записная книжка",
+  "english": "notebook; address book",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0672",
+  "russian": "идея",
+  "english": "idea",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0673",
+  "russian": "лет",
+  "english": "years",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Gen. pl. of год"
+ },
+ {
+  "id": "c6-0674",
+  "russian": "минута",
+  "english": "minute",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0675",
+  "russian": "мужчина",
+  "english": "man; gentleman",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "book rule (1.21): masculine by biology despite -а ending",
+  "notes": ""
+ },
+ {
+  "id": "c6-0676",
+  "russian": "офис",
+  "english": "office",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0677",
+  "russian": "пиво",
+  "english": "beer",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c6-0678",
+  "russian": "скорая помощь",
+  "english": "ambulance service",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0679",
+  "russian": "старшие",
+  "english": "one's elders",
+  "chapter": 6,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "notes": "noun, declines like an adjective (plural only)"
+ },
+ {
+  "id": "c6-0680",
+  "russian": "вежливый",
+  "english": "polite",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0681",
+  "russian": "вкусный",
+  "english": "tasty; delicious",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0682",
+  "russian": "грубый",
+  "english": "rude",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0683",
+  "russian": "исторический",
+  "english": "historical; history (adj.)",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0684",
+  "russian": "культурный",
+  "english": "cultured",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0685",
+  "russian": "медицинский",
+  "english": "medical",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0686",
+  "russian": "невкусный",
+  "english": "unpalatable; tasteless",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0687",
+  "russian": "нужен (нужна, нужно, нужны)",
+  "english": "1. needed; 2. (+ Dat.) one needs",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0688",
+  "russian": "рад (рада, рады)",
+  "english": "glad; pleased",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0689",
+  "russian": "скучный",
+  "english": "boring",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0690",
+  "russian": "строгий",
+  "english": "strict",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0691",
+  "russian": "тёплый",
+  "english": "warm",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0692",
+  "russian": "тяжёлый",
+  "english": "heavy",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0693",
+  "russian": "уверен (уверена, уверено, уверены)",
+  "english": "sure; certain",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0694",
+  "russian": "холодный",
+  "english": "cold",
+  "chapter": 6,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c6-0695",
+  "russian": "кому",
+  "english": "(to / for) whom",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0696",
+  "russian": "мне",
+  "english": "(to / for) me",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0697",
+  "russian": "тебе",
+  "english": "(to / for) you (informal sing.)",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0698",
+  "russian": "ему (нему)",
+  "english": "(to / for) him, it",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0699",
+  "russian": "ей (ней)",
+  "english": "(to / for) her, it",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0700",
+  "russian": "нам",
+  "english": "(to / for) us",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0701",
+  "russian": "вам",
+  "english": "(to / for) you (formal or pl.)",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0702",
+  "russian": "им (ним)",
+  "english": "(to / for) them",
+  "chapter": 6,
+  "part_of_speech": "pronoun",
+  "topic": "Dative Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c6-0703",
+  "russian": "тринадцать",
+  "english": "thirteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0704",
+  "russian": "четырнадцать",
+  "english": "fourteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0705",
+  "russian": "пятнадцать",
+  "english": "fifteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0706",
+  "russian": "шестнадцать",
+  "english": "sixteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0707",
+  "russian": "семнадцать",
+  "english": "seventeen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0708",
+  "russian": "восемнадцать",
+  "english": "eighteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0709",
+  "russian": "девятнадцать",
+  "english": "nineteen",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0710",
+  "russian": "двадцать",
+  "english": "twenty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0711",
+  "russian": "тридцать",
+  "english": "thirty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0712",
+  "russian": "сорок",
+  "english": "forty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0713",
+  "russian": "пятьдесят",
+  "english": "fifty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0714",
+  "russian": "шестьдесят",
+  "english": "sixty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0715",
+  "russian": "семьдесят",
+  "english": "seventy",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0716",
+  "russian": "восемьдесят",
+  "english": "eighty",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0717",
+  "russian": "девяносто",
+  "english": "ninety",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0718",
+  "russian": "сто",
+  "english": "hundred",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Cardinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0719",
+  "russian": "пятый",
+  "english": "fifth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0720",
+  "russian": "шестой",
+  "english": "sixth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0721",
+  "russian": "седьмой",
+  "english": "seventh",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0722",
+  "russian": "восьмой",
+  "english": "eighth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0723",
+  "russian": "девятый",
+  "english": "ninth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0724",
+  "russian": "десятый",
+  "english": "tenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0725",
+  "russian": "одиннадцатый",
+  "english": "eleventh",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0726",
+  "russian": "двенадцатый",
+  "english": "twelfth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0727",
+  "russian": "тринадцатый",
+  "english": "thirteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0728",
+  "russian": "четырнадцатый",
+  "english": "fourteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0729",
+  "russian": "пятнадцатый",
+  "english": "fifteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0730",
+  "russian": "шестнадцатый",
+  "english": "sixteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0731",
+  "russian": "семнадцатый",
+  "english": "seventeenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0732",
+  "russian": "восемнадцатый",
+  "english": "eighteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0733",
+  "russian": "девятнадцатый",
+  "english": "nineteenth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0734",
+  "russian": "двадцатый",
+  "english": "twentieth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0735",
+  "russian": "тридцатый",
+  "english": "thirtieth",
+  "chapter": 6,
+  "part_of_speech": "numeral",
+  "topic": "Ordinals",
+  "notes": ""
+ },
+ {
+  "id": "c6-0736",
+  "russian": "быть",
+  "english": "will; will be",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: буду, будешь, будут"
+ },
+ {
+  "id": "c6-0737",
+  "russian": "готовить",
+  "english": "to cook",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: готовлю, готовишь, готовят"
+ },
+ {
+  "id": "c6-0738",
+  "russian": "нравиться",
+  "english": "to be pleasing (to someone)",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "usually 3rd person: нравится, нравятся; takes Dative"
+ },
+ {
+  "id": "c6-0739",
+  "russian": "принимать",
+  "english": "to accept; to take",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: принимаю, принимаешь, принимают"
+ },
+ {
+  "id": "c6-0740",
+  "russian": "приносить",
+  "english": "to bring (over)",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: приношу, приносишь, приносят"
+ },
+ {
+  "id": "c6-0741",
+  "russian": "разговаривать",
+  "english": "to talk; to speak",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: разговариваю, разговариваешь, разговаривают"
+ },
+ {
+  "id": "c6-0742",
+  "russian": "расти",
+  "english": "to grow up",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: расту, растёшь, растут; past: рос, росла, росло, росли"
+ },
+ {
+  "id": "c6-0743",
+  "russian": "сдавать",
+  "english": "to rent out (an apartment)",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: сдаю, сдаёшь, сдают"
+ },
+ {
+  "id": "c6-0744",
+  "russian": "сказать",
+  "english": "to say; to tell",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "use only in the infinitive or past tense (at this stage)"
+ },
+ {
+  "id": "c6-0745",
+  "russian": "слышать",
+  "english": "to hear",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: слышу, слышишь, слышат"
+ },
+ {
+  "id": "c6-0746",
+  "russian": "снимать",
+  "english": "to rent",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: снимаю, снимаешь, снимают"
+ },
+ {
+  "id": "c6-0747",
+  "russian": "спрашивать",
+  "english": "to ask (about); to inquire",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: спрашиваю, спрашиваешь, спрашивают; usually + Acc. or о + Prep."
+ },
+ {
+  "id": "c6-0748",
+  "russian": "стоить",
+  "english": "to cost",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "usually 3rd person: стоит, стоят"
+ },
+ {
+  "id": "c6-0749",
+  "russian": "стоять",
+  "english": "to stand; to be; there is (are)",
+  "chapter": 6,
+  "part_of_speech": "verb",
+  "notes": "key forms: стою, стоишь, стоят"
+ },
+ {
+  "id": "c6-0750",
+  "russian": "вдруг",
+  "english": "suddenly",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0751",
+  "russian": "ещё",
+  "english": "still",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0752",
+  "russian": "недавно",
+  "english": "recently; (with past verbs) not long ago; (with present verbs) not... very long",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0753",
+  "russian": "обязательно",
+  "english": "absolutely; definitely; by all means",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0754",
+  "russian": "почти",
+  "english": "almost",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0755",
+  "russian": "сколько",
+  "english": "how many; how much",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0756",
+  "russian": "скучно",
+  "english": "boringly; (it's/that's) boring",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0757",
+  "russian": "тут",
+  "english": "at this point; at that moment",
+  "chapter": 6,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c6-0758",
+  "russian": "для",
+  "english": "for",
+  "chapter": 6,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen.; example: Тут нет места для стола. (There is no room for a table here.)"
+ },
+ {
+  "id": "c6-0759",
+  "russian": "у",
+  "english": "at",
+  "chapter": 6,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen.; indicates someone's home, place of work, etc.; example: у бабушки (at Grandma's)"
+ },
+ {
+  "id": "c6-0760",
+  "russian": "Да нет, ...",
+  "english": "Not at all...",
+  "chapter": 6,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c6-0761",
+  "russian": "жаль",
+  "english": "(that's) too bad; it's/that's a pity!",
+  "chapter": 6,
+  "part_of_speech": "other",
+  "notes": ""
+ },
+ {
+  "id": "c6-0762",
+  "russian": "наверно (наверное)",
+  "english": "most likely; probably",
+  "chapter": 6,
+  "part_of_speech": "other",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c6-0763",
+  "russian": "правда",
+  "english": "true; granted",
+  "chapter": 6,
+  "part_of_speech": "other",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c6-0764",
+  "russian": "в армии",
+  "english": "in the (military) service",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0765",
+  "russian": "в шестом классе",
+  "english": "in the sixth grade",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0766",
+  "russian": "Всё в порядке.",
+  "english": "Everything is in order; Everything's fine.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0767",
+  "russian": "всё, что нужно",
+  "english": "everything we need; everything one needs",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0768",
+  "russian": "говорить (+ Dat.) «вы»",
+  "english": "to address (someone) formally; to use «вы» with someone",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0769",
+  "russian": "говорить (+ Dat.) «ты»",
+  "english": "to address (someone) in a familiar fashion; to use «ты» with someone",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0770",
+  "russian": "Да нет",
+  "english": "Not at all; On the contrary",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0771",
+  "russian": "Давай говорить друг другу «ты»!",
+  "english": "Let's use «ты» with each other.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0772",
+  "russian": "Действительно!",
+  "english": "Right!",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0773",
+  "russian": "друг друга",
+  "english": "each other; one another",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": "друг другу, друг о друге, etc."
+ },
+ {
+  "id": "c6-0774",
+  "russian": "Ему (ей) два года.",
+  "english": "He (she) is two years old.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0775",
+  "russian": "Замечательно!",
+  "english": "Great!; Wonderful!",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0776",
+  "russian": "Как (ваше) здоровье?",
+  "english": "How are you?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0777",
+  "russian": "как насчёт (+ Gen.)?",
+  "english": "how about ...?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0778",
+  "russian": "Какое сегодня число?",
+  "english": "What's the date today?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0779",
+  "russian": "между прочим",
+  "english": "by the way; incidentally",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": "parenthetical"
+ },
+ {
+  "id": "c6-0780",
+  "russian": "Мне стыдно.",
+  "english": "I'm ashamed.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0781",
+  "russian": "На втором курсе",
+  "english": "in second year (of college)",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0782",
+  "russian": "На каком ты (вы) курсе?",
+  "english": "What year (of college) are you in?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0783",
+  "russian": "Нам (необыкновенно) повезло.",
+  "english": "We were (incredibly) lucky.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0784",
+  "russian": "Не волнуйся (Не волнуйтесь)!",
+  "english": "Don't worry!",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0785",
+  "russian": "Нет ещё (Ещё нет).",
+  "english": "Not yet.",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0786",
+  "russian": "Откуда вы знаете (ты знаешь)?",
+  "english": "How do you (happen to) know?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0787",
+  "russian": "Понимаешь?",
+  "english": "Got it?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0788",
+  "russian": "похож на (+ Acc.)",
+  "english": "resemble; look like",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": "example: Он похож на вас. (He looks like you.)"
+ },
+ {
+  "id": "c6-0789",
+  "russian": "Правда?",
+  "english": "Isn't that so?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0790",
+  "russian": "Сколько ему (ей) лет?",
+  "english": "How old is he (she)?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0791",
+  "russian": "Сколько это стоит?",
+  "english": "How much does this cost?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0792",
+  "russian": "Ты в каком классе?",
+  "english": "What grade are you in?",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c6-0793",
+  "russian": "через минуту",
+  "english": "a minute later",
+  "chapter": 6,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0794",
+  "russian": "вино",
+  "english": "wine",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0795",
+  "russian": "картошка",
+  "english": "potatoes",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "colloquial"
+ },
+ {
+  "id": "c7-0796",
+  "russian": "крутое яйцо",
+  "english": "hard-boiled egg",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0797",
+  "russian": "лук",
+  "english": "onions",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0798",
+  "russian": "мясо",
+  "english": "meat",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0799",
+  "russian": "обед",
+  "english": "dinner; afternoon meal",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0800",
+  "russian": "овощи",
+  "english": "vegetables",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "notes": ""
+ },
+ {
+  "id": "c7-0801",
+  "russian": "рыба",
+  "english": "fish",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0802",
+  "russian": "яйцо",
+  "english": "egg",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Food and Drinks",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "pl. яйца"
+ },
+ {
+  "id": "c7-0803",
+  "russian": "вечер",
+  "english": "evening",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0804",
+  "russian": "время",
+  "english": "time",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "n",
+  "gender_source": "marked in the chapter vocabulary list",
+  "notes": "Gen., Dat., and Prep. sing. времени"
+ },
+ {
+  "id": "c7-0805",
+  "russian": "полчаса",
+  "english": "half an hour",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0806",
+  "russian": "час",
+  "english": "1. hour; 2. (when telling time) o'clock",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Time",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Gen. sing. часа but after 2, 3, 4: часа; Prep. sing. в... часу; pl. часы"
+ },
+ {
+  "id": "c7-0807",
+  "russian": "диплом",
+  "english": "diploma",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0808",
+  "russian": "занятия",
+  "english": "classes",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "notes": "plural only"
+ },
+ {
+  "id": "c7-0809",
+  "russian": "заработок",
+  "english": "pay",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "Gen. sing. заработка; fleeting vowel (заработ(о)к)"
+ },
+ {
+  "id": "c7-0810",
+  "russian": "литература",
+  "english": "literature",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0811",
+  "russian": "собрание",
+  "english": "meeting",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0812",
+  "russian": "экзамен",
+  "english": "exam",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Studies and Work",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0813",
+  "russian": "знакомый/знакомая",
+  "english": "acquaintance",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Leisure",
+  "gender": "m/f",
+  "gender_source": "male/female pair given",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c7-0814",
+  "russian": "песня",
+  "english": "song",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Leisure",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0815",
+  "russian": "приглашение",
+  "english": "invitation",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Leisure",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0816",
+  "russian": "футбол",
+  "english": "soccer",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Leisure",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0817",
+  "russian": "грамм",
+  "english": "gram",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0818",
+  "russian": "карточка",
+  "english": "card",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0819",
+  "russian": "килограмм",
+  "english": "kilogram",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "m",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": ""
+ },
+ {
+  "id": "c7-0820",
+  "russian": "многие",
+  "english": "many people; many",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "n",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c7-0821",
+  "russian": "новость",
+  "english": "news",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "notes": "pl. новости"
+ },
+ {
+  "id": "c7-0822",
+  "russian": "справочная",
+  "english": "information; directory assistance",
+  "chapter": 7,
+  "part_of_speech": "noun",
+  "topic": "Other Nouns",
+  "gender": "f",
+  "gender_source": "derived from ending (Ch.1 §1.21 rule)",
+  "notes": "noun, declines like an adjective"
+ },
+ {
+  "id": "c7-0823",
+  "russian": "(о) ком",
+  "english": "(about) whom",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0824",
+  "russian": "(о) чём",
+  "english": "(about) what",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0825",
+  "russian": "(об) этом",
+  "english": "(about) this, that, it",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0826",
+  "russian": "(обо) мне",
+  "english": "(about) me",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0827",
+  "russian": "(о) тебе",
+  "english": "(about) you (informal sing.)",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0828",
+  "russian": "(о) нём",
+  "english": "(about) him, it",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0829",
+  "russian": "(о) ней",
+  "english": "(about) her, it",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0830",
+  "russian": "(о) нас",
+  "english": "(about) us",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0831",
+  "russian": "(о) вас",
+  "english": "(about) you (formal or pl.)",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0832",
+  "russian": "(о) них",
+  "english": "(about) them",
+  "chapter": 7,
+  "part_of_speech": "pronoun",
+  "topic": "Prepositional Pronouns",
+  "notes": ""
+ },
+ {
+  "id": "c7-0833",
+  "russian": "английский",
+  "english": "English",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c7-0834",
+  "russian": "какой-то",
+  "english": "some",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c7-0835",
+  "russian": "многие",
+  "english": "many",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": "plural only"
+ },
+ {
+  "id": "c7-0836",
+  "russian": "прекрасный",
+  "english": "wonderful",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c7-0837",
+  "russian": "приятный",
+  "english": "nice; pleasant",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c7-0838",
+  "russian": "удобный",
+  "english": "convenient",
+  "chapter": 7,
+  "part_of_speech": "adjective",
+  "notes": ""
+ },
+ {
+  "id": "c7-0839",
+  "russian": "видеть",
+  "english": "to see",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: вижу, видишь, видят; pfv.: увидеть"
+ },
+ {
+  "id": "c7-0840",
+  "russian": "говорить",
+  "english": "1. (impfv. only) to speak; to talk; 2. to say; to tell",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: говорю, говоришь, говорят; pfv. (meaning 2): сказать (скажу, скажешь, скажут)"
+ },
+ {
+  "id": "c7-0841",
+  "russian": "готовить",
+  "english": "to cook",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: готовлю, готовишь, готовят; pfv.: приготовить"
+ },
+ {
+  "id": "c7-0842",
+  "russian": "давать",
+  "english": "to give",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: даю, даёшь, дают; pfv.: дать (дам, дашь, даст, дадим, дадите, дадут; past дал, дала, дало, дали)"
+ },
+ {
+  "id": "c7-0843",
+  "russian": "делать",
+  "english": "1. to do; 2. to make",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: делаю, делаешь, делают; pfv.: сделать"
+ },
+ {
+  "id": "c7-0844",
+  "russian": "нравиться",
+  "english": "to be pleasing (to someone)",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "usually 3rd person: нравится, нравятся (+ Dat.); pfv.: понравиться"
+ },
+ {
+  "id": "c7-0845",
+  "russian": "опаздывать",
+  "english": "to be late",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: опаздываю, опаздываешь, опаздывают; pfv.: опоздать (опоздаю, опоздаешь, опоздают)"
+ },
+ {
+  "id": "c7-0846",
+  "russian": "мочь",
+  "english": "to be able",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: могу, можешь, могут; past мог, могла, могло, могли; pfv.: смочь"
+ },
+ {
+  "id": "c7-0847",
+  "russian": "писать",
+  "english": "to write",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: пишу, пишешь, пишут; pfv.: написать"
+ },
+ {
+  "id": "c7-0848",
+  "russian": "покупать",
+  "english": "to buy",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: покупаю, покупаешь, покупают; pfv.: купить (куплю, купишь, купят)"
+ },
+ {
+  "id": "c7-0849",
+  "russian": "помогать",
+  "english": "to help",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "(+ Dat.); key forms: помогаю, помогаешь, помогают; pfv.: помочь (помогу, поможешь, помогут; past помог, помогла, помогло, помогли)"
+ },
+ {
+  "id": "c7-0850",
+  "russian": "понимать",
+  "english": "to understand",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: понимаю, понимаешь, понимают; pfv.: понять (пойму, поймёшь, поймут; past понял, поняла, поняло, поняли)"
+ },
+ {
+  "id": "c7-0851",
+  "russian": "приносить",
+  "english": "to bring",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: приношу, приносишь, приносят; pfv.: принести (принесу, принесёшь, принесут; past принёс, принесла, принесло, принесли)"
+ },
+ {
+  "id": "c7-0852",
+  "russian": "слушать",
+  "english": "to listen (to)",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: слушаю, слушаешь, слушают; pfv.: послушать"
+ },
+ {
+  "id": "c7-0853",
+  "russian": "снимать",
+  "english": "to rent",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: снимаю, снимаешь, снимают; pfv.: снять (сниму, снимешь, снимут; past снял, сняла, сняло, сняли)"
+ },
+ {
+  "id": "c7-0854",
+  "russian": "спрашивать",
+  "english": "1. (+ Acc. or у + Gen.) to ask (someone); 2. (+ Acc. or о + Prep.) to ask (about); to inquire",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: спрашиваю, спрашиваешь, спрашивают; pfv.: спросить (спрошу, спросишь, спросят)"
+ },
+ {
+  "id": "c7-0855",
+  "russian": "читать",
+  "english": "to read",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "Verbs you know whose aspectual pair is introduced in Lesson 7",
+  "notes": "key forms: читаю, читаешь, читают; pfv.: прочитать"
+ },
+ {
+  "id": "c7-0856",
+  "russian": "дарить",
+  "english": "to give (as a present)",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "(+ Dat. + Acc.); key forms: дарю, даришь, дарят; pfv.: подарить"
+ },
+ {
+  "id": "c7-0857",
+  "russian": "заканчивать",
+  "english": "to finish",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: заканчиваю, заканчиваешь, заканчивают; pfv.: закончить (закончу, закончишь, закончат)"
+ },
+ {
+  "id": "c7-0858",
+  "russian": "заниматься",
+  "english": "to study",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: занимаюсь, занимаешься, занимаются; no pfv. in this meaning"
+ },
+ {
+  "id": "c7-0859",
+  "russian": "звонить",
+  "english": "to call; to phone",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "(+ Dat.); key forms: звоню, звонишь, звонят; pfv.: позвонить"
+ },
+ {
+  "id": "c7-0860",
+  "russian": "изучать",
+  "english": "to study (in depth)",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: изучаю, изучаешь, изучают; pfv. not introduced at this time"
+ },
+ {
+  "id": "c7-0861",
+  "russian": "кончать",
+  "english": "to finish",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: кончаю, кончаешь, кончают; pfv.: кончить (кончу, кончишь, кончат)"
+ },
+ {
+  "id": "c7-0862",
+  "russian": "мешать",
+  "english": "to bother; to disturb",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: мешаю, мешаешь, мешают; pfv.: помешать (+ Dat.)"
+ },
+ {
+  "id": "c7-0863",
+  "russian": "находить",
+  "english": "to find",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: нахожу, находишь, находят; pfv.: найти (найду, найдёшь, найдут; past нашёл, нашла, нашло, нашли)"
+ },
+ {
+  "id": "c7-0864",
+  "russian": "начинать",
+  "english": "to begin",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: начинаю, начинаешь, начинают; pfv.: начать (начну, начнёшь, начнут; past начал, начала, начало, начали)"
+ },
+ {
+  "id": "c7-0865",
+  "russian": "объяснять",
+  "english": "to explain",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: объясняю, объясняешь, объясняют; pfv.: объяснить (объясню, объяснишь, объяснят)"
+ },
+ {
+  "id": "c7-0866",
+  "russian": "попадать",
+  "english": "to end up calling (some place)",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "куда; key forms: попадаю, попадаешь, попадают; pfv.: попасть (попаду, попадёшь, попадут; past попал, попала, попало, попали)"
+ },
+ {
+  "id": "c7-0867",
+  "russian": "праздновать",
+  "english": "to celebrate",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: праздную, празднуешь, празднуют; pfv.: отпраздновать"
+ },
+ {
+  "id": "c7-0868",
+  "russian": "предлагать",
+  "english": "1. to offer; 2. to suggest",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: предлагаю, предлагаешь, предлагают; pfv.: предложить (предложу, предложишь, предложат)"
+ },
+ {
+  "id": "c7-0869",
+  "russian": "приглашать",
+  "english": "to invite",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: приглашаю, приглашаешь, приглашают; pfv.: пригласить (приглашу, пригласишь, пригласят)"
+ },
+ {
+  "id": "c7-0870",
+  "russian": "приходить",
+  "english": "to come; to arrive; to come back",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: прихожу, приходишь, приходят; pfv.: прийти (приду, придёшь, придут; past пришёл, пришла, пришло, пришли)"
+ },
+ {
+  "id": "c7-0871",
+  "russian": "рассказывать",
+  "english": "to tell; to relate",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: рассказываю, рассказываешь, рассказывают; pfv.: рассказать (расскажу, расскажешь, расскажут)"
+ },
+ {
+  "id": "c7-0872",
+  "russian": "учить",
+  "english": "to study (something); (to try) to memorize",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: учу, учишь, учат; pfv.: выучить (выучу, выучишь, выучат) = to learn; to memorize"
+ },
+ {
+  "id": "c7-0873",
+  "russian": "готовиться",
+  "english": "to prepare for an exam; to study for an exam",
+  "chapter": 7,
+  "part_of_speech": "verb",
+  "topic": "New verbs active in Lesson 7",
+  "notes": "key forms: готовлюсь, готовишься, готовятся; pfv.: подготовиться к экзамену"
+ },
+ {
+  "id": "c7-0874",
+  "russian": "весной",
+  "english": "in the spring",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0875",
+  "russian": "вместе",
+  "english": "together",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0876",
+  "russian": "вообще",
+  "english": "all in all",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0877",
+  "russian": "днём",
+  "english": "in the afternoon",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0878",
+  "russian": "зимой",
+  "english": "in the winter",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0879",
+  "russian": "летом",
+  "english": "in the summer",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0880",
+  "russian": "назад",
+  "english": "ago",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": "or тому назад"
+ },
+ {
+  "id": "c7-0881",
+  "russian": "наконец",
+  "english": "finally",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0882",
+  "russian": "ночью",
+  "english": "at night",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0883",
+  "russian": "осенью",
+  "english": "in the fall",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0884",
+  "russian": "сюда",
+  "english": "here; this way",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": "indicates direction"
+ },
+ {
+  "id": "c7-0885",
+  "russian": "тогда",
+  "english": "then",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0886",
+  "russian": "трудно",
+  "english": "(it's/that's) difficult; (it's/that's) hard",
+  "chapter": 7,
+  "part_of_speech": "adverb",
+  "notes": ""
+ },
+ {
+  "id": "c7-0887",
+  "russian": "алло",
+  "english": "hello",
+  "chapter": 7,
+  "part_of_speech": "other",
+  "notes": "said when answering the phone"
+ },
+ {
+  "id": "c7-0888",
+  "russian": "ведь",
+  "english": "you know; why; after all",
+  "chapter": 7,
+  "part_of_speech": "other",
+  "notes": "particle used for emphasis; often omitted in translation"
+ },
+ {
+  "id": "c7-0889",
+  "russian": "до",
+  "english": "before",
+  "chapter": 7,
+  "part_of_speech": "preposition",
+  "notes": "+ Gen."
+ },
+ {
+  "id": "c7-0890",
+  "russian": "ли",
+  "english": "if; whether",
+  "chapter": 7,
+  "part_of_speech": "conjunction",
+  "notes": ""
+ },
+ {
+  "id": "c7-0891",
+  "russian": "Было очень весело.",
+  "english": "It was a lot of fun.; We had a lot of fun.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0892",
+  "russian": "в два (три, четыре) часа",
+  "english": "at two (three, four) o'clock",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0893",
+  "russian": "в два часа ночи",
+  "english": "at two a.m.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0894",
+  "russian": "в командировке",
+  "english": "on a business trip",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0895",
+  "russian": "в котором часу?",
+  "english": "at what time?; when?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0896",
+  "russian": "в пять (шесть, семь, ...) часов",
+  "english": "at five (six, seven, ...) o'clock",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0897",
+  "russian": "в пять часов утра",
+  "english": "at five a.m.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0898",
+  "russian": "в семь часов вечера",
+  "english": "at seven p.m.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0899",
+  "russian": "в три часа дня",
+  "english": "at three p.m.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0900",
+  "russian": "в час",
+  "english": "at one o'clock",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0901",
+  "russian": "Верно!",
+  "english": "That's true!; That's right!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0902",
+  "russian": "возьми трубку",
+  "english": "pick up the phone",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0903",
+  "russian": "Войдите.",
+  "english": "Come in.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0904",
+  "russian": "всё время",
+  "english": "all the time; constantly; keep (doing something)",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0905",
+  "russian": "Вы не возражаете (Ты не возражаешь)?",
+  "english": "Do you mind?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0906",
+  "russian": "Вы не туда попали.",
+  "english": "You dialed (got) the wrong number.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": "over the telephone"
+ },
+ {
+  "id": "c7-0907",
+  "russian": "готовить обед",
+  "english": "to fix dinner",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0908",
+  "russian": "Доброе утро!",
+  "english": "Good morning!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0909",
+  "russian": "Добрый вечер!",
+  "english": "Good evening!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0910",
+  "russian": "Договорились!",
+  "english": "It's settled, then!; Agreed!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0911",
+  "russian": "Извините, что беспокою вас (Извините, что я вас беспокою).",
+  "english": "Sorry to bother you.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0912",
+  "russian": "Как поживаете?",
+  "english": "How are you doing?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0913",
+  "russian": "Который час?",
+  "english": "What time is it?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0914",
+  "russian": "Ладно.",
+  "english": "All right. Okay.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0915",
+  "russian": "Можно попросить ...?",
+  "english": "May I speak to ...?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": "on the phone"
+ },
+ {
+  "id": "c7-0916",
+  "russian": "Не может быть!",
+  "english": "That can't be!; Unbelievable!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0917",
+  "russian": "Одну минуту!",
+  "english": "Just a minute!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0918",
+  "russian": "Отличная компания!",
+  "english": "What a great group!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0919",
+  "russian": "по очереди",
+  "english": "to take turns (doing something)",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0920",
+  "russian": "Позови (маму).",
+  "english": "(Would you) get mom?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0921",
+  "russian": "Понятно.",
+  "english": "I understand; I see.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0922",
+  "russian": "Попросите (к телефону)...",
+  "english": "May I speak with ...?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0923",
+  "russian": "пора (+ Dat.) (куда)",
+  "english": "it's time (for someone to go someplace)",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": "impersonal"
+ },
+ {
+  "id": "c7-0924",
+  "russian": "Простите!",
+  "english": "Excuse me!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0925",
+  "russian": "ровно в семь часов",
+  "english": "at seven o'clock sharp; at seven on the dot",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0926",
+  "russian": "с удовольствием",
+  "english": "I'd be glad to; gladly; with pleasure",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0927",
+  "russian": "совсем не",
+  "english": "not at all",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0928",
+  "russian": "Спасибо за приглашение.",
+  "english": "Thanks for the invitation.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0929",
+  "russian": "Странно.",
+  "english": "That's strange.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0930",
+  "russian": "Что нового?",
+  "english": "What's new?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0931",
+  "russian": "Что принести?",
+  "english": "What should I bring?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0932",
+  "russian": "Что случилось?",
+  "english": "What happened?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0933",
+  "russian": "Что это за...?",
+  "english": "What sort of ... is that (are those)?",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0934",
+  "russian": "экзамен по истории",
+  "english": "history exam",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0935",
+  "russian": "Это говорит...",
+  "english": "This is... speaking.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0936",
+  "russian": "Это звонит...",
+  "english": "This is... calling.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0937",
+  "russian": "Это удобно.",
+  "english": "It's/That's okay.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0938",
+  "russian": "Я ничего не хочу слышать!",
+  "english": "I don't want to hear a thing about it!",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ },
+ {
+  "id": "c7-0939",
+  "russian": "Я перезвоню.",
+  "english": "I'll call back.",
+  "chapter": 7,
+  "part_of_speech": "phrase/expression",
+  "notes": ""
+ }
+]

@@ -1,0 +1,4773 @@
+[
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: газета",
+  "answer": "газеты",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 1
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: рубашка",
+  "answer": "рубашки",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 2
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: музыкант",
+  "answer": "музыканты",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 3
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: сок",
+  "answer": "соки",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 4
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: костюм",
+  "answer": "костюмы",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 5
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: галстук",
+  "answer": "галстуки",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 6
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: карандаш",
+  "answer": "карандаши",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 7
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: врач",
+  "answer": "врачи",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 8
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: фамилия",
+  "answer": "фамилии",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 9
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Make plural: билет",
+  "answer": "билеты",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "A",
+  "id": 10
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "your (singular) letter",
+  "answer": "твоё письмо",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 11
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "our books",
+  "answer": "наши книги",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 12
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "my tea",
+  "answer": "мой чай",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 13
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "his passport",
+  "answer": "его паспорт",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 14
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "your (plural) suitcases",
+  "answer": "ваши чемоданы",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 15
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "her bag",
+  "answer": "её сумка",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 16
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "their magazines",
+  "answer": "их журналы",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 17
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "my backpack",
+  "answer": "мой рюкзак",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 18
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "our pen",
+  "answer": "наша ручка",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 19
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "his jackets",
+  "answer": "его куртки",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "Б",
+  "id": 20
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "My mother is a doctor and my dad is a musician.",
+  "answer": "Моя мама врач, а мой папа музыкант.",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 21
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Who is this?",
+  "answer": "Кто это?",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 22
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "This is my house.",
+  "answer": "Это мой дом.",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 23
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Masha is a graduate student and Sveta is a graduate student.",
+  "answer": "Маша аспирантка, и Света аспирантка.",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 24
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Is this her skirt?",
+  "answer": "Это её юбка?",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 25
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "How are you (informal)? Not bad. And you?",
+  "answer": "Как дела? OR Как у тебя дела? | Неплохо OR ничего. А у тебя?",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 26
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Is that their journal?",
+  "answer": "Это их журнал?",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 27
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "My suitcases are there.",
+  "answer": "Мои чемоданы там.",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 28
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Where are you (formal)?",
+  "answer": "Где вы?",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "id": 29
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Today is Monday.",
+  "answer": "Сегодня понедельник.",
+  "source": "Chapter 1 Review (+ Key)",
+  "exercise": "В",
+  "note": "key typo \"Сегондя\" corrected",
+  "id": 30
+ },
+ {
+  "chapter": 1,
+  "type": "fill-in",
+  "prompt": "Fill in the correct form of the possessive: Это ____ туфли. (my)",
+  "answer": "мои",
+  "source": "Quiz 1, Format",
+  "exercise": "I",
+  "id": 31
+ },
+ {
+  "chapter": 1,
+  "type": "fill-in",
+  "prompt": "Fill in the correct form of the possessive: Это ____ куртка. (your, formal)",
+  "answer": "ваша",
+  "source": "Quiz 1, Format",
+  "exercise": "I",
+  "id": 32
+ },
+ {
+  "chapter": 1,
+  "type": "ending",
+  "prompt": "Change to the plural, keeping the possessive meaning: Где мой журнал?",
+  "answer": "Где мои журналы?",
+  "source": "Quiz 1, Format",
+  "exercise": "II",
+  "id": 33
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "—Hello (formal). My name is Vera Petrovna. —Pleased to meet you.",
+  "answer": "—Здравствуйте. Меня зовут Вера Петровна. —Очень приятно.",
+  "source": "Quiz 1, Format",
+  "exercise": "IV",
+  "id": 34
+ },
+ {
+  "chapter": 1,
+  "type": "translate",
+  "prompt": "Today is Monday, and tomorrow is Tuesday.",
+  "answer": "Сегодня понедельник, а завтра вторник.",
+  "source": "Quiz 1, Format",
+  "exercise": "IV",
+  "id": 35
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Translate: Whose books are those?",
+  "answer": "Чьи это книги?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "II",
+  "id": 36
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Translate: Whose house is that?",
+  "answer": "Чей это дом?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "II",
+  "id": 37
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Translate: Whose skirt is that?",
+  "answer": "Чья это юбка?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "II",
+  "id": 38
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Translate: Whose grandfather is this?",
+  "answer": "Чей это дедушка?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "II",
+  "id": 39
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Translate: Whose letter is that?",
+  "answer": "Чьё это письмо?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "II",
+  "id": 40
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: new newspaper",
+  "answer": "новая газета",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 41
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: big house",
+  "answer": "большой дом",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 42
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: small kitchen",
+  "answer": "маленькая кухня",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 43
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: good window",
+  "answer": "хорошее окно",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 44
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: old stadium",
+  "answer": "старый стадион",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 45
+ },
+ {
+  "chapter": 2,
+  "type": "fill-in",
+  "prompt": "Give adjective + noun: expensive apartments",
+  "answer": "дорогие квартиры",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "III",
+  "id": 46
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "The American students live here.",
+  "answer": "Американские студенты живут здесь.",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "IV",
+  "id": 47
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "My professors are good.",
+  "answer": "Мои профессора хорошие.",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "IV",
+  "note": "key shows stress as capital \"профессорА\"; normalized to профессора",
+  "id": 48
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Are your (formal) neighbors Germans or Russians?",
+  "answer": "Ваши соседи немцы или русские?",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "IV",
+  "id": 49
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Our second car is here.",
+  "answer": "Наша вторая машина здесь.",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "IV",
+  "id": 50
+ },
+ {
+  "chapter": 2,
+  "type": "translate",
+  "prompt": "Her brothers and sisters live here, but mine live there.",
+  "answer": "Её братья и сёстры живут здесь, но мои живут там.",
+  "source": "Review for Chapter 2 Quiz (+ Answers)",
+  "exercise": "IV",
+  "id": 51
+ },
+ {
+  "chapter": 2,
+  "type": "ending",
+  "prompt": "Make plural (neuter): окно",
+  "answer": "окна",
+  "source": "Review for Chapter 2 Quiz (item; answer not in key)",
+  "exercise": "I",
+  "note": "Key gives no answer; plural per rule 2.3 of the textbook",
+  "id": 52
+ },
+ {
+  "chapter": 2,
+  "type": "ending",
+  "prompt": "Make plural (neuter): письмо",
+  "answer": "письма",
+  "source": "Review for Chapter 2 Quiz (item; answer not in key)",
+  "exercise": "I",
+  "note": "Key gives no answer; plural per rule 2.3 of the textbook",
+  "id": 53
+ },
+ {
+  "chapter": 2,
+  "type": "ending",
+  "prompt": "Make plural (neuter): платье",
+  "answer": "платья",
+  "source": "Review for Chapter 2 Quiz (item; answer not in key)",
+  "exercise": "I",
+  "note": "Key gives no answer; plural per rule 2.3 of the textbook",
+  "id": 54
+ },
+ {
+  "chapter": 2,
+  "type": "ending",
+  "prompt": "Make plural (neuter): упражнение",
+  "answer": "упражнения",
+  "source": "Review for Chapter 2 Quiz (item; answer not in key)",
+  "exercise": "I",
+  "note": "Key gives no answer; plural per rule 2.3 of the textbook",
+  "id": 55
+ },
+ {
+  "chapter": 2,
+  "type": "ending",
+  "prompt": "Make plural (neuter): такси",
+  "answer": "такси",
+  "source": "Review for Chapter 2 Quiz (item; answer not in key)",
+  "exercise": "I",
+  "note": "Key gives no answer; такси is indeclinable (not taught in Ch. 1–7 text read) - verify before use",
+  "id": 56
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "We were talking about America.",
+  "answer": "Мы говорили об Америке.",
+  "source": "Review Chapter 4",
+  "id": 57
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Where did you (informal) work when you lived in Boston?",
+  "answer": "Где ты работал, когда ты жил в Бостоне?",
+  "source": "Review Chapter 4",
+  "id": 58
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "They don’t know where the bus stop is.",
+  "answer": "Они не знают, где остановка автобуса.",
+  "source": "Review Chapter 4",
+  "id": 59
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Masha doesn’t have a kitchen but she has a shower.",
+  "answer": "У Маши нет кухни, но у неё есть душ.",
+  "source": "Review Chapter 4",
+  "id": 60
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "I have a German car and a Japanese television.",
+  "answer": "У меня немецкая машина и японский телевизор.",
+  "source": "Review Chapter 4",
+  "id": 61
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Does the doctor have children?",
+  "answer": "У врача есть дети?",
+  "source": "Review Chapter 4",
+  "note": "key shows stress as capital \"врачА\"; normalized",
+  "id": 62
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Sveta plays the guitar. She has been playing on it for five years.",
+  "answer": "Света играет на гитаре. Она играет на ней уже пять лет.",
+  "source": "Review Chapter 4",
+  "note": "Key also notes: \"Playing instruments requires the prepositional case\"; \"на нём\" is written as an alternative pronoun form in the key (на нём would refer to a masculine instrument).",
+  "id": 63
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Is Boris a good (university) student? - No, he studies very badly.",
+  "answer": "Борис хороший студент? / Борис учится хорошо? - Нет, он учится плохо. / Нет, он плохой студент.",
+  "source": "Review Chapter 4",
+  "note": "Key gives two alternatives for each line.",
+  "id": 64
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Do you (formal) know how to prepare borsh?",
+  "answer": "Вы умеете готовить борщ?",
+  "source": "Review Chapter 4",
+  "id": 65
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Who did she see yesterday at the library?",
+  "answer": "Кого она видела вчера в библиотеке?",
+  "source": "Review Chapter 4",
+  "id": 66
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "- Mom, can we watch TV in the bedroom? - No, you can’t.",
+  "answer": "Мама, можно нам смотреть телевизор в спальне? / Нет, вам нельзя.",
+  "source": "Review Chapter 4",
+  "id": 67
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "They never see anyone at the store.",
+  "answer": "Они никогда никого не видят в магазине.",
+  "source": "Review Chapter 4",
+  "id": 68
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Do they speak Spanish well?",
+  "answer": "Они говорят по-испански хорошо?",
+  "source": "Review Chapter 4",
+  "id": 69
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "What was she thinking about yesterday evening?",
+  "answer": "О чём она думала вчера вечером?",
+  "source": "Review Chapter 4",
+  "id": 70
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "You can always listen to music at our place.",
+  "answer": "Вам всегда можно слушать музыку у нас дома.",
+  "source": "Review Chapter 4",
+  "id": 71
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Mark writes in Japanese but he speaks in German.",
+  "answer": "Марк пишет по-японски, но он говорит по-немецки.",
+  "source": "Review Chapter 4",
+  "id": 72
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "- We never see her in the library. - Really? She was there yesterday morning.",
+  "answer": "Мы никогда не видим её в библиотеке. / Правда? Она там была вчера утром.",
+  "source": "Review Chapter 4",
+  "id": 73
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Nikolai studies in the journalism department.",
+  "answer": "Николай учится на факультете журналистики.",
+  "source": "Review Chapter 4",
+  "id": 74
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Is it true that Marina works in an electronics store?",
+  "answer": "Это правда, что Марина любит магазин электроники?",
+  "source": "Review Chapter 4",
+  "note": "KEY ERROR: key says \"любит\" (loves) - the prompt says \"works in\" (should be e.g. работает в магазине электроники). Do not teach as-is.",
+  "id": 75
+ },
+ {
+  "chapter": 4,
+  "type": "translate",
+  "prompt": "Sergei is an auto mechanic and he works in California.",
+  "answer": "Сергей автомеханик и работает в Калифорнии.",
+  "source": "Review Chapter 4",
+  "id": 76
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "I am studying at Georgetown University.",
+  "answer": "Я учусь в Джорджтаунском университете.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 77
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "My grandma was born in California, and my grandpa was born in New York.",
+  "answer": "Моя бабушка родилась в Калифорнии, а мой дедушка родился в Нью-Йорке.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 78
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "What is your major? - Physics.",
+  "answer": "На каком факультете ты учишься? - На факультете физики / На физическом факультете.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 79
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "I do my homework in my room [=at home], and my friends do their homework in a small cafe.",
+  "answer": "Я делаю домашнее задание дома, а мои друзья делают домашнее задание в маленьком кафе.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 80
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "On Monday my sister went to the theater to see [='to watch'] an excellent play by Chekhov. / How interesting, I did not hear anything about Chekhov.",
+  "answer": "В понедельник моя сестра ходила в театр смотреть замечательную пьесу Чехова. / Как интересно, я ничего не слышал/а о Чехове.",
+  "source": "Quiz 5 exercises (with key)",
+  "note": "Key has the Russian only for the first sentence; the second line (How interesting, I did not hear anything about Chekhov) has no Russian answer in the key.",
+  "id": 81
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "Vova doesn't like to read short stories. He says they are not interesting.",
+  "answer": "Вова не любит читать рассказы. Он говорит, (что) они неинтересные.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 82
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "Do you know the school principal ['director of the school']?",
+  "answer": "Ты знаешь директора школы?",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 83
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "Natasha lives in an old building not far from the new library.",
+  "answer": "Наташа живёт в старом доме недалеко от библиотеки.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 84
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "My father parks his car on our street because we don't have a garage.",
+  "answer": "Мой отец паркует машину на нашей улице, потому что у нас нет гаража.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 85
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "In our neighborhood there is one kiosk where [='in which'] you can buy newspapers.",
+  "answer": "У нас в (микро)районе есть один киоск, в котором можно купить газеты.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 86
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "",
+  "answer": "Belka often drinks milk and eats cake.-- Белка часто пьёт молоко и ест торт.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 87
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "These are the students who write interesting essays.",
+  "answer": "Это студенты, которые пишут интересные сочинения.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 88
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "Grandma does not know Russian music, but she knows French literature so well.",
+  "answer": "Бабушка не знает русскую музыку, но она так хорошо знает французскую литературу.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 89
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "Do you want this Japanese phone? It is so good!",
+  "answer": "Ты хочешь этот японский телефон? Он такой хороший!",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 90
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "He does not have your old backpack.",
+  "answer": "У него нет твоего старого рюкзака.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 91
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "This is Jim, he is a historian, and this is his friend Misha, he is a lawyer.",
+  "answer": "Это Джим, он историк, а это его друг Миша, он адвокат.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 92
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "The American waitress who lives on the third floor knows your (pl) uncle.",
+  "answer": "Американская официантка, которая живет на третьем этаже, знает вашего дядю.",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 93
+ },
+ {
+  "chapter": 5,
+  "type": "translate",
+  "prompt": "He bought a very interesting book. / What book are you (pl.) talking about?",
+  "answer": "Он купил очень интересную книгу. - О какой книге вы говорите?",
+  "source": "Quiz 5 exercises (with key)",
+  "id": 94
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "In your opinion, how old is their new chemistry professor?",
+  "answer": "По-вашему (OR по-твоему), сколько лет их новому преподавателю химии?",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 95
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Lena would like to buy Mom a beautiful dress. -- To who? to Grandma? -- No, to Mom!",
+  "answer": "Лене хочется купить маме красивое платье. -- Кому? Бабушке? -- Нет, маме!",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 96
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Belka likes rubber boots.",
+  "answer": "Белке нравятся резиновые сапоги.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 97
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Sveta and Tanya want a room at the seventh or at the eighth floor. -- Tatiana Dmitrievna rents out a small room to them. Sveta and Tanya like the room. Tatiana Dmitrievna likes Sveta and Tanya.",
+  "answer": "Света и Таня хотят комнату на седьмом или на восьмом этаже. Татьяна Дмитриевна сдаёт им маленькую комнату. Свете и Тане нравится комната. Татьяне Дмитриевне нравятся Света и Таня.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 98
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Jim is renting a room at Sergey Petrovich's in the center of Moscow. He often writes to (his) professor in America about (his) university, about (his) friend Victor, about (his) friend Lena and about her dog Belka.",
+  "answer": "Джим снимает комнату у Сергея Петровича в центре Москвы. Он часто пишет профессору в Америке об университете, о друге Викторе, о подруге Лене и о ее собаке Белке",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 99
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This is a small package for Grandma.",
+  "answer": "Это маленькая бандероль бабушке.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 100
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This is a small package from Grandma.",
+  "answer": "Это маленькая бандероль от бабушки.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 101
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This is Grandma's small package.",
+  "answer": "Это маленькая бандероль бабушки.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 102
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This is my friend.",
+  "answer": "Это мой друг.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 103
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This guy is my friend.",
+  "answer": "Этот парень - мой друг.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 104
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "This guy really likes this photo. / This guy really likes your photo. / This guy really likes Lena's photo.",
+  "answer": "Этому парню очень нравится эта фотография. / Этому парню очень нравится твоя фотография. / Этому парню очень нравится фотография Лены.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 105
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Do you guys love each other? -- Vova, what are you saying!",
+  "answer": "--- Вы любите друг друга? -- Вова, что ты говоришь!",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 106
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "[to one person:] Help me! This table is heavy!",
+  "answer": "Помоги мне! Этот стол тяжёлый!",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 107
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Is this a letter from Ilya Ilyich to Jim? / No, this is the package from Jim to Ilya Ilyich. / And this? / This is a present from Victor to Lena. / It's rubber boots. / These boots are new, but Lena doesn't like them.",
+  "answer": "- Это письмо от Ильи Ильича Джиму? -- / - Нет, это бандероль от Джима Илье Ильичу. / - А это? / - Это подарок от Виктора Лене. / Это резиновые сапоги. / Эти сапоги новые, но они не нравятся Лене.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 108
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Jim, do you live in Russia now? Did you live in Russia? Will you live in Russia?",
+  "answer": "Джим, ты сейчас живешь в России? Ты жил в России? Ты будешь жить в России?",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 109
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "On Wednesday, Sveta will be at work, and Tanya will be at the university. / Sveta will work, and Tanya will study.",
+  "answer": "В среду Света будет на работе, а Таня будет в университете. / Света будет работать, а Таня будет учиться.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 110
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Who needs a table? / Does Natalia Ivanovna need a table? -- No, it seems she needs a new lamp, and Ilya Ilyich needs a soft chair.",
+  "answer": "Кому нужен стол? / Наталье Ивановне нужен стол? -- / Нет, кажется, ей нужна новая лампа, а Илье Ильичу нужно кресло.",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 111
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": "Does Ilya Ilyich know Sergey Petrovich well? / Does he know Natalya Ivanovna well? -- Yes, they say ты to each other.",
+  "answer": "Илья Ильич хорошо знает Сергея Петровича? / Он хорошо знает Наталью Ивановну? -- Да, они говорят друг другу \"ты\".",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 112
+ },
+ {
+  "chapter": 6,
+  "type": "translate",
+  "prompt": ".Is Sveta 18 or 19 years old? / Is Sasha 22 or 23 years old? / Is Sergey Petrovich 50 or 51 years old? --",
+  "answer": "Свете восемнадцать или девятнадцать лет? / Саше двадцать два или двадцать три года? / Сергею Петровичу пятьдесят лет или пятьдесят один год?",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "I",
+  "id": 113
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of читать (to read): я / он / они / imperative",
+  "answer": "я читаю; он читает; они читают; imperative читай(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 114
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of писать (to write): я / он / они / imperative",
+  "answer": "я пишу; он пишет; они пишут; imperative пиши (те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 115
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of быть (to be): я / он / они / imperative",
+  "answer": "я буду; он будет; они будут; imperative будь(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 116
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of смотреть (to watch, look): я / он / они / imperative",
+  "answer": "я смотрю; он смотрит; они смотрят; imperative смотри(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 117
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of слушать (to listen): я / он / они / imperative",
+  "answer": "я слушаю; он слушает; они слушают; imperative слушай(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 118
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of помочь (to help): я / он / они / imperative",
+  "answer": "я помогу; он поможет; они помогут; imperative помоги(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 119
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of говорить (to speak): я / он / они / imperative",
+  "answer": "я говорю; он говорит; они говорят; imperative говори(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 120
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of спать (to sleep): я / он / они / imperative",
+  "answer": "я сплю; он спит; они спят; imperative спи(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 121
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of жить (to live): я / он / они / imperative",
+  "answer": "я живу; он живет; они живут; imperative живи(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 122
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of учиться (to study (somewhere)): я / он / они / imperative",
+  "answer": "я учусь; он учится; они учатся; imperative учись, учитесь",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 123
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of получать (to receive): я / он / они / imperative",
+  "answer": "я получаю; он получает; они получают; imperative получай(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 124
+ },
+ {
+  "chapter": 6,
+  "type": "conjugation",
+  "prompt": "Fill in the forms of ждать (to wait): я / он / они / imperative",
+  "answer": "я жду; он ждет; они ждут; imperative жди(те)",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "II",
+  "id": 125
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"phone\": one / two / plural",
+  "answer": "один телефон; два телефона; телефоны",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 126
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"chair\": one / two / plural",
+  "answer": "один стул; два стула; стулья",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 127
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"letter\": one / two / plural",
+  "answer": "одно письмо; два письма; письма",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 128
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"stamp\": one / two / plural",
+  "answer": "одна марка; две марки; марки",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 129
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"package\": one / two / plural",
+  "answer": "одна бандероль; две бандероли; бандероли",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 130
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"pastry\": one / two / plural",
+  "answer": "один пирожок; два пирожка; пирожки",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 131
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"present\": one / two / plural",
+  "answer": "один подарок; два подарка; подарки",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 132
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"mother\": one / two / plural",
+  "answer": "одна мать; две матери; матери",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 133
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"sister\": one / two / plural",
+  "answer": "одна сестра; две сестры; сёстры",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 134
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"brother\": one / two / plural",
+  "answer": "один брат; два брата; братья",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 135
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"father\": one / two / plural",
+  "answer": "один отец; два отца; отцы",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 136
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"grandma\": one / two / plural",
+  "answer": "одна бабушка; две бабушки; бабушки",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 137
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"grandpa\": one / two / plural",
+  "answer": "один дедушка; два дедушки; дедушки",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 138
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"piano\": one / two / plural",
+  "answer": "один рояль; два рояля; рояли",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 139
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"idea\": one / two / plural",
+  "answer": "одна идея; две идеи; идеи",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 140
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"article\": one / two / plural",
+  "answer": "одна статья; две статьи; статьи",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 141
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"restaurant\": one / two / plural",
+  "answer": "один ресторан; два ресторана; рестораны",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 142
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"concert\": one / two / plural",
+  "answer": "один концерт; два концерта; концерты",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 143
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"cafe\": one / two / plural",
+  "answer": "одно кафе; два кафе; кафе",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 144
+ },
+ {
+  "chapter": 6,
+  "type": "ending",
+  "prompt": "Write out \"coffee\": one / two / plural",
+  "answer": "один кофе; два кофе; кофе",
+  "source": "Quiz 6 exercises (key)",
+  "exercise": "III",
+  "id": 145
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Vova is reading.",
+  "answer": "Вова читает.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 146
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Sergey Petrovich is writing a letter.",
+  "answer": "Сергей Петрович пишет письмо.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 147
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Lena and Vova are playing soccer.",
+  "answer": "Лена и Вова играют в футбол.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 148
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Natalia Ivanovna is working.",
+  "answer": "Наталья Ивановна работает.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 149
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: The cat is resting.",
+  "answer": "Кошка отдыхает.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 150
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Grandma and grandpa are walking.",
+  "answer": "Бабушка и дедушка гуляют.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 151
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Do you (informal) play golf?",
+  "answer": "Ты играешь в гольф?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 152
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: You (formal) play chess badly.",
+  "answer": "Вы плохо играете в шахматы.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 153
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: What are they reading?",
+  "answer": "Что они читают?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 154
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Are you (informal) writing a composition or resting?",
+  "answer": "Ты пишешь сочинение или отдыхаешь?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 155
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: I am writing an article.",
+  "answer": "Я пишу статью.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 156
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: We do not work / We are not working",
+  "answer": "Мы не работаем.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 157
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: What are you (plural) doing? - What are we doing? We are walking / taking a stroll.",
+  "answer": "Что вы делаете? - Что мы делаем? Гуляем.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 158
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Do the Kruglovs live here? - No, it is I who live here.",
+  "answer": "Кругловы живут здесь? - Нет, здесь живу я.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 159
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Vova does not understand classical music.",
+  "answer": "Вова не понимает классику.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 160
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Lena is writing (her) term paper.",
+  "answer": "Лена пишет курсовую.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 161
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Vova and Lena do not understand Mom.",
+  "answer": "Вова и Лена не понимают маму.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 162
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: What are you writing? - We are not writing, we are reading.",
+  "answer": "Что вы пишете? - Мы не пишем, мы читаем.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 163
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: What are you (informal) doing? And your brother, what is he doing? And grandma and grandpa, what are they doing?",
+  "answer": "Что ты делаешь? А брат что делает? А бабушка и дедушка что делают?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 164
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Vova does not read books.",
+  "answer": "Вова не читает книги.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 165
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Who knows music well?",
+  "answer": "Кто хорошо знает музыку?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 166
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Little musicians are playing jazz.",
+  "answer": "Маленькие музыканты играют джаз.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 167
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Are you listening to the radio? / do you listen to the radio?",
+  "answer": "Ты слушаешь радио?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 168
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: The guitar player is playing a concert.",
+  "answer": "Гитарист играет концерт.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 169
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: My neighbors don't listen to rock.",
+  "answer": "Мои соседи не слушают рок.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 170
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Translate: Mom and Dad are not writing letters (M. and D. do not write letters)",
+  "answer": "Мама и папа не пишут письма.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "1",
+  "id": 171
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Мы»: Я читаю журнал.",
+  "answer": "Мы читаем журнал.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 172
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Бабушка»: Бабушка и дедушка играют в баскетбол.",
+  "answer": "бабушка играет в баскетбол",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 173
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Я»: Он живет здесь.",
+  "answer": "я живу здесь",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 174
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Вы»: Ты знаешь это?",
+  "answer": "вы знаете это?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 175
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «они»: Где она живет?",
+  "answer": "где они живут?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 176
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Ты»: Соседи слушают музыку.",
+  "answer": "ты слушаешь музыку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 177
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Лена»: Вы пишете статью.",
+  "answer": "Лена пишет статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 178
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Вы»: Сергей Петрович отдыхает.",
+  "answer": "вы отдыхаете",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 179
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Мы»: Он это знает.",
+  "answer": "мы это знаем",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 180
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «вы»: Что он слушает?",
+  "answer": "что вы слушаете?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 181
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Ты»: Сосед не работает.",
+  "answer": "ты не работаешь",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 182
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Ты»: Я пишу письмо.",
+  "answer": "ты пишешь письмо",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 183
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Вы»: Бабушка гуляет.",
+  "answer": "вы гуляете",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 184
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Она»: Мы играем в шахматы.",
+  "answer": "она играет в шахматы",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 185
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «вы»: Где ты живешь?",
+  "answer": "где вы живёте?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 186
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «мама»: Что ты делаешь?",
+  "answer": "что делает мама?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 187
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Change the subject to «Я»: Сестра слушает русский рок.",
+  "answer": "я слушаю русский рок",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "2",
+  "id": 188
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Лена пишет [статья]",
+  "answer": "Лена пишет статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 189
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: мама читает [газета]",
+  "answer": "мама читает газету",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 190
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Вова пишет [сочинение]",
+  "answer": "Вова пишет сочинение",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 191
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: дедушка и бабушка пишут [письмо]",
+  "answer": "дедушка и бабушка пишут письмо",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 192
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: я пишу [письмо plural]",
+  "answer": "я пишу письма",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 193
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Вова не читает [книга plural]",
+  "answer": "Вова не читает книги",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 194
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: папа читает [книга]",
+  "answer": "папа читает книгу",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 195
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Вова слушает [рок]",
+  "answer": "Вова слушает рок",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 196
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Вова слушает [музыка]",
+  "answer": "Вова слушает музыку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 197
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: мы читаем [журнал]",
+  "answer": "мы читаем журнал",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 198
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: он читает [журнал plural]",
+  "answer": "он читает журналы",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 199
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: мама слушает [классика]",
+  "answer": "мама слушает классику",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 200
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: мама пишет [статья]",
+  "answer": "мама пишет статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 201
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Лена пишет [книга]",
+  "answer": "Лена пишет книгу",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 202
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Лена пишет [триллер]",
+  "answer": "Лена пишет триллер",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 203
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: мы делаем [упражнение]",
+  "answer": "мы делаем упражнение",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 204
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: Вова делает [упражнение plural]",
+  "answer": "Вова делает упражнения",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 205
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Put the noun in the right form: школьники пишут [сочинение plural]",
+  "answer": "школьники пишут сочинения",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "3",
+  "id": 206
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: он, читать, газета",
+  "answer": "он читает газету",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 207
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: соседи, играть, классика",
+  "answer": "соседи играют классику",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 208
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: папа, слушать, музыка",
+  "answer": "папа слушает музыку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 209
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: братья, слушать, радио",
+  "answer": "братья слушают радио",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 210
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: Вова, не, читать, журнал (plural)",
+  "answer": "Вова не читает журналы",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 211
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: где, жить, его внук (plural)",
+  "answer": "где живут его внуки?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 212
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: твой, родители, читать, статья",
+  "answer": "твои родители читают статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 213
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: ты, слушать, рок",
+  "answer": "ты слушаешь рок",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 214
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: он, не, понимать, статья",
+  "answer": "он не понимает статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 215
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: Наташа, писать, сочинение",
+  "answer": "Наташа пишет сочинение",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 216
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: я, писать, музыка",
+  "answer": "я пишу музыку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 217
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: Вова и Белка, не, читать, газета",
+  "answer": "Вова и Белка не читают газету",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 218
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: вы, хорошо, знать, Москва",
+  "answer": "вы хорошо знаете Москву",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 219
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: они, знать, рок, и, классика",
+  "answer": "они знают рок и классику",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 220
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: профессор, писать, статья",
+  "answer": "профессор пишет статью",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 221
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: соседи, знать, бабушка",
+  "answer": "соседи знают бабушку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 222
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: соседи, знать, Вова",
+  "answer": "соседи знают Вову",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 223
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: мы, читать, журнал",
+  "answer": "мы читаем журнал",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 224
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Make a sentence with correct endings: вы, играть, джаз",
+  "answer": "вы играете джаз",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "4",
+  "id": 225
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где ты живешь? [Америка]",
+  "answer": "в Америке",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 226
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где мама? [магазин]",
+  "answer": "в магазине",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 227
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где Вова? [школа]",
+  "answer": "в школе",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 228
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где Лена? [университет]",
+  "answer": "в университете",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 229
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где Саша? [концерт]",
+  "answer": "на концерте",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 230
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где бабушка? [почта]",
+  "answer": "на почте",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 231
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где дедушка? [кухня]",
+  "answer": "в кухне",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 232
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где сестра? [балкон]",
+  "answer": "на балконе",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 233
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где она живет? [Калифорния]",
+  "answer": "в Калифорнии",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 234
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где студенты? [лекция]",
+  "answer": "на лекции",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 235
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где ты? [улица]",
+  "answer": "на улице",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 236
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где вы живете? [Бостон]",
+  "answer": "в Бостоне",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 237
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где она живет? [Москва]",
+  "answer": "в Москве",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 238
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где студенты? [общежитие]",
+  "answer": "в общежитии",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 239
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где папа? [работа]",
+  "answer": "на работе",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 240
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где ваш сын? [цирк]",
+  "answer": "в цирке",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 241
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где Белка? [парк]",
+  "answer": "в парке",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 242
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где кот? [туалет]",
+  "answer": "в туалете",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 243
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где ты? [дом]",
+  "answer": "дома",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "note": "NB in key: дома is the irregular form (not \"в доме\")",
+  "id": 244
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где собака? [диван [ON, NOT INSIDE!]]",
+  "answer": "на диване",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 245
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где моя книга? [кресло [ON, NOT INSIDE!]]",
+  "answer": "на кресле",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 246
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где телевизор? [стол]",
+  "answer": "на столе",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 247
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где календарь? [дверь]",
+  "answer": "на двери",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 248
+ },
+ {
+  "chapter": 3,
+  "type": "ending",
+  "prompt": "Answer using the word in the right form: где подушка? [кровать]",
+  "answer": "на кровати",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "5",
+  "id": 249
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: кот, кухня",
+  "answer": "кот идёт в кухню",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 250
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: Белка, улица",
+  "answer": "Белка идёт на улицу",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 251
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: мы, библиотека",
+  "answer": "мы идём в библиотеку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 252
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: Лена и собака, парк",
+  "answer": "Лена и собака идут в парк",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 253
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: бабушка, почта",
+  "answer": "бабушка идёт на почту",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 254
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: папа, аптека",
+  "answer": "папа идёт в аптеку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 255
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: Вова, спальня",
+  "answer": "Вова идёт в спальню",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 256
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: ты, балкон",
+  "answer": "ты идёшь на балкон",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 257
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: они, магазин",
+  "answer": "они идут в магазин",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 258
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: студентка, банк",
+  "answer": "студентка идёт в банк",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 259
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: школьники, школа",
+  "answer": "школьники идут в школу",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 260
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: студенты, лекция",
+  "answer": "студенты идут на лекцию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "id": 261
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use идти in the right form: мы, дом",
+  "answer": "мы идём домой",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "6",
+  "note": "NB in key: домой (irregular \"going home\" form)",
+  "id": 262
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: мы, Россия",
+  "answer": "мы едем в Россию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 263
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: они, Нью-Йорк",
+  "answer": "они едут в Нью-Йорк",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 264
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: родители, Австралия",
+  "answer": "родители едут в Австралию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 265
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: ты, Африка",
+  "answer": "ты едешь в Африку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 266
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: она, Япония",
+  "answer": "она едет в Японию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 267
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: вы, Флорида",
+  "answer": "вы едете во Флориду",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 268
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: он, Вашингтон",
+  "answer": "он едет в Вашингтон",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 269
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: я, Франкфурт",
+  "answer": "я еду во Франкфурт",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 270
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: студенты, Москва",
+  "answer": "студенты едут в Москву",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 271
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: студенты, Санкт-Петербург",
+  "answer": "студенты едут в Санкт-Петербург",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 272
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: профессор, Лондон",
+  "answer": "профессор едет в Лондон",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 273
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: бабушка, Англия",
+  "answer": "бабушка едет в Англию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 274
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: ты, Калифорния, Лос-Анджелес",
+  "answer": "ты едешь в Калифорнию, в Лос-Анджелес",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 275
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Use ехать in the right form: они, Калифорния, Сан-Франциско",
+  "answer": "они едут в Калифорнию, в Сан-Франциско",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "7",
+  "id": 276
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Ты _________ в магазин?",
+  "answer": "Ты идёшь в магазин.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 277
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Она _____________ в Европу.",
+  "answer": "Она едет в Европу.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 278
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Вы _____________ в Париж.",
+  "answer": "Вы едете в Париж.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 279
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Мама _____________ в парк.",
+  "answer": "Мама идёт в парк.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 280
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Дедушка _____________ на балкон.",
+  "answer": "Дедушка идёт на балкон.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 281
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Родители _____________ во Францию.",
+  "answer": "Родители едут во Францию.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 282
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Её муж _____________ в Калифорнию.",
+  "answer": "Её муж едет в Калифорнию.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 283
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Её сыновья _____________ на почту.",
+  "answer": "Её сыновья идут на почту.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 284
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Наш дядя _____________ в банк.",
+  "answer": "Наш дядя идёт в банк.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 285
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Дети _____________ в парк.",
+  "answer": "Дети идут в парк.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 286
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Бабушка _____________ в Чикаго.",
+  "answer": "Бабушка едет в Чикаго.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 287
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Вова _____________ в школу.",
+  "answer": "Вова идёт в школу.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 288
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Соседка _____________ в Москву.",
+  "answer": "Соседка едет в Москву.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 289
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Папа _____________ в кухню.",
+  "answer": "Папа идёт в кухню.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 290
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Они _____________ в аптеку.",
+  "answer": "Они идут в аптеку.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 291
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Его мама _____________ в Россию.",
+  "answer": "Его мама едет в Россию.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 292
+ },
+ {
+  "chapter": 3,
+  "type": "fill-in",
+  "prompt": "Ехать или идти?: Мы _____________ в Петербург.",
+  "answer": "Мы едем в Петербург.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "8",
+  "id": 293
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: он, жить, Париж",
+  "answer": "он живёт в Париже",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 294
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: мы, ехать, Лос-Анджелес",
+  "answer": "мы едем в Лос-Анджелес",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 295
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, они, жить? Вашингтон",
+  "answer": "где они живут? - в Вашингтоне",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 296
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, вы, идти? почта",
+  "answer": "куда вы идёте? - на почту",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 297
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: бабушка, ехать, Германия",
+  "answer": "бабушка едет в Германию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 298
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: родители, жить, Япония",
+  "answer": "родители живут в Японии",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 299
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, жить, твоя сестра? Москва",
+  "answer": "где живёт твоя сестра? - в Москве",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 300
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, Лена и Белка, идти? дом",
+  "answer": "куда идут Лена и Белка? - домой",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 301
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, студент, идти? библиотека",
+  "answer": "куда идёт студент? - в библиотеку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 302
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: Тамара, ехать, Нью-Йорк",
+  "answer": "Тамара едет в Нью-Йорк",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 303
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: Петя, идти, школа",
+  "answer": "Петя идёт в школу",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 304
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence: where, Петя, идти?",
+  "answer": "куда идёт Петя?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "9",
+  "id": 305
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): мы, go, Канада",
+  "answer": "мы едем в Канаду",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 306
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): они, be, Лондон",
+  "answer": "они в Лондоне",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 307
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): ты, go, Сан-Франциско",
+  "answer": "ты едешь в Сан-Франциско",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 308
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): он, go, магазин",
+  "answer": "он идёт в магазин",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 309
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): она, be, школа",
+  "answer": "она в школе",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 310
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): Наташа, be, Токио",
+  "answer": "Наташа в Токио",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 311
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): вы, go, библиотека",
+  "answer": "вы идёте в библиотеку",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 312
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): дедушка, be, Россия",
+  "answer": "дедушка в России",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 313
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): мама, go, почта",
+  "answer": "мама идёт на почту",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 314
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): сёстры, live, Канада",
+  "answer": "сёстры живут в Канаде",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 315
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): брат, be, банк",
+  "answer": "брат в банке",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 316
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): я, go, Австралия",
+  "answer": "я еду в Австралию",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 317
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): ты, be, Киев",
+  "answer": "ты в Киеве",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 318
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): их жёны, go, Париж",
+  "answer": "их жёны едут в Париж",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 319
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): бабушка, live, Флорида",
+  "answer": "бабушка живёт во Флориде",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 320
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): они, be, Москва",
+  "answer": "они в Москве",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 321
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Make a sentence (translate the English verb): ты, live, Франция",
+  "answer": "ты живёшь во Франции",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "10",
+  "id": 322
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Where are you (informal) going? - I am going to the post office, and then home.",
+  "answer": "Куда ты идёшь? - (Я иду) на почту, а потом домой.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 323
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Where are your mother and father? What are they doing? - My mom is home, she is playing the piano, and my dad is in the park, he is playing basketball.",
+  "answer": "Где твои отец и мать? (где твой отец и твоя мать?) Что они делают? - Мама дома, она играет на рояле, а папа в парке, он играет в баскетбол.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 324
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Vova is in [his] room. He is not listening to music right now. He is writing a composition. It is difficult (not easy) to write a composition.",
+  "answer": "Вова в комнате. Он сейчас не слушает музыку. Он пишет сочинение. Писать сочинение трудно.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 325
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Lena is at the university, and Sasha is at a concert.",
+  "answer": "Лена в университете, а Саша на концерте.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 326
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Where is Seryozha? No, he is not at work. And not at home. He is going home.",
+  "answer": "Где Сережа? Нет, он не на работе. И не дома. Он идёт домой.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 327
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "The books are on the shelf, the painting is on the wall, and the cat is... The cat is on the bed!",
+  "answer": "Книги на полке, картина на стене, а кошка... Кошка на кровати!",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 328
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "What is she playing? - Classical music. - She is playing so well!",
+  "answer": "Что она играет? - Классику. - Как хорошо она играет!",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 329
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Their daughter lives in California. When are they going to California?",
+  "answer": "Их дочь живёт в Калифорнии. Когда они едут в Калифорнию?",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 330
+ },
+ {
+  "chapter": 3,
+  "type": "translate",
+  "prompt": "Vova, you read and write so little. Lena reads and writes so much! - Belka also does not read and does not write. - But you are not Belka! - And (I am) not Lena (either).",
+  "answer": "- Вова, ты так мало читаешь и пишешь. Лена так много читает и пишет! / - Белка тоже не читает и не пишет. / - Но ты не Белка! / - И не Лена. / - Vova, what are you reading? - The Jazz and rock magazine. It is a very interesting magazine. - I don't understand rock. - And our neighbor, Sasha, the musician, (he) understands (it). He plays classical music, rock, and jazz. - Вова, что ты читаешь? - Журнал \"Джаз и рок\". (Это) очень интересный журнал. - Я не понимаю рок. - А наш сосед Саша, музыкант, понимает. Он играет классику, рок и джаз.",
+  "source": "Контрольная 3 упражнения (key)",
+  "exercise": "11",
+  "id": 331
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "Who is that/this?",
+  "answer": "Кто это?",
+  "source": "Начало Book I, §1.3",
+  "id": 332
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "What's his name?",
+  "answer": "Как его зовут?",
+  "source": "Начало Book I, §1.3",
+  "id": 333
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "What's her name?",
+  "answer": "Как её зовут?",
+  "source": "Начало Book I, §1.3",
+  "id": 334
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "His name is ...",
+  "answer": "Его зовут ...",
+  "source": "Начало Book I, §1.3",
+  "id": 335
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "Her name is ...",
+  "answer": "Её зовут ...",
+  "source": "Начало Book I, §1.3",
+  "id": 336
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "I don't know.",
+  "answer": "Не знаю.",
+  "source": "Начало Book I, §1.3",
+  "id": 337
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "This is Europe. It is a continent.",
+  "answer": "Это Европа. Это континент.",
+  "source": "Начало Book I, §1.4",
+  "id": 338
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "Tamara",
+  "answer": "Тамара",
+  "source": "Начало Book I, §1.11",
+  "id": 339
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "(they) call",
+  "answer": "зовут",
+  "source": "Начало Book I, §1.11",
+  "id": 340
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "How are you? (formal)",
+  "answer": "Как у вас дела?",
+  "source": "Начало Book I, §1.12",
+  "id": 341
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "What's your name? (informal)",
+  "answer": "Как тебя зовут?",
+  "source": "Начало Book I, §1.12",
+  "id": 342
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "borsch",
+  "answer": "борщ",
+  "source": "Начало Book I, §1.15",
+  "id": 343
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "pizza",
+  "answer": "пицца",
+  "source": "Начало Book I, §1.15",
+  "id": 344
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "entrance",
+  "answer": "подъезд",
+  "source": "Начало Book I, §1.15",
+  "id": 345
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "Who is that? Is that Aleksei Urmanov?",
+  "answer": "Кто это? Это Алексей Урманов?",
+  "source": "Начало Book I, §1.16",
+  "id": 346
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "No, it isn't Urmanov. It's Ilya Kulagin.",
+  "answer": "Нет, это не Урманов. Это Илья Кулик.",
+  "source": "Начало Book I, §1.16",
+  "id": 347
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "Is that Nina?",
+  "answer": "Это Нина?",
+  "source": "Начало Book I, §1.18",
+  "id": 348
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "That is Nina.",
+  "answer": "Это Нина.",
+  "source": "Начало Book I, §1.18",
+  "id": 349
+ },
+ {
+  "chapter": 1,
+  "type": "example",
+  "prompt": "These are books and magazines.",
+  "answer": "Это книги и журналы.",
+  "source": "Начало Book I, §1.22",
+  "id": 350
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "The Silins live here.",
+  "answer": "Здесь живут Силины.",
+  "source": "Начало Book I, §2.1",
+  "id": 351
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "piano — pianos",
+  "answer": "рояль — рояли",
+  "source": "Начало Book I, §2.6",
+  "id": 352
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "kitchen — kitchens",
+  "answer": "кухня — кухни",
+  "source": "Начало Book I, §2.6",
+  "id": 353
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "museum — museums",
+  "answer": "музей — музеи",
+  "source": "Начало Book I, §2.6",
+  "id": 354
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "Belka lives here too.",
+  "answer": "Белка тоже живёт здесь.",
+  "source": "Начало Book I, §2.7",
+  "id": 355
+ },
+ {
+  "chapter": 2,
+  "type": "example",
+  "prompt": "What a beautiful dog!",
+  "answer": "Какая красивая собака!",
+  "source": "Начало Book I, §2.10",
+  "id": 356
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Lena, what are you doing? Reading?",
+  "answer": "Лена, что ты делаешь? Читаешь?",
+  "source": "Начало Book I, §3.1",
+  "id": 357
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Does a musician live here?",
+  "answer": "Здесь живёт музыкант?",
+  "source": "Начало Book I, §3.3",
+  "id": 358
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "\"Where do you live? In St. Petersburg?\" \"No, I live in Moscow.\"",
+  "answer": "— Где ты живёшь? В Санкт-Петербурге? — Нет, я живу в Москве.",
+  "source": "Начало Book I, §3.4",
+  "id": 359
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Sergei Petrovich is at work.",
+  "answer": "Сергей Петрович на работе.",
+  "source": "Начало Book I, §3.4",
+  "id": 360
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "in the city of Tallahassee",
+  "answer": "в городе Таллахасси",
+  "source": "Начало Book I, §3.4",
+  "id": 361
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "in the state of Florida",
+  "answer": "в штате Флорида",
+  "source": "Начало Book I, §3.4",
+  "id": 362
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I'm writing an article.",
+  "answer": "Я пишу статью.",
+  "source": "Начало Book I, §3.5",
+  "id": 363
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I'm reading an article.",
+  "answer": "Я читаю статью.",
+  "source": "Начало Book I, §3.7",
+  "id": 364
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "He plays so well!",
+  "answer": "Как хорошо играет!",
+  "source": "Начало Book I, §3.8",
+  "id": 365
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "It's/That's terrible!",
+  "answer": "Это ужасно!",
+  "source": "Начало Book I, §3.9",
+  "id": 366
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "It's/That's easy!",
+  "answer": "Это легко!",
+  "source": "Начало Book I, §3.9",
+  "id": 367
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "How hard!",
+  "answer": "Как трудно!",
+  "source": "Начало Book I, §3.9",
+  "id": 368
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "So this is your new apartment?",
+  "answer": "Так это ваша новая квартира?",
+  "source": "Начало Book I, §3.9",
+  "id": 369
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I'm going to the drugstore.",
+  "answer": "Я иду в аптеку.",
+  "source": "Начало Book I, §3.10",
+  "id": 370
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "They're going (by vehicle) to Moscow.",
+  "answer": "Они едут в Москву.",
+  "source": "Начало Book I, §3.10",
+  "id": 371
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "He lives in Moscow.",
+  "answer": "Он живёт в Москве.",
+  "source": "Начало Book I, §3.10",
+  "id": 372
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "He is going to Moscow.",
+  "answer": "Он едет в Москву.",
+  "source": "Начало Book I, §3.10",
+  "id": 373
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Where are you going? — To the theater.",
+  "answer": "Куда ты идёшь? — В театр.",
+  "source": "Начало Book I, §3.10",
+  "id": 374
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Lena, what are you doing?",
+  "answer": "Лена, что ты делаешь?",
+  "source": "Начало Book I, §3.11",
+  "id": 375
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "\"Who's winning?\" \"Vova, I think.\"",
+  "answer": "— Кто выигрывает? — По-моему, Вова.",
+  "source": "Начало Book I, §3.12",
+  "id": 376
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "What do you think, is writing books difficult?",
+  "answer": "Как по-твоему, писать книги трудно?",
+  "source": "Начало Book I, §3.12",
+  "id": 377
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "to play chess",
+  "answer": "играть в шахматы",
+  "source": "Начало Book I, §3.13",
+  "id": 378
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Do you play tennis?",
+  "answer": "Вы играете в теннис?",
+  "source": "Начало Book I, §3.13",
+  "id": 379
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I know where she lives.",
+  "answer": "Я знаю, где она живёт.",
+  "source": "Начало Book I, §3.14",
+  "id": 380
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I don't know who lives here.",
+  "answer": "Я не знаю, кто здесь живёт.",
+  "source": "Начало Book I, §3.14",
+  "id": 381
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I don't understand what they're doing.",
+  "answer": "Я не понимаю, что они делают.",
+  "source": "Начало Book I, §3.14",
+  "id": 382
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I know that he lives here.",
+  "answer": "Я знаю, что он живёт здесь.",
+  "source": "Начало Book I, §3.14",
+  "id": 383
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "I understand why he does that.",
+  "answer": "Я понимаю, почему он это делает.",
+  "source": "Начало Book I, §3.14",
+  "id": 384
+ },
+ {
+  "chapter": 3,
+  "type": "example",
+  "prompt": "Vova, are you reading or listening?",
+  "answer": "Вова, ты читаешь или слушаешь?",
+  "source": "Начало Book I, §3.15",
+  "id": 385
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Do you have a TV?",
+  "answer": "У тебя есть телевизор?",
+  "source": "Начало Book I, §4.1",
+  "id": 386
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "I have a bathtub, but no water.",
+  "answer": "У меня есть ванна, но нет воды.",
+  "source": "Начало Book I, §4.1",
+  "id": 387
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "She doesn't have a bathtub, and I don't have a shower.",
+  "answer": "У неё нет ванны, а у меня нет душа.",
+  "source": "Начало Book I, §4.3",
+  "id": 388
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "They don't have a bathtub.",
+  "answer": "У них нет ванны.",
+  "source": "Начало Book I, §4.3",
+  "id": 389
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "What kinds of problems do you have?",
+  "answer": "Какие у вас проблемы?",
+  "source": "Начало Book I, §4.4",
+  "id": 390
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "We have a new building!",
+  "answer": "У нас новый дом!",
+  "source": "Начало Book I, §4.4",
+  "id": 391
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Do you have a Japanese TV?",
+  "answer": "У тебя японский телевизор?",
+  "source": "Начало Book I, §4.5",
+  "id": 392
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Why do you say that her mother isn't nice?",
+  "answer": "Почему ты говоришь, что её мать несимпатичная?",
+  "source": "Начало Book I, §4.6",
+  "id": 393
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Not everybody likes classical music.",
+  "answer": "Не все любят классику.",
+  "source": "Начало Book I, §4.6",
+  "id": 394
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Does the director have children?",
+  "answer": "У директора есть дети?",
+  "source": "Начало Book I, §4.9",
+  "id": 395
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Vova has a test tomorrow.",
+  "answer": "У Вовы завтра контрольная.",
+  "source": "Начало Book I, §4.9",
+  "id": 396
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "(my) sister has ...",
+  "answer": "сестра — у сестры ...",
+  "source": "Начало Book I, §4.9",
+  "id": 397
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Where's the bus stop?",
+  "answer": "Где остановка автобуса?",
+  "source": "Начало Book I, §4.10",
+  "id": 398
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "the neighbor's vacuum cleaner",
+  "answer": "пылесос соседа",
+  "source": "Начало Book I, §4.10",
+  "id": 399
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Vova's sneakers",
+  "answer": "кроссовки Вовы",
+  "source": "Начало Book I, §4.10",
+  "id": 400
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Sasha plays the piano well.",
+  "answer": "Саша хорошо играет на рояле.",
+  "source": "Начало Book I, §4.11",
+  "id": 401
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Lena lives in Moscow.",
+  "answer": "Лена живёт в Москве.",
+  "source": "Начало Book I, §4.12",
+  "id": 402
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "My passport is in the bag.",
+  "answer": "Мой паспорт в сумке.",
+  "source": "Начало Book I, §4.12",
+  "id": 403
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "They have flowers on the balcony.",
+  "answer": "У них на балконе цветы.",
+  "source": "Начало Book I, §4.12",
+  "id": 404
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "The books are on the table.",
+  "answer": "Книги на столе.",
+  "source": "Начало Book I, §4.12",
+  "id": 405
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Dima is at a concert.",
+  "answer": "Дима на концерте.",
+  "source": "Начало Book I, §4.12",
+  "id": 406
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "We talk about grandfather, the concert, Moscow, Japan.",
+  "answer": "Мы говорим о дедушке, о концерте, о Москве, о Японии.",
+  "source": "Начало Book I, §4.13",
+  "id": 407
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "We read about America, ecology, the institute, the ocean, the university.",
+  "answer": "Мы читаем об Америке, об экологии, об институте, об океане, об университете.",
+  "source": "Начало Book I, §4.13",
+  "id": 408
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Jim, tell us about America.",
+  "answer": "Джим, расскажите об Америке.",
+  "source": "Начало Book I, §4.13",
+  "id": 409
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "He watched / was watching TV.",
+  "answer": "Он смотрел телевизор.",
+  "source": "Начало Book I, §4.14",
+  "id": 410
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "They were in the kitchen.",
+  "answer": "Они были в кухне.",
+  "source": "Начало Book I, §4.15",
+  "id": 411
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "She was at home.",
+  "answer": "Она была дома.",
+  "source": "Начало Book I, §4.15",
+  "id": 412
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "That was terrible.",
+  "answer": "Это было ужасно.",
+  "source": "Начало Book I, §4.15",
+  "id": 413
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "to speak Russian",
+  "answer": "говорить по-русски",
+  "source": "Начало Book I, §4.16",
+  "id": 414
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "to speak English",
+  "answer": "говорить по-английски",
+  "source": "Начало Book I, §4.16",
+  "id": 415
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "to speak German",
+  "answer": "говорить по-немецки",
+  "source": "Начало Book I, §4.16",
+  "id": 416
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "to speak French",
+  "answer": "говорить по-французски",
+  "source": "Начало Book I, §4.16",
+  "id": 417
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "to speak Japanese",
+  "answer": "говорить по-японски",
+  "source": "Начало Book I, §4.16",
+  "id": 418
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Jim speaks a little Russian.",
+  "answer": "Джим немного говорит по-русски.",
+  "source": "Начало Book I, §4.16",
+  "id": 419
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Our elevator never works.",
+  "answer": "Наш лифт никогда не работает.",
+  "source": "Начало Book I, §4.17",
+  "id": 420
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "There's no one there.",
+  "answer": "Никого нет.",
+  "source": "Начало Book I, §4.17",
+  "id": 421
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "We're not doing anything.",
+  "answer": "Мы ничего не делаем.",
+  "source": "Начало Book I, §4.17",
+  "id": 422
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "No one knows where he is.",
+  "answer": "Никто не знает, где он.",
+  "source": "Начало Book I, §4.17",
+  "id": 423
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "May one smoke here?",
+  "answer": "Здесь можно курить?",
+  "source": "Начало Book I, §4.18",
+  "id": 424
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "You can't (aren't allowed to) play loudly at our place.",
+  "answer": "У нас нельзя играть громко.",
+  "source": "Начало Book I, §4.18",
+  "id": 425
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Jim, may I ask you a question?",
+  "answer": "Джим, можно задать вам вопрос?",
+  "source": "Начало Book I, §4.18",
+  "id": 426
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "Jim studies at our university.",
+  "answer": "Джим учится у нас в университете.",
+  "source": "Начало Book I, §4.19",
+  "id": 427
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "I'm majoring in journalism.",
+  "answer": "Я учусь на факультете журналистики.",
+  "source": "Начало Book I, §4.19",
+  "id": 428
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "I know you know how to fix elevators.",
+  "answer": "Я знаю, что вы умеете чинить лифты.",
+  "source": "Начало Book I, §4.20",
+  "id": 429
+ },
+ {
+  "chapter": 4,
+  "type": "example",
+  "prompt": "What else do you know how to do?",
+  "answer": "А что ещё вы умеете?",
+  "source": "Начало Book I, §4.20",
+  "id": 430
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "There are books everywhere in my room—on the bookshelf.",
+  "answer": "В моей комнате везде книги — на книжной полке.",
+  "source": "Начало Book I, §5.1",
+  "id": 431
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "At our house there are flowers everywhere: in the dining room, on the balcony, in the kitchen.",
+  "answer": "У нас дома везде цветы: в столовой, на балконе, в кухне.",
+  "source": "Начало Book I, §5.1",
+  "id": 432
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Dad parks the car on the street.",
+  "answer": "Папа паркует машину на улице.",
+  "source": "Начало Book I, §5.3",
+  "id": 433
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I want a new backpack.",
+  "answer": "Я хочу новый рюкзак.",
+  "source": "Начало Book I, §5.4",
+  "id": 434
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "We want to study at Moscow University.",
+  "answer": "Мы хотим учиться в Московском университете.",
+  "source": "Начало Book I, §5.4",
+  "id": 435
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "They want to live in St. Petersburg.",
+  "answer": "Они хотят жить в Санкт-Петербурге.",
+  "source": "Начало Book I, §5.4",
+  "id": 436
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "He says he remembers you well.",
+  "answer": "Он говорит, что хорошо вас помнит.",
+  "source": "Начало Book I, §5.5",
+  "id": 437
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "What's your name?",
+  "answer": "Как тебя зовут?",
+  "source": "Начало Book I, §5.5",
+  "id": 438
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Don't you understand me?",
+  "answer": "Ты меня не понимаешь?",
+  "source": "Начало Book I, §5.5",
+  "id": 439
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Do you know the director well?",
+  "answer": "Вы хорошо знаете директора?",
+  "source": "Начало Book I, §5.6",
+  "id": 440
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Why aren't you listening to the teacher?",
+  "answer": "Почему ты не слушаешь преподавателя?",
+  "source": "Начало Book I, §5.6",
+  "id": 441
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Valentina Sergeevna is waiting for her husband.",
+  "answer": "Валентина Сергеевна ждёт мужа.",
+  "source": "Начало Book I, §5.6",
+  "id": 442
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "He was born in the Caucasus.",
+  "answer": "Он родился на Кавказе.",
+  "source": "Начало Book I, §5.7",
+  "id": 443
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Yesterday we went to an exhibit.",
+  "answer": "Вчера мы ходили на выставку.",
+  "source": "Начало Book I, §5.8",
+  "id": 444
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Yesterday we were at an exhibit.",
+  "answer": "Вчера мы были на выставке.",
+  "source": "Начало Book I, §5.8",
+  "id": 445
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "He has not only books, but also old maps.",
+  "answer": "У него есть не только книги, но и старые карты.",
+  "source": "Начало Book I, §5.8",
+  "id": 446
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I like American rock a lot!",
+  "answer": "Я очень люблю американский рок.",
+  "source": "Начало Book I, §5.9",
+  "id": 447
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "In my opinion, Sasha plays classical music really well.",
+  "answer": "По-моему, Саша очень хорошо играет классику.",
+  "source": "Начало Book I, §5.9",
+  "id": 448
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "That's a very large kitchen.",
+  "answer": "Это очень большая кухня.",
+  "source": "Начало Book I, §5.9",
+  "id": 449
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "That's why you speak Russian so well!",
+  "answer": "Потому ты так хорошо говоришь по-русски!",
+  "source": "Начало Book I, §5.9",
+  "id": 450
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "It is such an interesting book!",
+  "answer": "Это такая интересная книга!",
+  "source": "Начало Book I, §5.9",
+  "id": 451
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Lena is so beautiful!",
+  "answer": "Лена такая красивая!",
+  "source": "Начало Book I, §5.9",
+  "id": 452
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I can't go to the movies tonight.",
+  "answer": "Я не могу пойти сегодня вечером в кино.",
+  "source": "Начало Book I, §5.10",
+  "id": 453
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "They don't have my size.",
+  "answer": "Нет моего размера.",
+  "source": "Начало Book I, §5.11",
+  "id": 454
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I don't have a bus pass.",
+  "answer": "У меня нет проездного билета.",
+  "source": "Начало Book I, §5.11",
+  "id": 455
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "There's no good armchair here.",
+  "answer": "Тут нет хорошего кресла.",
+  "source": "Начало Book I, §5.11",
+  "id": 456
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "There's no toothpaste at the kiosk.",
+  "answer": "В киоске нет зубной пасты.",
+  "source": "Начало Book I, §5.11",
+  "id": 457
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "There's no good drugstore in our neighborhood.",
+  "answer": "В нашем районе нет хорошей аптеки.",
+  "source": "Начало Book I, §5.11",
+  "id": 458
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Jim is an American.",
+  "answer": "Джим — американец.",
+  "source": "Начало Book I, §5.12",
+  "id": 459
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Tanya is the daughter of my old friend.",
+  "answer": "Таня — дочь моего старого друга.",
+  "source": "Начало Book I, §5.12",
+  "id": 460
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I rarely go to Petersburg, but he (goes) to Moscow.",
+  "answer": "Я редко езжу в Петербург, а он — в Москву.",
+  "source": "Начало Book I, §5.12",
+  "id": 461
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "This is (that's) my rug.",
+  "answer": "Это мой ковёр.",
+  "source": "Начало Book I, §5.13",
+  "id": 462
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "This (that) rug is mine.",
+  "answer": "Этот ковёр мой.",
+  "source": "Начало Book I, §5.13",
+  "id": 463
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "No, Ilya Ilyich, not that one, but the one over there.",
+  "answer": "Нет, Илья Ильич, не этот, а вон тот.",
+  "source": "Начало Book I, §5.13",
+  "id": 464
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "this cheese",
+  "answer": "этот сыр",
+  "source": "Начало Book I, §5.14",
+  "id": 465
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "that chocolate",
+  "answer": "тот шоколад",
+  "source": "Начало Book I, §5.14",
+  "id": 466
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "this exhibition",
+  "answer": "эта выставка",
+  "source": "Начало Book I, §5.14",
+  "id": 467
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "that diet",
+  "answer": "та диета",
+  "source": "Начало Book I, §5.14",
+  "id": 468
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "this pastry",
+  "answer": "это пирожное",
+  "source": "Начало Book I, §5.14",
+  "id": 469
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "You know my academic adviser.",
+  "answer": "Моего научного руководителя вы знаете.",
+  "source": "Начало Book I, §5.15",
+  "id": 470
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Do you see the tall guy who's opening the bottle?",
+  "answer": "Видите высокого парня, который открывает бутылку?",
+  "source": "Начало Book I, §5.15",
+  "id": 471
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "First of all [we'd like] mineral water.",
+  "answer": "Прежде всего — минеральную воду.",
+  "source": "Начало Book I, §5.15",
+  "id": 472
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Do you see the tall guy who's opening the bottle?",
+  "answer": "Видите высокого парня, который открывает бутылку?",
+  "source": "Начало Book I, §5.16",
+  "id": 473
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "The neighbor who lives on the second floor is very nice.",
+  "answer": "Соседка, которая живёт на втором этаже, очень симпатичная.",
+  "source": "Начало Book I, §5.16",
+  "id": 474
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "The students who live here speak Russian.",
+  "answer": "Студенты, которые живут здесь, говорят по-русски.",
+  "source": "Начало Book I, §5.16",
+  "id": 475
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "Yesterday we went to the exhibition.",
+  "answer": "Вчера мы ходили на выставку.",
+  "source": "Начало Book I, §5.17",
+  "id": 476
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "We come to this cafe a lot.",
+  "answer": "Мы часто ходим в это кафе.",
+  "source": "Начало Book I, §5.17",
+  "id": 477
+ },
+ {
+  "chapter": 5,
+  "type": "example",
+  "prompt": "I rarely go to St. Petersburg these days.",
+  "answer": "Я теперь редко езжу в Петербург.",
+  "source": "Начало Book I, §5.17",
+  "id": 478
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Vova, why do you say «ty» to Sasha?",
+  "answer": "Вова, а почему ты говоришь Саше «ты»?",
+  "source": "Начало Book I, §6.1",
+  "id": 479
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "\"How old are you?\" \"I'm twelve years old.\"",
+  "answer": "— Сколько тебе лет? — Мне двенадцать лет.",
+  "source": "Начало Book I, §6.2",
+  "id": 480
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Anna is forty-five years old.",
+  "answer": "Анне сорок пять лет.",
+  "source": "Начало Book I, §6.3",
+  "id": 481
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Anna is about forty-five years old.",
+  "answer": "Анне лет сорок пять.",
+  "source": "Начало Book I, §6.3",
+  "id": 482
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "We like the room and (we) like the landlady.",
+  "answer": "Нам нравится комната и нравится хозяйка.",
+  "source": "Начало Book I, §6.4",
+  "id": 483
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Do you like your new apartment?",
+  "answer": "Вам нравится ваша новая квартира?",
+  "source": "Начало Book I, §6.4",
+  "id": 484
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Do you like your new neighbors?",
+  "answer": "Вам нравятся ваши новые соседи?",
+  "source": "Начало Book I, §6.4",
+  "id": 485
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "We like listening to classical music.",
+  "answer": "Нам нравится слушать классику.",
+  "source": "Начало Book I, §6.4",
+  "id": 486
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Andrei and Natasha love each other.",
+  "answer": "Андрей и Наташа любят друг друга.",
+  "source": "Начало Book I, §6.5",
+  "id": 487
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I really love Mozart's music.",
+  "answer": "Я очень люблю музыку Моцарта.",
+  "source": "Начало Book I, §6.5",
+  "id": 488
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "We love to play volleyball.",
+  "answer": "Мы любим играть в волейбол.",
+  "source": "Начало Book I, §6.5",
+  "id": 489
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I like your town.",
+  "answer": "Мне нравится ваш город.",
+  "source": "Начало Book I, §6.5",
+  "id": 490
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Now (from now on) I'll use «вы».",
+  "answer": "Теперь я буду говорить тебе «вы».",
+  "source": "Начало Book I, §6.6",
+  "id": 491
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "It'll be a surprise.",
+  "answer": "Это будет сюрприз.",
+  "source": "Начало Book I, §6.6",
+  "id": 492
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "What'll you have?",
+  "answer": "Что будете заказывать?",
+  "source": "Начало Book I, §6.6",
+  "id": 493
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Read loudly!",
+  "answer": "Читайте громко!",
+  "source": "Начало Book I, §6.7",
+  "id": 494
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "There are two letters on the table.",
+  "answer": "На столе два письма.",
+  "source": "Начало Book I, §6.8",
+  "id": 495
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "There are two beds in the room.",
+  "answer": "В комнате две кровати.",
+  "source": "Начало Book I, §6.8",
+  "id": 496
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "\"What's today's date?\" \"Today is the 17th of February.\"",
+  "answer": "— Какое сегодня число? — Сегодня семнадцатое февраля.",
+  "source": "Начало Book I, §6.9",
+  "id": 497
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Today is Wednesday, March 23.",
+  "answer": "Сегодня среда, двадцать третье марта.",
+  "source": "Начало Book I, §6.9",
+  "id": 498
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "\"No, she's at a neighbor's.\"",
+  "answer": "— Нет, она у соседки.",
+  "source": "Начало Book I, §6.10",
+  "id": 499
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Jim studies at our university.",
+  "answer": "Джим учится у нас в университете.",
+  "source": "Начало Book I, §6.10",
+  "id": 500
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "In America, students and graduate students usually work.",
+  "answer": "У нас в Америке студенты и аспиранты обычно работают.",
+  "source": "Начало Book I, §6.10",
+  "id": 501
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "My parents and brother are all doctors.",
+  "answer": "У меня и родители, и брат — врачи.",
+  "source": "Начало Book I, §6.10",
+  "id": 502
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "True, there was no table.",
+  "answer": "Правда, не было стола.",
+  "source": "Начало Book I, §6.11",
+  "id": 503
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I need a good apartment.",
+  "answer": "Мне нужна хорошая квартира.",
+  "source": "Начало Book I, §6.12",
+  "id": 504
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "My sister needs a new computer.",
+  "answer": "Моей сестре нужен новый компьютер.",
+  "source": "Начало Book I, §6.12",
+  "id": 505
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "You need new boots.",
+  "answer": "Тебе нужны новые сапоги.",
+  "source": "Начало Book I, §6.12",
+  "id": 506
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I don't need a table.",
+  "answer": "Мне стол не нужен.",
+  "source": "Начало Book I, §6.12",
+  "id": 507
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "We don't even have to buy furniture.",
+  "answer": "Нам даже не надо покупать мебель.",
+  "source": "Начало Book I, §6.13",
+  "id": 508
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "Besides, one must write interestingly, creatively.",
+  "answer": "Кроме того, надо писать интересно, оригинально.",
+  "source": "Начало Book I, §6.13",
+  "id": 509
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "You're not supposed to take pictures here.",
+  "answer": "Не надо здесь фотографировать.",
+  "source": "Начало Book I, §6.13",
+  "id": 510
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I, unfortunately, must be going.",
+  "answer": "Я, к сожалению, должен идти.",
+  "source": "Начало Book I, §6.14",
+  "id": 511
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "I'm glad that you like the room.",
+  "answer": "Я рада, что вам комната нравится.",
+  "source": "Начало Book I, §6.14",
+  "id": 512
+ },
+ {
+  "chapter": 6,
+  "type": "example",
+  "prompt": "He looks a lot like you.",
+  "answer": "Он очень похож на вас.",
+  "source": "Начало Book I, §6.14",
+  "id": 513
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "These are English words that I'm studying.",
+  "answer": "Это английские слова, которые я учу.",
+  "source": "Начало Book I, §7.1",
+  "id": 514
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "There's no time now, I have to study a lot.",
+  "answer": "Сейчас нет времени, надо много заниматься.",
+  "source": "Начало Book I, §7.1",
+  "id": 515
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "We'll have our housewarming either on Saturday or on Sunday.",
+  "answer": "У нас будет новоселье или в субботу или в воскресенье.",
+  "source": "Начало Book I, §7.2",
+  "id": 516
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "There will be a basketball game on Saturday.",
+  "answer": "— В субботу будет баскетбольный матч.",
+  "source": "Начало Book I, §7.2",
+  "id": 517
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Sveta studied English (vocab) words all morning. Here are the words she learned.",
+  "answer": "Света всё утро учила английские слова. Вот слова, которые она выучила.",
+  "source": "Начало Book I, §7.3",
+  "id": 518
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "\"What did you do last night?\" \"I was writing a term paper.\"",
+  "answer": "— Что ты делал вчера вечером? — Я писал курсовую.",
+  "source": "Начало Book I, §7.4",
+  "id": 519
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "\"Did you finish?\" \"Of course, I finished it.\"",
+  "answer": "— Ты написал? — Конечно, написал.",
+  "source": "Начало Book I, §7.4",
+  "id": 520
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I'm not working now.",
+  "answer": "Сейчас я не работаю.",
+  "source": "Начало Book I, §7.5",
+  "id": 521
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "In the summer I worked for two months.",
+  "answer": "Летом я работала два месяца.",
+  "source": "Начало Book I, §7.5",
+  "id": 522
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Our phone began working five minutes ago!",
+  "answer": "Пять минут назад у нас начал работать телефон!",
+  "source": "Начало Book I, §7.7",
+  "id": 523
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Usually I begin doing my homework at 7:00, but today I started at 8:00.",
+  "answer": "Обычно я начинаю делать домашнее задание в семь часов, а вчера я начала в восемь.",
+  "source": "Начало Book I, §7.7",
+  "id": 524
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Usually I finish studying at 10:00, but last night I finished at 11:00.",
+  "answer": "Обычно я кончаю заниматься в десять часов, а вчера вечером я кончила в одиннадцать.",
+  "source": "Начало Book I, §7.7",
+  "id": 525
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Thanks, Ilya Ilyich.",
+  "answer": "Спасибо, Илья Ильич.",
+  "source": "Начало Book I, §7.9",
+  "id": 526
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Thanks for the invitation.",
+  "answer": "Спасибо за приглашение.",
+  "source": "Начало Book I, §7.9",
+  "id": 527
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "On Saturday they'll celebrate their housewarming.",
+  "answer": "В субботу они будут праздновать новоселье.",
+  "source": "Начало Book I, §7.10",
+  "id": 528
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I'll be working all evening.",
+  "answer": "Я буду работать весь вечер.",
+  "source": "Начало Book I, §7.10",
+  "id": 529
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "In the summer we'll be studying in Moscow.",
+  "answer": "Летом мы будем учиться в Москве.",
+  "source": "Начало Book I, §7.10",
+  "id": 530
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I'll call you back in half an hour.",
+  "answer": "Я тебе позвоню через полчаса.",
+  "source": "Начало Book I, §7.11",
+  "id": 531
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I'll explain everything to you later.",
+  "answer": "Я тебе потом всё объясню.",
+  "source": "Начало Book I, §7.11",
+  "id": 532
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "You'll be late for classes.",
+  "answer": "Ты опоздаешь на лекции.",
+  "source": "Начало Book I, §7.11",
+  "id": 533
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "And by the way, it's time for you to go to the university.",
+  "answer": "А тебе, кстати, пора в университет.",
+  "source": "Начало Book I, §7.12",
+  "id": 534
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Mom, it's time for me to go to the institute.",
+  "answer": "Мамочка, мне пора в институт.",
+  "source": "Начало Book I, §7.12",
+  "id": 535
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "We were just (recently) talking about you.",
+  "answer": "Мы недавно о тебе говорили.",
+  "source": "Начало Book I, §7.13",
+  "id": 536
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "You absolutely must tell me about that.",
+  "answer": "Ты обязательно должен рассказать мне об этом.",
+  "source": "Начало Book I, §7.13",
+  "id": 537
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Don't say a word about this.",
+  "answer": "Но об этом ни слова.",
+  "source": "Начало Book I, §7.13",
+  "id": 538
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "\"Can you please tell me what time it is?\" \"It's two o'clock.\"",
+  "answer": "— Скажите, пожалуйста, который час? — Сейчас два часа.",
+  "source": "Начало Book I, §7.14",
+  "id": 539
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "It's two twenty-five.",
+  "answer": "Сейчас два двадцать пять.",
+  "source": "Начало Book I, §7.14",
+  "id": 540
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "\"On Saturday at 7:00 p.m.\"",
+  "answer": "— В субботу, в семь часов вечера.",
+  "source": "Начало Book I, §7.14",
+  "id": 541
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I'm a student, I study in the journalism department at the university.",
+  "answer": "Я студентка, учусь в университете на факультете журналистики.",
+  "source": "Начало Book I, §7.15",
+  "id": 542
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I study a lot.",
+  "answer": "Я много занимаюсь.",
+  "source": "Начало Book I, §7.15",
+  "id": 543
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Jim studies Russian history.",
+  "answer": "Джим изучает русскую историю.",
+  "source": "Начало Book I, §7.15",
+  "id": 544
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I have to get ready for a history exam.",
+  "answer": "Мне надо готовиться к экзамену по истории.",
+  "source": "Начало Book I, §7.15",
+  "id": 545
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "\"What subjects are you taking this semester?\" \"I have chemistry, history, and Russian.\"",
+  "answer": "— Какие у тебя предметы в этом семестре? — У меня химия, история и русский язык.",
+  "source": "Начало Book I, §7.15",
+  "id": 546
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I couldn't recall.",
+  "answer": "Я не могла вспомнить.",
+  "source": "Начало Book I, §7.16",
+  "id": 547
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Jim brought his guitar.",
+  "answer": "Джим принёс гитару.",
+  "source": "Начало Book I, §7.17",
+  "id": 548
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "He had come to see Tatiana Dmitrievna on business.",
+  "answer": "Он пришёл к Татьяне Дмитриевне по делу.",
+  "source": "Начало Book I, §7.17",
+  "id": 549
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "We finally found a room that we really liked.",
+  "answer": "Мы наконец нашли комнату, которая нам очень понравилась.",
+  "source": "Начало Book I, §7.17",
+  "id": 550
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Belka, let's go!",
+  "answer": "Белка, пошли!",
+  "source": "Начало Book I, §7.17",
+  "id": 551
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "Who brought the guitar?",
+  "answer": "Кто принёс гитару?",
+  "source": "Начало Book I, §7.17",
+  "id": 552
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "She says that he gives good lectures.",
+  "answer": "Она говорит, что он очень хорошо читает лекции.",
+  "source": "Начало Book I, §7.18",
+  "id": 553
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "She gets angry: \"Sasha, don't you dare throw out the table! What will you write on?\"",
+  "answer": "Она сердится: «Саша, не смей выбрасывать стол! На чём ты будешь писать?»",
+  "source": "Начало Book I, §7.18",
+  "id": 554
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I don't know whether he bought a car or not.",
+  "answer": "Я не знаю, купил он машину или нет.",
+  "source": "Начало Book I, §7.19",
+  "id": 555
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "I don't know whether he bought a car.",
+  "answer": "Я не знаю, купил ли он машину.",
+  "source": "Начало Book I, §7.19",
+  "id": 556
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "He asked me if I like literature.",
+  "answer": "Он спросил меня, люблю ли я литературу.",
+  "source": "Начало Book I, §7.19",
+  "id": 557
+ },
+ {
+  "chapter": 7,
+  "type": "example",
+  "prompt": "He asked whether I know Eugene Onegin well.",
+  "answer": "Он спросил, хорошо ли я знаю «Евгения Онегина».",
+  "source": "Начало Book I, §7.19",
+  "id": 558
+ }
+]
